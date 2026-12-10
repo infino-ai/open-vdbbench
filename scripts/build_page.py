@@ -159,6 +159,7 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
 .byc summary svg { color: var(--faint); transition: transform 0.15s; }
 .byc[open] summary svg { transform: rotate(180deg); }
 .byc .tw { overflow-x: auto; padding: 0 22px 18px; }
+.byc .seg { margin: 0 22px 12px; width: max-content; }
 .byc table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .byc th { font-weight: 400; text-align: right; padding: 0 0 8px 16px; }
 .byc th:first-child, .byc td:first-child { text-align: left; padding-left: 0; }
@@ -423,18 +424,24 @@ function results() {
   $("rs").innerHTML = h;
 }
 
-// QPS at every client count for the points the list above shows.
+// QPS or p99 at every client count for the points the list above shows.
 function byConcurrency(shown) {
   const cs = [...new Set(shown.flatMap(r => r.p.conc?.c || []))].sort((a, b) => a - b);
   if (!cs.length) return "";
-  const at = (p, c) => { const i = (p.conc?.c || []).indexOf(c); return i < 0 ? null : p.conc.q[i]; };
-  const top = Object.fromEntries(cs.map(c => [c, Math.max(...shown.map(r => at(r.p, c) ?? 0))]));
-  const f0 = n => n == null ? "" : Math.round(n).toLocaleString("en-US");
-  return `<details class="byc"${S.byc ? " open" : ""}><summary><span class="fl">QPS at each concurrency</span>${CHEVRON}</summary>
+  const ms = S.cm === "p99", k = ms ? "p99" : "q";
+  const at = (p, c) => { const i = (p.conc?.c || []).indexOf(c); return i < 0 ? null : p.conc[k]?.[i] ?? null; };
+  const top = Object.fromEntries(cs.map(c => {
+    const vs = shown.map(r => at(r.p, c)).filter(v => v != null);
+    return [c, vs.length ? (ms ? Math.min(...vs) : Math.max(...vs)) : null];
+  }));
+  const f0 = n => n == null ? "" : ms ? f1(n) : Math.round(n).toLocaleString("en-US");
+  return `<details class="byc"${S.byc ? " open" : ""}><summary><span class="fl">${ms ? "p99 ms" : "QPS"} at each concurrency</span>${CHEVRON}</summary>
+    <div class="seg" role="group" aria-label="Table values"><button data-cm="qps" aria-pressed="${!ms}">QPS</button><button data-cm="p99" aria-pressed="${ms}">p99 ms</button></div>
     <div class="tw"><table><thead><tr><th class="fl">clients</th>${cs.map(c => `<th class="fl">${c}</th>`).join("")}</tr></thead><tbody>`
     + shown.map(r => `<tr><td>${esc(name(r.e.engine_id))}</td>${cs.map(c => {
         const q = at(r.p, c);
-        return `<td${q != null && q === top[c] ? ' class="top"' : ""}>${f0(q)}</td>`;
+        // Leaders compare as displayed, so two values that read the same are both bold.
+        return `<td${q != null && f0(q) === f0(top[c]) ? ' class="top"' : ""}>${f0(q)}</td>`;
       }).join("")}</tr>`).join("")
     + `</tbody></table></div></details>`;
 }
@@ -554,6 +561,8 @@ onSeg("f-ord", v => { if (S.key !== v) setSort(v); });
 $("rs").addEventListener("click", ev => {
   const s = ev.target.closest(".sort");
   if (s) { setSort(s.dataset.k); controls(); results(); return; }
+  const cm = ev.target.closest("[data-cm]");
+  if (cm) { S.cm = cm.dataset.cm; S.byc = true; results(); return; }
   const r = ev.target.closest(".rr");
   if (!r) return;
   const id = r.dataset.id, row = r.parentElement, det = row.querySelector(".det");

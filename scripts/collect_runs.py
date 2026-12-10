@@ -123,6 +123,7 @@ def main(rundir, datadir):
                 "optimize_duration_s": mt.get("optimize_duration"),
                 "conc_num_list": mt.get("conc_num_list") or [],
                 "conc_qps_list": mt.get("conc_qps_list") or [],
+                "conc_latency_p99_list": mt.get("conc_latency_p99_list") or [],
                 "max_load_count": mt.get("max_load_count"),
                 "run_meta": meta,
             })
