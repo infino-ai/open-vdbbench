@@ -152,6 +152,19 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips span { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); border: 1px solid var(--line); border-radius: var(--r-xs); padding: 3px 9px; }
 .chips span i { font-style: normal; color: var(--faint); margin-left: 6px; }
+.byc { border-top: 1px solid var(--line); }
+.byc summary { display: flex; align-items: center; gap: 6px; padding: 14px 22px; cursor: pointer; list-style: none; }
+.byc summary::-webkit-details-marker { display: none; }
+.byc summary:hover .fl, .byc[open] summary .fl { color: var(--ink-2); }
+.byc summary svg { color: var(--faint); transition: transform 0.15s; }
+.byc[open] summary svg { transform: rotate(180deg); }
+.byc .tw { overflow-x: auto; padding: 0 22px 18px; }
+.byc table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.byc th { font-weight: 400; text-align: right; padding: 0 0 8px 16px; }
+.byc th:first-child, .byc td:first-child { text-align: left; padding-left: 0; }
+.byc td { text-align: right; padding: 6px 0 6px 16px; border-top: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.byc td:first-child { font-family: var(--font-sans); font-size: 13.5px; color: var(--ink-2); }
+.byc td.top { color: var(--ink); font-weight: 600; }
 .none { padding: 28px 22px; font-family: var(--font-mono); font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
 @media (max-width: 760px) {
@@ -406,7 +419,24 @@ function results() {
     + below.map(r => `<span>${esc(name(r.e.engine_id))}<i>max ${f4(maxRecall(r.e))}</i></span>`).join("") + `</div></div>`;
   if (missing.length) h += `<div class="grp"><span class="fl">no ${label(S.case)} result</span><div class="chips">`
     + missing.map(id => `<span>${esc(name(id))}</span>`).join("") + `</div></div>`;
+  h += byConcurrency(shown);
   $("rs").innerHTML = h;
+}
+
+// QPS at every client count for the points the list above shows.
+function byConcurrency(shown) {
+  const cs = [...new Set(shown.flatMap(r => r.p.conc?.c || []))].sort((a, b) => a - b);
+  if (!cs.length) return "";
+  const at = (p, c) => { const i = (p.conc?.c || []).indexOf(c); return i < 0 ? null : p.conc.q[i]; };
+  const top = Object.fromEntries(cs.map(c => [c, Math.max(...shown.map(r => at(r.p, c) ?? 0))]));
+  const f0 = n => n == null ? "" : Math.round(n).toLocaleString("en-US");
+  return `<details class="byc"${S.byc ? " open" : ""}><summary><span class="fl">QPS at each concurrency</span>${CHEVRON}</summary>
+    <div class="tw"><table><thead><tr><th class="fl">clients</th>${cs.map(c => `<th class="fl">${c}</th>`).join("")}</tr></thead><tbody>`
+    + shown.map(r => `<tr><td>${esc(name(r.e.engine_id))}</td>${cs.map(c => {
+        const q = at(r.p, c);
+        return `<td${q != null && q === top[c] ? ' class="top"' : ""}>${f0(q)}</td>`;
+      }).join("")}</tr>`).join("")
+    + `</tbody></table></div></details>`;
 }
 
 const val = p => S.metric === "qps" ? p.qps : p.p99_ms;
@@ -533,6 +563,9 @@ $("rs").addEventListener("click", ev => {
   r.setAttribute("aria-expanded", String(o));
   det.hidden = !o;
 });
+$("rs").addEventListener("toggle", ev => {
+  if (ev.target.classList?.contains("byc")) S.byc = ev.target.open;
+}, true);
 $("metric").addEventListener("click", ev => {
   const b = ev.target.closest("button");
   if (!b) return;

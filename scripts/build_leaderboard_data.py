@@ -134,6 +134,8 @@ def main(datadir="data"):
                   "params": r["search_params"],
                   "measured": r["test_date"],
                   "peak_c": peak_concurrency(r),
+                  "conc": {"c": r.get("conc_num_list") or [],
+                           "q": [round(q, 1) for q in r.get("conc_qps_list") or []]},
                   "source_file": r["source_file"]}
                  for r in rs), key=lambda p: p["recall"])
             age = months_between(best["test_date"], today) if best["test_date"] else None
