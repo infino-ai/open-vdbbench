@@ -25,7 +25,7 @@ usable result:
 | pgvecto.rs | `PgVectoRSConfig.user_name` is declared `str` while every command passes a `SecretStr` | no pgvecto.rs command can build its config, so the leg never starts |
 | MariaDB | `optimize()` is declared `optimize(self)` while every performance case calls `db.optimize(data_size=...)` | the call raises `TypeError`, so the `ALTER TABLE ... ADD VECTOR KEY` inside it never runs and the table is searched with no vector index: recall 1.0000 at 9.4 qps, p99 1.15 s, unchanged across the sweep |
 | Weaviate | `insert_embeddings` opens `with self.client.batch as batch:` on every call, and the loader's four worker threads share one client, so they share one batch object. Leaving that context flushes it and shuts down its executor | a thread still inside the context submits to a dead executor and raises `RuntimeError: cannot schedule new futures after shutdown`, which the `WeaviateBaseError` clause does not catch, so the load fails. It is timing dependent: of five loads in one leg, four failed on one pass and three on the next |
-| ClickHouse | `search_param()` returns `{"metric_type": ..., "params": {"ef": ef}}` and `search_embedding` reads `metric_type` out of it and nothing else | the ef the sweep sets is computed and never sent, so the index answers at its own default at every value: recall 0.9901 at each of ef 100, 150, 200, 300 and 500, measured here |
+| ClickHouse | `search_param()` returns `{"metric_type": ..., "params": {"ef": ef}}` and `search_embedding` reads `metric_type` out of it and nothing else | the ef the sweep sets is computed and never sent, so the index answers at its own default at every value: recall 0.9901 at each of ef 100, 150, 200, 300 and 500, measured in the September run. Upstream fixed it in #913 |
 | Weaviate | the `weaviate` extra carries no upper bound, and the client calls `weaviate.AuthApiKey` and type-hints `weaviate.Client`, both of which weaviate-client removed in v4 | a fresh install resolves v4 and the client raises on the attribute before it reaches the server |
 | Elasticsearch | the `elastic` extra carries no upper bound | a fresh install resolves client 9.5.1, which sends `Accept: application/vnd.elasticsearch+json; compatible-with=9`. Every 8.x server answers `media_type_header_exception`, `Accept version must be either version 8 or 7, but found 9`. The drop fails, then the serial search fails five times, and the result file holds zeros |
 | Vespa | `search_embedding` sets `targetHits` to k in the YQL and then calls `query()` with no `hits` parameter, so Vespa applies its default of 10. `search_documents`, in the same file, passes `"hits": k` | at k=100 recall cannot exceed 0.1000, and once the ranking was fixed every point of the sweep returned exactly that |
@@ -45,17 +45,10 @@ shares a session, Weaviate shares a batch. The first two fail every time. The
 third depends on thread interleaving, which is why it read as flakiness until
 the log showed the same `RuntimeError` at each failed point.
 
-ClickHouse needs its claim stated narrowly. What was established is that the
-client computes a search parameter and never sends it, that all five points of
-the sweep returned identical recall, and that 8.9 qps at 0.9896 recall with a
-p99 of 127 ms is what scanning a million vectors looks like on this machine.
-Whether the `vector_similarity` index was built and simply never chosen by the
-planner was not established: an EXPLAIN on a small table showed no granule
-pruning either way, which is what a single index granule over the whole table
-looks like and settles nothing. The rows are kept off the board, since the 1M
-sweep is one point five times and the 10M leg produced nothing, and the five 1M
-result files stay in `results/clickhouse`. What ClickHouse does with an index
-the query actually uses is not measured here.
+The September board kept ClickHouse off for that reason: its 1M sweep was one
+point five times. The fork now carries the upstream fix, and the 1M sweep moves
+with ef, from recall 0.9353 at ef 100 to 0.9893 at ef 500, so ClickHouse is
+ranked again.
 
 The MariaDB defect has a second half worth recording. With `optimize()` fixed,
 the `ALTER TABLE ... ADD VECTOR KEY` it calls took 2,297 seconds to build an
@@ -156,6 +149,14 @@ a 2.9 hour load where every other engine here loads in 8 to 23 minutes. That
 leg passes `--insert-batch-size 10000`, and its row says so, because it is the
 only engine on this board not loading at the default.
 
+Infino and LanceDB are embedded: the engine runs inside the benchmark process
+and inherits its limits. The login default of 1,024 open files is enough at 1M,
+and Infino's 10M index build passes it and fails with `Too many open files (os
+error 24)`. The runner now raises the soft limit to the hard one before the
+benchmark starts. LanceDB at 10M refused commits from the default sixteen
+loaders with `Too many concurrent writers`, and its 10M leg loads with one
+writer in batches of 10,000 rows.
+
 Two of those are the same mistake in different clothes. A setting that
 quietly stops an index being used costs nothing at startup and produces a
 plausible number, which is why the board checks whether a swept parameter
@@ -182,6 +183,24 @@ roughly twice the corpus, and the loader asking for memory at the same time was
 what tipped the machine over. `maxmemory 56gb` was set for the 1M run, where
 Redis used a few gigabytes; at 10M it is above what the machine can give.
 
+The 10M leg now stores vectors as FLOAT16, which halves both copies, with
+`maxmemory 44gb`. The fork's first version of that change built a FLOAT16 index
+and kept writing float32 bytes. RediSearch skips a hash whose vector has the
+wrong length and reports nothing, so the index stayed empty and every query
+came back with no rows. The client now encodes at the index's precision, and
+the leg returns 2,142.0 qps at 0.9630 recall.
+
+MariaDB ran out of cache the same way. At the 16 GB `mhnsw_max_cache_size` the
+1M leg uses, the 10M graph does not fit: 127 qps at ef 100, 18 at ef 150, and
+the three higher points failed. With 40 GB of vector cache and the InnoDB buffer
+pool cut from 32 GB to 12 GB, the same build returns 1,977.0 qps at 0.9838
+recall.
+
+ClickHouse keeps its vector index in a cache that defaults to 5 GiB, and the
+10M index is 11.8 GiB. At the default every query evicted part of the index and
+read it back: 14.7 seconds a query, about 5 qps. With the cache at 32 GiB the
+same index returns 163.8 qps at 0.9542 recall.
+
 Weaviate, also float32, produced a weaker form of the same evidence, and the
 difference is worth keeping. Azure reported the VM running for the whole leg,
 while sshd could not complete a banner exchange for over ninety minutes,
@@ -201,9 +220,15 @@ OceanBase is a fourth, and it cannot be fixed on this machine. The image's
 bootstrap refuses to create a tenant larger than 12 GB: 16, 20 and 24 all fail
 on `create resource pool`, at a 48 GB observer as well as a 40 GB one. 12 GB
 serves 1M comfortably and does not serve 10M, and the leg wrote five result
-files with no measurement while its container stayed up for three hours and the
-host stopped answering ssh. The exact error is not recorded, because the harness
-deleted the machine before the log was copied off it.
+files with no measurement. The September run deleted the machine before its log
+was copied off. This run kept the log, and the search fails the way the 1M leg
+did under MINI: `4013`, `No memory or reach tenant memory limit`.
+
+LanceDB at 10M is kept off the board. Every search process the benchmark forks
+opens its own copy of the embedded index, about 7 GB each at 10M, and from ten
+clients up the kernel kills them, so the concurrency ladder stops at five
+clients and 9 qps. That measures the harness's process model against an
+embedded library. Its 1M row stays.
 
 ## What the code enforces
 

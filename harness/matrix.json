@@ -11,7 +11,7 @@
     "k": 100,
     "num_concurrency": "1,5,10,20,30,40,60,80",
     "concurrency_duration": 30,
-    "task_label": "open_20260916",
+    "task_label": "open_20261208",
     "timeout_minutes": 240,
     "disk_note": "The OS disk holds only the OS and container images. Benchmark data goes on local NVMe: the machine exposes two 440 GB devices and the harness mounts the first at /mnt/bench, far above the roughly 30 GB working set.",
     "equivalents": {
@@ -27,7 +27,7 @@
       "display": "OpenSearch (self-hosted)",
       "client_dir": "oss_opensearch",
       "cmd": "ossopensearch",
-      "image": "opensearchproject/opensearch:3.8.0",
+      "image": "opensearchproject/opensearch:3.10.1",
       "port": 9200,
       "quantized": true,
       "index_config": "HNSW + scalar quantization (fp16), force-merge to 1 segment",
@@ -84,7 +84,7 @@
       "display": "Redis",
       "client_dir": "redis",
       "cmd": "redis",
-      "image": "redis/redis-stack-server:7.4.0-v8",
+      "image": "redis:8.12.2",
       "port": 6379,
       "quantized": false,
       "index_config": "HNSW float32 (the client offers FLOAT32 or FLOAT64 only)",
@@ -126,7 +126,7 @@
       "display": "Chroma",
       "client_dir": "chroma",
       "cmd": "chroma",
-      "image": "chromadb/chroma:1.0.0",
+      "image": "chromadb/chroma:1.5.9",
       "port": 8000,
       "quantized": false,
       "index_config": "HNSW float32",
@@ -153,7 +153,7 @@
       "display": "Vespa",
       "client_dir": "vespa",
       "cmd": "vespa",
-      "image": "vespaengine/vespa:8.754.14",
+      "image": "vespaengine/vespa:8.797.12",
       "port": 8080,
       "quantized": false,
       "index_config": "HNSW float32 (the only quantized option, binary, has no rescoring)",
@@ -201,7 +201,7 @@
       "display": "ClickHouse",
       "client_dir": "clickhouse",
       "cmd": "clickhouse",
-      "image": "clickhouse/clickhouse-server:26.8.6.5",
+      "image": "clickhouse/clickhouse-server:26.11.14.9",
       "port": 8123,
       "quantized": true,
       "index_config": "vector_similarity HNSW, bf16 quantization",
@@ -232,13 +232,19 @@
       "ef_flag": "--ef-runtime",
       "pip_extra": "clickhouse",
       "load_note": "loaded with --load-concurrency 1: the client shares one connection across the loader's workers, which fails at the default concurrency",
-      "sweep_note": "The client computes ef into search_param and never sends it, so every point queries at the index default and returns recall 0.9901. The sweep is kept because the flat curve is the evidence.",
       "per_case": {
         "Performance768D10M": {
           "ef_sweep": [
-            "100"
+            "100",
+            "150",
+            "200",
+            "300",
+            "500"
           ],
-          "sweep_note": "The client computes ef into search_param and never sends it. The 1M run showed the consequence, recall 0.9901 at all five values, so this leg is one point."
+          "env": {
+            "CLICKHOUSE_VECTOR_CACHE": "34359738368"
+          },
+          "disclosure_note": "At ClickHouse's default 5 GiB vector index cache, the 11.8 GiB 10M index does not fit: each query took 14.7 s while the cache evicted and reloaded the index. This leg sets vector_similarity_index_cache_size to 32 GiB."
         }
       }
     },
@@ -273,14 +279,33 @@
       ],
       "ef_flag": "--ef",
       "pip_extra": "lancedb",
-      "pip_pins": "lancedb==0.39.0"
+      "pip_pins": "lancedb==0.42.1",
+      "per_case": {
+        "Performance768D10M": {
+          "args": [
+            "--uri",
+            "/mnt/bench/lancedb",
+            "--m",
+            "16",
+            "--ef-construction",
+            "300",
+            "--num-partitions",
+            "256",
+            "--load-concurrency",
+            "1",
+            "--insert-batch-size",
+            "10000"
+          ],
+          "disclosure_note": "With the default sixteen loaders, lancedb 0.42.1 refused commits at 10M (Too many concurrent writers) and the load gave up after five retries. This leg loads with one writer in batches of 10,000 rows; the client compacts the table before searching, so the batching changes the load and not the searched table."
+        }
+      }
     },
     {
       "id": "mariadb",
       "display": "MariaDB",
       "client_dir": "mariadb",
       "cmd": "mariadbhnsw",
-      "image": "mariadb:11.8.9",
+      "image": "mariadb:13.1.2",
       "port": 3306,
       "quantized": false,
       "index_config": "HNSW, MariaDB stores vectors as binary16 internally",
@@ -313,7 +338,34 @@
       "pip_extra": "mariadb",
       "apt_extra": "libmariadb-dev",
       "patch_note": "upstream main + two fixes: the unfiltered search SQL was missing a space, and optimize() could not accept the data_size the runner passes, so the vector index was never built",
-      "load_note": "loaded with --load-concurrency 1: the client shares one connection across the loader's workers, which fails at the default concurrency"
+      "load_note": "loaded with --load-concurrency 1: the client shares one connection across the loader's workers, which fails at the default concurrency",
+      "per_case": {
+        "Performance768D10M": {
+          "args": [
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "3306",
+            "--username",
+            "root",
+            "--password",
+            "bench",
+            "--storage-engine",
+            "InnoDB",
+            "--max-cache-size",
+            "42949672960",
+            "--m",
+            "16",
+            "--load-concurrency",
+            "1"
+          ],
+          "env": {
+            "MARIADB_BUFFER_POOL": "12G",
+            "MARIADB_MHNSW_CACHE": "40G"
+          },
+          "disclosure_note": "At the 16 GB vector cache the 1M row uses, the 10M graph does not fit: QPS fell from 127 at ef 100 to 18 at ef 150 and the three higher points failed. This leg sets mhnsw_max_cache_size to 40 GB and the InnoDB buffer pool to 12 GB so both fit in the machine's 64 GB."
+        }
+      }
     },
     {
       "id": "tidb",
@@ -345,7 +397,7 @@
       "display": "VectorChord",
       "client_dir": "vectorchord",
       "cmd": "vectorchordrq",
-      "image": "tensorchord/vchord-postgres:pg17-v0.4.3",
+      "image": "tensorchord/vchord-postgres:pg17-v1.1.1",
       "port": 5432,
       "quantized": true,
       "index_config": "vchordrq (RaBitQ) with residual quantization",
@@ -383,7 +435,6 @@
       ],
       "ef_flag": "--probes",
       "pip_extra": "pgvector",
-      "patch_note": "the client offers rabitq4 and rabitq8, and vchord 0.4.3 defines no operator class of that name, so index creation fails and the table is scanned",
       "per_case": {
         "Performance768D10M": {
           "ef_sweep": [
@@ -403,7 +454,7 @@
       "display": "pgvectorscale",
       "client_dir": "pgvectorscale",
       "cmd": "pgvectorscalediskann",
-      "image": "timescale/timescaledb-ha:pg17.11-ts2.29.2",
+      "image": "timescale/timescaledb-ha:pg17.12-ts2.32.2",
       "port": 5432,
       "quantized": true,
       "index_config": "StreamingDiskANN, memory_optimized storage (SBQ), rescore 400",
@@ -445,7 +496,7 @@
       "display": "pgvector",
       "client_dir": "pgvector",
       "cmd": "pgvectorhnsw",
-      "image": "pgvector/pgvector:0.8.6-pg17",
+      "image": "pgvector/pgvector:1.0.0-pg17",
       "port": 5432,
       "quantized": true,
       "index_config": "HNSW on halfvec (fp16)",
@@ -533,7 +584,7 @@
       },
       "patch_note": "runs from open-leaderboard-infino, which is open-leaderboard plus the Infino client; the client exists on no other branch",
       "disclosure_note": "the client writes only ef, metric and search_mode into its result, so the row reads not disclosed for compression, the same as any other row that does not state it. The run was configured with the resident HNSW path over Sq16 vectors.",
-      "pip_pins": "infino==0.8.0"
+      "pip_pins": "infino==0.13.5"
     },
     {
       "id": "milvus",
@@ -577,7 +628,7 @@
       "display": "Elasticsearch (self-hosted)",
       "client_dir": "elastic_cloud",
       "cmd": "elasticcloudhnswint8",
-      "image": "docker.elastic.co/elasticsearch/elasticsearch:9.5.1",
+      "image": "docker.elastic.co/elasticsearch/elasticsearch:9.6.0",
       "port": 9200,
       "quantized": true,
       "index_config": "int8_hnsw with rescore, oversample 2.0",
@@ -616,15 +667,15 @@
       ],
       "ef_flag": "--num-candidates",
       "pip_extra": "elastic",
-      "pip_pins": "elasticsearch==9.5.1",
-      "patch_note": "the elastic extra is unbounded and installs client 9.5.1, which sends compatible-with=9 and is refused by any 8.x server, so the client and the server are pinned to the same version"
+      "pip_pins": "elasticsearch==9.6.0",
+      "patch_note": "the elastic extra is unbounded and installs client 9.6.0, which sends compatible-with=9 and is refused by any 8.x server, so the client and the server are pinned to the same version"
     },
     {
       "id": "qdrant",
       "display": "Qdrant (self-hosted)",
       "client_dir": "qdrant_local",
       "cmd": "qdrantlocal",
-      "image": "qdrant/qdrant:v1.19.1",
+      "image": "qdrant/qdrant:v1.20.3",
       "port": 6333,
       "quantized": false,
       "index_config": "HNSW float32",
@@ -651,7 +702,7 @@
       "display": "CockroachDB",
       "client_dir": "cockroachdb",
       "cmd": "cockroachdb",
-      "image": "cockroachdb/cockroach:v26.2.6",
+      "image": "cockroachdb/cockroach:v26.4.2",
       "port": 26257,
       "quantized": false,
       "index_config": "C-SPANN vector index, float32",
@@ -754,7 +805,7 @@
       "display": "Weaviate (self-hosted)",
       "client_dir": "weaviate_cloud",
       "cmd": "weaviate",
-      "image": "cr.weaviate.io/semitechnologies/weaviate:1.28.2",
+      "image": "cr.weaviate.io/semitechnologies/weaviate:1.41.2",
       "port": 8080,
       "quantized": false,
       "index_config": "HNSW float32",
@@ -882,7 +933,7 @@
       "sweep_note": "Swept through --session-var hnsw_ef_search, which the client applies when it opens its connection, so each point sets its own value. The engine's own default is 32, which is where the ladder starts.",
       "pip_extra": "doris",
       "compose": "doris",
-      "patch_note": "the client needs Doris 4.x: 3.1.4 knows no hnsw_ef_search and its parser accepts only BITMAP, INVERTED and NGRAM_BF where the index DDL says ANN. This runs 4.1.4 with -XX:-UseContainerSupport, because the OpenJDK 17.0.2 the image still bundles cannot read this kernel's cgroup layout",
+      "patch_note": "the client needs Doris 4.x: 3.1.4 knows no hnsw_ef_search and its parser accepts only BITMAP, INVERTED and NGRAM_BF where the index DDL says ANN. This runs 4.1.5 with -XX:-UseContainerSupport, because the OpenJDK 17.0.2 the image still bundles cannot read this kernel's cgroup layout",
       "pip_pins": "doris-vector-search==0.0.9",
       "disclosure_note": "Every release of doris-vector-search from 0.0.2 on pins parallel_pipeline_task_num to 1, so each query runs on one pipeline task. That is the vendor SDK's own default and it is left alone.",
       "ef_value_prefix": "hnsw_ef_search=",

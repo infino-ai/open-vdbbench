@@ -13,1633 +13,81 @@
      "config": "resident HNSW, Infino stores vectors as Sq16 internally (hnsw_ivf)",
      "curve": [
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.4,
+       "measured": "2026-12-09",
+       "p99_ms": 0.8,
        "params": {
         "ef": 100
        },
-       "peak_c": 20,
-       "qps": 8660.6423,
-       "recall": 0.8446,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef100_infino.json"
+       "peak_c": 10,
+       "qps": 13266.0648,
+       "recall": 0.8204,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef100_infino.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.5,
+       "measured": "2026-12-09",
+       "p99_ms": 0.8,
        "params": {
         "ef": 112
        },
-       "peak_c": 20,
-       "qps": 8262.7166,
-       "recall": 0.8798,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef112_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.8,
-       "params": {
-        "ef": 128
-       },
-       "peak_c": 20,
-       "qps": 7481.6369,
-       "recall": 0.9056,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef128_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.9,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 20,
-       "qps": 6694.07,
-       "recall": 0.926,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef150_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.0,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 20,
-       "qps": 5657.999,
-       "recall": 0.9491,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef200_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.6,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 20,
-       "qps": 4209.78,
-       "recall": 0.9683,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef300_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 3.7,
-       "params": {
-        "ef": 500
-       },
-       "peak_c": 80,
-       "qps": 2992.2839,
-       "recall": 0.9818,
-       "source_file": "results/infino/result_20260925_open10m_20260925_ef500_infino.json"
-      }
-     ],
-     "db": "Infino",
-     "display": "Infino Standard_D16ads_v7",
-     "engine_id": "infino",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       468.4145,
-       3806.1593,
-       6136.3609,
-       7481.6369,
-       7226.326,
-       6608.9054,
-       6471.57,
-       6538.0292
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 2.8,
-     "qps": 7481.6369,
-     "quantization": "not disclosed",
-     "rank": 1,
-     "recall": 0.9056,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef": 128
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/infino/result_20260925_open10m_20260925_ef128_infino.json",
-     "version": "0.8.0",
-     "version_raw": "0.8.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "efConstruction": 300,
-      "index": "int8_hnsw"
-     },
-     "config": "int8_hnsw with rescore, oversample 2.0",
-     "curve": [
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 1.8,
-       "params": {
-        "num_candidates": 100
-       },
        "peak_c": 10,
-       "qps": 3398.5846,
-       "recall": 0.908,
-       "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef100_elasticcloud.json"
+       "qps": 12842.9758,
+       "recall": 0.853,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef112_infino.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 1.8,
-       "params": {
-        "num_candidates": 150
-       },
-       "peak_c": 30,
-       "qps": 5168.4192,
-       "recall": 0.908,
-       "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef150_elasticcloud.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 1.9,
-       "params": {
-        "num_candidates": 200
-       },
-       "peak_c": 40,
-       "qps": 5169.6834,
-       "recall": 0.908,
-       "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef200_elasticcloud.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 2.1,
-       "params": {
-        "num_candidates": 300
-       },
-       "peak_c": 40,
-       "qps": 4616.6697,
-       "recall": 0.9285,
-       "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef300_elasticcloud.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 2.8,
-       "params": {
-        "num_candidates": 500
-       },
-       "peak_c": 60,
-       "qps": 3959.2539,
-       "recall": 0.9496,
-       "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef500_elasticcloud.json"
-      }
-     ],
-     "db": "ElasticCloud",
-     "display": "Elasticsearch (self-hosted) Standard_D16ads_v7",
-     "engine_id": "elasticsearch",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "int8_hnsw",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       721.1066,
-       2933.6863,
-       4601.8394,
-       5084.2162,
-       5153.8951,
-       5169.6834,
-       5117.2532,
-       5088.7641
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-21",
-     "met_recall_bar": true,
-     "p99_ms": 1.9,
-     "qps": 5169.6834,
-     "quantization": "int8+rescore",
-     "rank": 2,
-     "recall": 0.908,
-     "runs_in_series": 5,
-     "search_params": {
-      "num_candidates": 200
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/elasticsearch/result_20260922_open10m_20260921_ef200_elasticcloud.json",
-     "version": "9.5.1",
-     "version_raw": "9.5.1",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "ef_construction": 300,
-      "index": "hnsw",
-      "m": 16
-     },
-     "config": "HNSW on halfvec (fp16)",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.3,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 20,
-       "qps": 3425.216,
-       "recall": 0.8813,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef100_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.2,
-       "params": {
-        "ef_search": 112
-       },
-       "peak_c": 20,
-       "qps": 3172.9643,
-       "recall": 0.8926,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef112_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.5,
-       "params": {
-        "ef_search": 128
-       },
-       "peak_c": 20,
-       "qps": 2812.671,
-       "recall": 0.9052,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef128_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 10.8,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 20,
-       "qps": 2500.8683,
-       "recall": 0.919,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef150_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 12.9,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 20,
-       "qps": 1955.729,
-       "recall": 0.9396,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef200_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 17.8,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 20,
-       "qps": 1334.8041,
-       "recall": 0.9593,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef300_pgvector.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 26.7,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 30,
-       "qps": 826.3493,
-       "recall": 0.9751,
-       "source_file": "results/pgvector/result_20260925_open10m_20260925_ef500_pgvector.json"
-      }
-     ],
-     "db": "PgVector",
-     "display": "pgvector Standard_D16ads_v7",
-     "engine_id": "pgvector",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "hnsw",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       259.4638,
-       1277.5262,
-       2106.8769,
-       2812.671,
-       2620.0679,
-       2504.0973,
-       2315.0132,
-       2198.4438
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 9.5,
-     "qps": 2812.671,
-     "quantization": "halfvec",
-     "rank": 3,
-     "recall": 0.9052,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef_search": 128
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvector/result_20260925_open10m_20260925_ef128_pgvector.json",
-     "version": "pgvector 0.8.6 \u00b7 PostgreSQL 17.11",
-     "version_raw": "17.11 (Debian 17.11-1.pgdg12+2) / pgvector 0.8.6",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "ef_construction": 300,
-      "index": "HNSW",
-      "m": 16
-     },
-     "config": "HNSW, no quantization, vectors 0.4.0",
-     "curve": [
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 44.9,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 20,
-       "qps": 3276.6648,
-       "recall": 0.8529,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef100_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 29.1,
-       "params": {
-        "ef_search": 112
-       },
-       "peak_c": 20,
-       "qps": 3163.9223,
-       "recall": 0.8687,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef112_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 63.8,
-       "params": {
-        "ef_search": 128
-       },
-       "peak_c": 20,
-       "qps": 3016.4441,
-       "recall": 0.8842,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef128_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 22.9,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 20,
-       "qps": 2838.0108,
-       "recall": 0.8991,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef150_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 65.2,
-       "params": {
-        "ef_search": 165
-       },
-       "peak_c": 20,
-       "qps": 2720.8259,
-       "recall": 0.9078,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef165_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 45.6,
-       "params": {
-        "ef_search": 182
-       },
-       "peak_c": 20,
-       "qps": 2584.6854,
-       "recall": 0.9163,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef182_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 38.4,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 20,
-       "qps": 2441.0545,
-       "recall": 0.923,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef200_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 73.5,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 20,
-       "qps": 2018.4999,
-       "recall": 0.9471,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef300_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-26",
-       "p99_ms": 26.5,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 20,
-       "qps": 1428.3134,
-       "recall": 0.9663,
-       "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef500_pgvectors.json"
-      }
-     ],
-     "db": "PgVectoRS",
-     "display": "pgvecto.rs Standard_D16ads_v7",
-     "engine_id": "pgvecto-rs",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       398.8452,
-       1806.3177,
-       2569.9381,
-       2720.8259,
-       2438.2587,
-       2444.6711,
-       2169.4615,
-       15.6443
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-26",
-     "met_recall_bar": true,
-     "p99_ms": 65.2,
-     "qps": 2720.8259,
-     "quantization": "trivial",
-     "rank": 4,
-     "recall": 0.9078,
-     "runs_in_series": 9,
-     "search_params": {
-      "ef_search": 165
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvecto-rs/result_20260926_open10m_20260926_ef165_pgvectors.json",
-     "version": "vectors 0.4.0 \u00b7 PostgreSQL 16.8",
-     "version_raw": "16.8 (Debian 16.8-1.pgdg120+1) / vectors 0.4.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "efConstruction": 300,
-      "index": "HNSW_SQ"
-     },
-     "config": "HNSW_SQ, SQ4U with FP16 refinement, refine_k 2",
-     "curve": [
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 1.8,
-       "params": {
-        "ef": 100
-       },
-       "peak_c": 80,
-       "qps": 2511.8843,
-       "recall": 0.9548,
-       "source_file": "results/milvus/result_20260922_open10m_20260921_ef100_milvus.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 1.8,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 80,
-       "qps": 2505.3646,
-       "recall": 0.9548,
-       "source_file": "results/milvus/result_20260922_open10m_20260921_ef150_milvus.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 1.8,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 80,
-       "qps": 2516.95,
-       "recall": 0.9548,
-       "source_file": "results/milvus/result_20260922_open10m_20260921_ef200_milvus.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 2.2,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 80,
-       "qps": 2019.884,
-       "recall": 0.9666,
-       "source_file": "results/milvus/result_20260922_open10m_20260921_ef300_milvus.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 2.8,
-       "params": {
-        "ef": 500
-       },
-       "peak_c": 80,
-       "qps": 1468.4598,
-       "recall": 0.9759,
-       "source_file": "results/milvus/result_20260922_open10m_20260921_ef500_milvus.json"
-      }
-     ],
-     "db": "Milvus",
-     "display": "Milvus Standard_D16ads_v7",
-     "engine_id": "milvus",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW_SQ",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       676.1833,
-       1732.7759,
-       2091.0113,
-       2316.2113,
-       2404.0758,
-       2457.2529,
-       2493.545,
-       2516.95
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-22",
-     "met_recall_bar": true,
-     "p99_ms": 1.8,
-     "qps": 2516.95,
-     "quantization": "SQ4U+refine=FP16",
-     "rank": 5,
-     "recall": 0.9548,
-     "runs_in_series": 5,
-     "search_params": {
-      "ef": 200
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/milvus/result_20260922_open10m_20260921_ef200_milvus.json",
-     "version": "2.6.14",
-     "version_raw": "v2.6.14",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "efConstruction": 300
-     },
-     "config": "HNSW float32 (the only quantized option, binary, has no rescoring)",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 3.4,
-       "params": {
-        "ef": 100
-       },
-       "peak_c": 40,
-       "qps": 649.9946,
-       "recall": 0.7861,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef100_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 4.0,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 80,
-       "qps": 661.6308,
-       "recall": 0.8306,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef150_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 4.5,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 80,
-       "qps": 679.917,
-       "recall": 0.8562,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef200_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.2,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 5,
-       "qps": 687.0392,
-       "recall": 0.8816,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef300_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.4,
-       "params": {
-        "ef": 356
-       },
-       "peak_c": 80,
-       "qps": 705.6081,
-       "recall": 0.8902,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef356_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.4,
-       "params": {
-        "ef": 422
-       },
-       "peak_c": 5,
-       "qps": 675.5538,
-       "recall": 0.8977,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef422_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.9,
-       "params": {
-        "ef": 500
-       },
-       "peak_c": 20,
-       "qps": 668.5558,
-       "recall": 0.9033,
-       "source_file": "results/vespa/result_20260925_open10m_20260925_ef500_vespa.json"
-      }
-     ],
-     "db": "Vespa",
-     "display": "Vespa Standard_D16ads_v7",
-     "engine_id": "vespa",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       202.0213,
-       639.1428,
-       489.0231,
-       668.5558,
-       545.5729,
-       566.3669,
-       577.0301,
-       497.5095
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 5.9,
-     "qps": 668.5558,
-     "quantization": "none (float32)",
-     "rank": 6,
-     "recall": 0.9033,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef": 500
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/vespa/result_20260925_open10m_20260925_ef500_vespa.json",
-     "version": "8.754.14",
-     "version_raw": "vespa-logfmt version 8.754.14",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "index": "vchordrq"
-     },
-     "config": "vchordrq (RaBitQ) with residual quantization",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 601.2,
-       "params": {
-        "probes": 10
-       },
-       "peak_c": 60,
-       "qps": 484.0763,
-       "recall": 0.8834,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef10_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 45.4,
-       "params": {
-        "probes": 13
-       },
-       "peak_c": 40,
-       "qps": 396.4017,
-       "recall": 0.9096,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef13_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 52.6,
-       "params": {
-        "probes": 16
-       },
-       "peak_c": 20,
-       "qps": 352.7843,
-       "recall": 0.9266,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef16_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 61.7,
-       "params": {
-        "probes": 20
-       },
-       "peak_c": 60,
-       "qps": 272.2563,
-       "recall": 0.942,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef20_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 92.9,
-       "params": {
-        "probes": 40
-       },
-       "peak_c": 30,
-       "qps": 155.5846,
-       "recall": 0.974,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef40_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 144.9,
-       "params": {
-        "probes": 80
-       },
-       "peak_c": 30,
-       "qps": 89.1514,
-       "recall": 0.989,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef80_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 207.7,
-       "params": {
-        "probes": 160
-       },
-       "peak_c": 20,
-       "qps": 51.6894,
-       "recall": 0.9944,
-       "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef160_vectorchord.json"
-      }
-     ],
-     "db": "VectorChord",
-     "display": "VectorChord Standard_D16ads_v7",
-     "engine_id": "vectorchord",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "vchordrq",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       10.642,
-       88.1363,
-       196.4026,
-       316.1235,
-       268.7114,
-       396.4017,
-       359.0934,
-       350.7583
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 45.4,
-     "qps": 396.4017,
-     "quantization": "RaBitQ+residual",
-     "rank": 7,
-     "recall": 0.9096,
-     "runs_in_series": 7,
-     "search_params": {
-      "probes": 13
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/vectorchord/result_20260925_open10m_20260925_ef13_vectorchord.json",
-     "version": "vchord 0.4.3 \u00b7 PostgreSQL 17.4",
-     "version_raw": "17.4 (Debian 17.4-1.pgdg120+2) / vchord 0.4.3",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "m": 16
-     },
-     "config": "HNSW float32",
-     "curve": [
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 7.4,
-       "params": {},
-       "peak_c": 20,
-       "qps": 266.9857,
-       "recall": 0.9618,
-       "source_file": "results/qdrant/result_20260922_open10m_20260921_ef100_qdrantlocal.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 8.9,
-       "params": {},
-       "peak_c": 10,
-       "qps": 186.3753,
-       "recall": 0.9747,
-       "source_file": "results/qdrant/result_20260922_open10m_20260921_ef150_qdrantlocal.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 10.5,
-       "params": {},
-       "peak_c": 10,
-       "qps": 143.0841,
-       "recall": 0.9809,
-       "source_file": "results/qdrant/result_20260922_open10m_20260921_ef200_qdrantlocal.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 14.1,
-       "params": {},
-       "peak_c": 10,
-       "qps": 98.0239,
-       "recall": 0.9876,
-       "source_file": "results/qdrant/result_20260922_open10m_20260921_ef300_qdrantlocal.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 21.1,
-       "params": {},
-       "peak_c": 5,
-       "qps": 60.5694,
-       "recall": 0.9931,
-       "source_file": "results/qdrant/result_20260922_open10m_20260921_ef500_qdrantlocal.json"
-      }
-     ],
-     "db": "QdrantLocal",
-     "display": "Qdrant (self-hosted) Standard_D16ads_v7",
-     "engine_id": "qdrant",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       120.8244,
-       248.6903,
-       261.3891,
-       266.9857,
-       265.2425,
-       263.3252,
-       260.2244,
-       257.4895
-      ]
-     },
-     "load_s": 5676.2988,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-22",
-     "met_recall_bar": true,
-     "p99_ms": 7.4,
-     "qps": 266.9857,
-     "quantization": "none (float32)",
-     "rank": 8,
-     "recall": 0.9618,
-     "runs_in_series": 5,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/qdrant/result_20260922_open10m_20260921_ef100_qdrantlocal.json",
-     "version": "1.19.1",
-     "version_raw": "1.19.1",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "m": 16
-     },
-     "config": "HNSW float32",
-     "curve": [
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 7.1,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 5,
-       "qps": 252.9067,
-       "recall": 0.9664,
-       "source_file": "results/chroma/result_20260922_open10m_20260921_chroma.json"
-      }
-     ],
-     "db": "Chroma",
-     "display": "Chroma Standard_D16ads_v7",
-     "engine_id": "chroma",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       167.4551,
-       252.9067,
-       250.8263,
-       250.2968,
-       249.7112,
-       249.6423,
-       248.5272,
-       247.8135
-      ]
-     },
-     "load_s": 39261.7698,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-21",
-     "met_recall_bar": true,
-     "p99_ms": 7.1,
-     "qps": 252.9067,
-     "quantization": "none (float32)",
-     "rank": 9,
-     "recall": 0.9664,
-     "runs_in_series": 1,
-     "search_params": {
-      "ef_search": 500
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/chroma/result_20260922_open10m_20260921_chroma.json",
-     "version": "1.0.0",
-     "version_raw": "1.0.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "index": "FLAT"
-     },
-     "config": "C-SPANN vector index, float32",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 11.3,
-       "params": {},
-       "peak_c": 20,
-       "qps": 488.3229,
-       "recall": 0.6664,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef64_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 19.2,
-       "params": {},
-       "peak_c": 10,
-       "qps": 357.1604,
-       "recall": 0.7566,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef128_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 26.8,
-       "params": {},
-       "peak_c": 10,
-       "qps": 226.6347,
-       "recall": 0.8331,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef256_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 41.6,
-       "params": {},
-       "peak_c": 10,
-       "qps": 136.4482,
-       "recall": 0.8936,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef512_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 47.4,
-       "params": {},
-       "peak_c": 10,
-       "qps": 114.0523,
-       "recall": 0.9102,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef645_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 59.3,
-       "params": {},
-       "peak_c": 10,
-       "qps": 93.2852,
-       "recall": 0.9256,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef813_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 70.0,
-       "params": {},
-       "peak_c": 10,
-       "qps": 76.4782,
-       "recall": 0.9384,
-       "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef1024_cockroachdb.json"
-      }
-     ],
-     "db": "CockroachDB",
-     "display": "CockroachDB Standard_D16ads_v7",
-     "engine_id": "cockroachdb",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": "FLAT",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       26.907,
-       90.4067,
-       114.0523,
-       111.182,
-       105.2635,
-       98.7266,
-       89.4693,
-       78.6001
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 47.4,
-     "qps": 114.0523,
-     "quantization": "none (float32)",
-     "rank": 10,
-     "recall": 0.9102,
-     "runs_in_series": 7,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/cockroachdb/result_20260925_open10m_20260925_ef645_cockroachdb.json",
-     "version": "26.2.6",
-     "version_raw": "v26.2.6",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {},
-     "config": "HNSW ann_index, float32",
-     "curve": [
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 109.5,
-       "params": {},
-       "peak_c": 40,
-       "qps": 100.8366,
-       "recall": 0.9407,
-       "source_file": "results/doris/result_20260922_open10m_20260921_ef32_doris.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 112.6,
-       "params": {},
-       "peak_c": 30,
-       "qps": 93.9803,
-       "recall": 0.9659,
-       "source_file": "results/doris/result_20260922_open10m_20260921_ef64_doris.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 80.4,
-       "params": {},
-       "peak_c": 20,
-       "qps": 111.0745,
-       "recall": 0.9816,
-       "source_file": "results/doris/result_20260922_open10m_20260921_ef128_doris.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 104.0,
-       "params": {},
-       "peak_c": 20,
-       "qps": 65.6262,
-       "recall": 0.9913,
-       "source_file": "results/doris/result_20260922_open10m_20260921_ef256_doris.json"
-      },
-      {
-       "measured": "2026-09-22",
-       "p99_ms": 143.0,
-       "params": {},
-       "peak_c": 20,
-       "qps": 39.8789,
-       "recall": 0.9958,
-       "source_file": "results/doris/result_20260922_open10m_20260921_ef500_doris.json"
-      }
-     ],
-     "db": "Doris",
-     "display": "Apache Doris Standard_D16ads_v7",
-     "engine_id": "doris",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       8.2924,
-       45.7354,
-       69.4594,
-       111.0745,
-       107.1303,
-       110.5669,
-       106.8141,
-       76.1253
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-22",
-     "met_recall_bar": true,
-     "p99_ms": 80.4,
-     "qps": 111.0745,
-     "quantization": "none (float32)",
-     "rank": 11,
-     "recall": 0.9816,
-     "runs_in_series": 5,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/doris/result_20260922_open10m_20260921_ef128_doris.json",
-     "version": "4.1.4-rc04",
-     "version_raw": "doris version doris-4.1.4-rc04-ad35a140c7f",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {},
-     "config": "HNSW on a TiFlash replica, float32 (the client sets no index parameters)",
-     "curve": [
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 31.6,
-       "params": {},
-       "peak_c": 30,
-       "qps": 92.6825,
-       "recall": 0.9141,
-       "source_file": "results/tidb/result_20260922_open10m_20260921_tidb.json"
-      }
-     ],
-     "db": "TiDB",
-     "display": "TiDB Standard_D16ads_v7",
-     "engine_id": "tidb",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       1.131,
-       81.7351,
-       89.3338,
-       91.4559,
-       92.6825,
-       86.2283,
-       91.5279,
-       65.4475
-      ]
-     },
-     "load_s": 15540.8372,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-21",
-     "met_recall_bar": true,
-     "p99_ms": 31.6,
-     "qps": 92.6825,
-     "quantization": "not disclosed",
-     "rank": 12,
-     "recall": 0.9141,
-     "runs_in_series": 1,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/tidb/result_20260922_open10m_20260921_tidb.json",
-     "version": "8.5.1",
-     "version_raw": "8.0.11-TiDB-v8.5.1",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "index": "DISKANN",
-      "num_neighbors": 50
-     },
-     "config": "StreamingDiskANN, memory_optimized storage (SBQ), rescore 400",
-     "curve": [
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 42.3,
-       "params": {
-        "search_list_size": 100
-       },
-       "peak_c": 20,
-       "qps": 552.8437,
-       "recall": 0.7553,
-       "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef50_pgvectorscale.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 43.5,
-       "params": {
-        "search_list_size": 100
-       },
-       "peak_c": 20,
-       "qps": 500.8497,
-       "recall": 0.7553,
-       "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef75_pgvectorscale.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 44.9,
-       "params": {
-        "search_list_size": 100
-       },
-       "peak_c": 20,
-       "qps": 519.5946,
-       "recall": 0.7557,
-       "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef100_pgvectorscale.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 45.5,
-       "params": {
-        "search_list_size": 100
-       },
-       "peak_c": 20,
-       "qps": 482.7887,
-       "recall": 0.7559,
-       "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef150_pgvectorscale.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 50.5,
-       "params": {
-        "search_list_size": 100
-       },
-       "peak_c": 20,
-       "qps": 429.6242,
-       "recall": 0.7564,
-       "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef250_pgvectorscale.json"
-      }
-     ],
-     "db": "PgVectorScale",
-     "display": "pgvectorscale Standard_D16ads_v7",
-     "engine_id": "pgvectorscale",
-     "flags": [],
-     "group": "no_rank",
-     "hw": "same",
-     "index": "DISKANN",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       34.7189,
-       169.0375,
-       313.4574,
-       429.6242,
-       396.5691,
-       368.1789,
-       331.37,
-       310.6388
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-21",
-     "met_recall_bar": false,
-     "p99_ms": 50.5,
-     "qps": 429.6242,
-     "quantization": "SBQ+rescore=400",
-     "recall": 0.7564,
-     "runs_in_series": 5,
-     "search_params": {
-      "search_list_size": 100
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvectorscale/result_20260922_open10m_20260921_ef250_pgvectorscale.json",
-     "version": "vectorscale 0.9.1 \u00b7 PostgreSQL 17.11",
-     "version_raw": "17.11 (Ubuntu 17.11-1.pgdg22.04+2) / vectorscale 0.9.1",
-     "vm": "Standard_D16ads_v7"
-    }
-   ],
-   "rows": 10000000
-  },
-  "5": {
-   "case": "Search Performance Test (1M Dataset, 768 Dim)",
-   "case_id": 5,
-   "dataset": "Cohere",
-   "dim": 768,
-   "entries": [
-    {
-     "age_months": 0,
-     "build_params": {},
-     "config": "resident HNSW, Infino stores vectors as Sq16 internally (hnsw_ivf)",
-     "curve": [
-      {
-       "measured": "2026-09-25",
+       "measured": "2026-12-09",
        "p99_ms": 0.9,
        "params": {
-        "ef": 100
-       },
-       "peak_c": 20,
-       "qps": 11088.6752,
-       "recall": 0.8802,
-       "source_file": "results/infino/result_20260925_open_20260925_ef100_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.0,
-       "params": {
-        "ef": 112
-       },
-       "peak_c": 20,
-       "qps": 9782.2858,
-       "recall": 0.9167,
-       "source_file": "results/infino/result_20260925_open_20260925_ef112_infino.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.0,
-       "params": {
         "ef": 128
        },
-       "peak_c": 30,
-       "qps": 8702.1368,
-       "recall": 0.9421,
-       "source_file": "results/infino/result_20260925_open_20260925_ef128_infino.json"
+       "peak_c": 10,
+       "qps": 11173.9527,
+       "recall": 0.8792,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef128_infino.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.1,
+       "measured": "2026-12-09",
+       "p99_ms": 1.0,
        "params": {
         "ef": 150
        },
-       "peak_c": 30,
-       "qps": 7740.5694,
-       "recall": 0.9586,
-       "source_file": "results/infino/result_20260925_open_20260925_ef150_infino.json"
+       "peak_c": 10,
+       "qps": 9775.803,
+       "recall": 0.901,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef150_infino.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.4,
+       "measured": "2026-12-09",
+       "p99_ms": 1.2,
        "params": {
         "ef": 200
        },
-       "peak_c": 30,
-       "qps": 6189.5519,
-       "recall": 0.9749,
-       "source_file": "results/infino/result_20260925_open_20260925_ef200_infino.json"
+       "peak_c": 10,
+       "qps": 8459.6539,
+       "recall": 0.9274,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef200_infino.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.9,
+       "measured": "2026-12-09",
+       "p99_ms": 1.6,
        "params": {
         "ef": 300
        },
        "peak_c": 20,
-       "qps": 4449.305,
-       "recall": 0.9855,
-       "source_file": "results/infino/result_20260925_open_20260925_ef300_infino.json"
+       "qps": 5663.8502,
+       "recall": 0.9515,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef300_infino.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 2.8,
+       "measured": "2026-12-09",
+       "p99_ms": 2.3,
        "params": {
         "ef": 500
        },
-       "peak_c": 30,
-       "qps": 3400.6129,
-       "recall": 0.9928,
-       "source_file": "results/infino/result_20260925_open_20260925_ef500_infino.json"
+       "peak_c": 10,
+       "qps": 3868.5333,
+       "recall": 0.9705,
+       "source_file": "results/infino/result_20261209_open10m_20261209_ef500_infino.json"
       }
      ],
      "db": "Infino",
@@ -1661,14 +109,14 @@
        80
       ],
       "q": [
-       1221.5337,
-       6018.4549,
-       8982.065,
-       9782.2858,
-       9595.5854,
-       8947.0916,
-       8849.2841,
-       8830.6567
+       1035.0852,
+       6130.5889,
+       9775.803,
+       9675.0151,
+       8918.1585,
+       8744.2774,
+       8682.4432,
+       8797.0916
       ]
      },
      "load_s": 0.0,
@@ -1678,161 +126,21 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-25",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
      "p99_ms": 1.0,
-     "qps": 9782.2858,
+     "qps": 9775.803,
      "quantization": "not disclosed",
      "rank": 1,
-     "recall": 0.9167,
+     "recall": 0.901,
      "runs_in_series": 7,
      "search_params": {
-      "ef": 112
+      "ef": 150
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/infino/result_20260925_open_20260925_ef112_infino.json",
-     "version": "0.8.0",
-     "version_raw": "0.8.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "efConstruction": 300,
-      "index": "HNSW_SQ",
-      "m": 16
-     },
-     "config": "HNSW_SQ, M 16, efConstruction 300",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.0,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 40,
-       "qps": 9773.6028,
-       "recall": 0.8863,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef100_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.0,
-       "params": {
-        "ef_search": 112
-       },
-       "peak_c": 40,
-       "qps": 9338.5779,
-       "recall": 0.8986,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef112_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.0,
-       "params": {
-        "ef_search": 128
-       },
-       "peak_c": 40,
-       "qps": 8882.9878,
-       "recall": 0.9115,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef128_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.1,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 60,
-       "qps": 8305.7136,
-       "recall": 0.925,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef150_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.2,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 60,
-       "qps": 7282.2916,
-       "recall": 0.9438,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef200_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 1.6,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 60,
-       "qps": 5845.9424,
-       "recall": 0.9611,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef300_oceanbase.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.1,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 60,
-       "qps": 4199.5952,
-       "recall": 0.9738,
-       "source_file": "results/oceanbase/result_20260925_open_20260925_ef500_oceanbase.json"
-      }
-     ],
-     "db": "OceanBase",
-     "display": "OceanBase Standard_D16ads_v7",
-     "engine_id": "oceanbase",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW_SQ",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       1102.4837,
-       4732.6663,
-       7738.7576,
-       8473.2891,
-       8793.717,
-       8882.9878,
-       8850.6436,
-       8782.3659
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 1.0,
-     "qps": 8882.9878,
-     "quantization": "SQ",
-     "rank": 2,
-     "recall": 0.9115,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef_search": 128
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/oceanbase/result_20260925_open_20260925_ef128_oceanbase.json",
-     "version": "4.4.2.1",
-     "version_raw": "5.7.25-OceanBase_CE-v4.4.2.1",
+     "source_file": "results/infino/result_20261209_open10m_20261209_ef150_infino.json",
+     "version": "0.13.5",
+     "version_raw": "0.13.5",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -1845,59 +153,59 @@
      "config": "int8_hnsw with rescore, oversample 2.0",
      "curve": [
       {
-       "measured": "2026-09-21",
-       "p99_ms": 1.6,
+       "measured": "2026-12-09",
+       "p99_ms": 169.9,
        "params": {
         "num_candidates": 100
        },
        "peak_c": 40,
-       "qps": 5641.1089,
-       "recall": 0.9323,
-       "source_file": "results/elasticsearch/result_20260921_open_20260921_ef100_elasticcloud.json"
+       "qps": 5038.8842,
+       "recall": 0.8819,
+       "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef100_elasticcloud.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 1.6,
+       "measured": "2026-12-09",
+       "p99_ms": 171.9,
        "params": {
         "num_candidates": 150
        },
-       "peak_c": 30,
-       "qps": 5479.1816,
-       "recall": 0.9323,
-       "source_file": "results/elasticsearch/result_20260921_open_20260921_ef150_elasticcloud.json"
+       "peak_c": 40,
+       "qps": 5084.8421,
+       "recall": 0.8819,
+       "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef150_elasticcloud.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 1.6,
+       "measured": "2026-12-09",
+       "p99_ms": 168.2,
        "params": {
         "num_candidates": 200
        },
-       "peak_c": 30,
-       "qps": 5727.8413,
-       "recall": 0.9323,
-       "source_file": "results/elasticsearch/result_20260921_open_20260921_ef200_elasticcloud.json"
+       "peak_c": 40,
+       "qps": 5054.8676,
+       "recall": 0.8819,
+       "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef200_elasticcloud.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 1.9,
+       "measured": "2026-12-09",
+       "p99_ms": 200.6,
        "params": {
         "num_candidates": 300
        },
-       "peak_c": 30,
-       "qps": 5115.2318,
-       "recall": 0.9523,
-       "source_file": "results/elasticsearch/result_20260921_open_20260921_ef300_elasticcloud.json"
+       "peak_c": 40,
+       "qps": 4560.2703,
+       "recall": 0.905,
+       "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef300_elasticcloud.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 2.5,
+       "measured": "2026-12-09",
+       "p99_ms": 265.4,
        "params": {
         "num_candidates": 500
        },
        "peak_c": 40,
-       "qps": 4414.4368,
-       "recall": 0.9674,
-       "source_file": "results/elasticsearch/result_20260921_open_20260921_ef500_elasticcloud.json"
+       "qps": 3949.7793,
+       "recall": 0.9279,
+       "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef500_elasticcloud.json"
       }
      ],
      "db": "ElasticCloud",
@@ -1919,14 +227,14 @@
        80
       ],
       "q": [
-       728.9409,
-       3016.2956,
-       5055.1421,
-       5582.772,
-       5727.8413,
-       5673.0828,
-       5523.7929,
-       5442.1585
+       410.8798,
+       2336.3251,
+       3828.0182,
+       4278.6918,
+       4457.6792,
+       4560.2703,
+       912.0191,
+       110.1185
       ]
      },
      "load_s": 0.0,
@@ -1936,1091 +244,21 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-21",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 1.6,
-     "qps": 5727.8413,
+     "p99_ms": 200.6,
+     "qps": 4560.2703,
      "quantization": "int8+rescore",
-     "rank": 3,
-     "recall": 0.9323,
+     "rank": 2,
+     "recall": 0.905,
      "runs_in_series": 5,
      "search_params": {
-      "num_candidates": 200
+      "num_candidates": 300
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/elasticsearch/result_20260921_open_20260921_ef200_elasticcloud.json",
-     "version": "9.5.1",
-     "version_raw": "9.5.1",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "efConstruction": 300,
-      "index": "HNSW_SQ"
-     },
-     "config": "HNSW_SQ, SQ4U with FP16 refinement, refine_k 2",
-     "curve": [
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 1.6,
-       "params": {
-        "ef": 100
-       },
-       "peak_c": 40,
-       "qps": 5570.3417,
-       "recall": 0.9427,
-       "source_file": "results/milvus/result_20260921_open_20260921_ef100_milvus.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 1.5,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 40,
-       "qps": 5552.4968,
-       "recall": 0.9427,
-       "source_file": "results/milvus/result_20260921_open_20260921_ef150_milvus.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 1.7,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 60,
-       "qps": 5518.9639,
-       "recall": 0.9427,
-       "source_file": "results/milvus/result_20260921_open_20260921_ef200_milvus.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 2.0,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 60,
-       "qps": 4973.5322,
-       "recall": 0.9614,
-       "source_file": "results/milvus/result_20260921_open_20260921_ef300_milvus.json"
-      },
-      {
-       "measured": "2026-09-21",
-       "p99_ms": 2.6,
-       "params": {
-        "ef": 500
-       },
-       "peak_c": 60,
-       "qps": 4174.1289,
-       "recall": 0.9753,
-       "source_file": "results/milvus/result_20260921_open_20260921_ef500_milvus.json"
-      }
-     ],
-     "db": "Milvus",
-     "display": "Milvus Standard_D16ads_v7",
-     "engine_id": "milvus",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW_SQ",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       831.5079,
-       3169.845,
-       4930.7361,
-       5443.9266,
-       5499.4175,
-       5570.3417,
-       5561.6949,
-       5473.6615
-      ]
-     },
-     "load_s": 512.0749,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-21",
-     "met_recall_bar": true,
-     "p99_ms": 1.6,
-     "qps": 5570.3417,
-     "quantization": "SQ4U+refine=FP16",
-     "rank": 4,
-     "recall": 0.9427,
-     "runs_in_series": 5,
-     "search_params": {
-      "ef": 100
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/milvus/result_20260921_open_20260921_ef100_milvus.json",
-     "version": "2.6.14",
-     "version_raw": "v2.6.14",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "ef_construction": 300,
-      "index": "hnsw",
-      "m": 16
-     },
-     "config": "HNSW on halfvec (fp16)",
-     "curve": [
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 5.0,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 20,
-       "qps": 4142.0356,
-       "recall": 0.9095,
-       "source_file": "results/pgvector/result_20260918_open_20260918_ef100_pgvector.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 6.1,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 20,
-       "qps": 2960.6609,
-       "recall": 0.9444,
-       "source_file": "results/pgvector/result_20260918_open_20260918_ef150_pgvector.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 7.4,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 20,
-       "qps": 2300.9014,
-       "recall": 0.9602,
-       "source_file": "results/pgvector/result_20260918_open_20260918_ef200_pgvector.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 9.3,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 20,
-       "qps": 1565.826,
-       "recall": 0.9761,
-       "source_file": "results/pgvector/result_20260918_open_20260918_ef300_pgvector.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 14.0,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 20,
-       "qps": 980.7213,
-       "recall": 0.9872,
-       "source_file": "results/pgvector/result_20260918_open_20260918_ef500_pgvector.json"
-      }
-     ],
-     "db": "PgVector",
-     "display": "pgvector Standard_D16ads_v7",
-     "engine_id": "pgvector",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "hnsw",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       371.9188,
-       1683.7154,
-       2925.3255,
-       4142.0356,
-       3980.499,
-       3818.3967,
-       3609.828,
-       3488.795
-      ]
-     },
-     "load_s": 339.0442,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-18",
-     "met_recall_bar": true,
-     "p99_ms": 5.0,
-     "qps": 4142.0356,
-     "quantization": "halfvec",
-     "rank": 5,
-     "recall": 0.9095,
-     "runs_in_series": 5,
-     "search_params": {
-      "ef_search": 100
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvector/result_20260918_open_20260918_ef100_pgvector.json",
-     "version": "pgvector 0.8.6 \u00b7 PostgreSQL 17.11",
-     "version_raw": "17.11 (Debian 17.11-1.pgdg12+2) / pgvector 0.8.6",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "ef_construction": 300,
-      "index": "HNSW",
-      "m": 16
-     },
-     "config": "HNSW, no quantization, vectors 0.4.0",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.5,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 20,
-       "qps": 3498.4332,
-       "recall": 0.8807,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef100_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.7,
-       "params": {
-        "ef_search": 112
-       },
-       "peak_c": 20,
-       "qps": 3394.2189,
-       "recall": 0.8946,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef112_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.7,
-       "params": {
-        "ef_search": 128
-       },
-       "peak_c": 20,
-       "qps": 3268.3134,
-       "recall": 0.9081,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef128_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 2.9,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 20,
-       "qps": 3046.8067,
-       "recall": 0.9243,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef150_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 3.2,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 20,
-       "qps": 2673.5488,
-       "recall": 0.9441,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef200_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 3.6,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 20,
-       "qps": 2128.6577,
-       "recall": 0.9643,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef300_pgvectors.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 4.5,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 80,
-       "qps": 1680.9597,
-       "recall": 0.9791,
-       "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef500_pgvectors.json"
-      }
-     ],
-     "db": "PgVectoRS",
-     "display": "pgvecto.rs Standard_D16ads_v7",
-     "engine_id": "pgvecto-rs",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       566.85,
-       2356.6521,
-       3172.5795,
-       3268.3134,
-       2885.6364,
-       2758.77,
-       2579.6908,
-       2486.2556
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 2.7,
-     "qps": 3268.3134,
-     "quantization": "trivial",
-     "rank": 6,
-     "recall": 0.9081,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef_search": 128
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvecto-rs/result_20260925_open_20260925_ef128_pgvectors.json",
-     "version": "vectors 0.4.0 \u00b7 PostgreSQL 16.8",
-     "version_raw": "16.8 (Debian 16.8-1.pgdg120+1) / vectors 0.4.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "index": "HNSW"
-     },
-     "config": "HNSW, MariaDB stores vectors as binary16 internally",
-     "curve": [
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 6.2,
-       "params": {
-        "ef_search": 100
-       },
-       "peak_c": 10,
-       "qps": 2895.9858,
-       "recall": 0.9494,
-       "source_file": "results/mariadb/result_20260918_open_20260918_ef100_mariadb.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 8.5,
-       "params": {
-        "ef_search": 150
-       },
-       "peak_c": 10,
-       "qps": 2106.3888,
-       "recall": 0.9599,
-       "source_file": "results/mariadb/result_20260918_open_20260918_ef150_mariadb.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 10.5,
-       "params": {
-        "ef_search": 200
-       },
-       "peak_c": 10,
-       "qps": 1713.8016,
-       "recall": 0.9654,
-       "source_file": "results/mariadb/result_20260918_open_20260918_ef200_mariadb.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 14.1,
-       "params": {
-        "ef_search": 300
-       },
-       "peak_c": 10,
-       "qps": 1155.0241,
-       "recall": 0.9714,
-       "source_file": "results/mariadb/result_20260918_open_20260918_ef300_mariadb.json"
-      },
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 20.2,
-       "params": {
-        "ef_search": 500
-       },
-       "peak_c": 10,
-       "qps": 707.6792,
-       "recall": 0.9776,
-       "source_file": "results/mariadb/result_20260918_open_20260918_ef500_mariadb.json"
-      }
-     ],
-     "db": "MariaDB",
-     "display": "MariaDB Standard_D16ads_v7",
-     "engine_id": "mariadb",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": "HNSW",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       287.4957,
-       1859.3149,
-       2895.9858,
-       2857.0284,
-       2798.5414,
-       2758.9627,
-       2708.0477,
-       2697.2422
-      ]
-     },
-     "load_s": 867.7121,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-18",
-     "met_recall_bar": true,
-     "p99_ms": 6.2,
-     "qps": 2895.9858,
-     "quantization": "none (float32)",
-     "rank": 7,
-     "recall": 0.9494,
-     "runs_in_series": 5,
-     "search_params": {
-      "ef_search": 100
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/mariadb/result_20260918_open_20260918_ef100_mariadb.json",
-     "version": "11.8.9",
-     "version_raw": "11.8.9-MariaDB-ubu2404",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "ef_construction": 300,
-      "index": "IVF_HNSW_SQ",
-      "m": 16
-     },
-     "config": "IVF_HNSW_SQ (scalar quantization)",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 4.8,
-       "params": {
-        "ef": 100
-       },
-       "peak_c": 30,
-       "qps": 2719.4445,
-       "recall": 0.8895,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef100_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.3,
-       "params": {
-        "ef": 112
-       },
-       "peak_c": 30,
-       "qps": 2650.5027,
-       "recall": 0.9014,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef112_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 6.7,
-       "params": {
-        "ef": 128
-       },
-       "peak_c": 40,
-       "qps": 2424.1151,
-       "recall": 0.9136,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef128_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.2,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 30,
-       "qps": 2552.655,
-       "recall": 0.9253,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef150_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 6.5,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 30,
-       "qps": 2418.1423,
-       "recall": 0.9413,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef200_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.8,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 30,
-       "qps": 2274.4422,
-       "recall": 0.957,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef300_lancedb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 6.3,
-       "params": {
-        "ef": 500
-       },
-       "peak_c": 30,
-       "qps": 1931.2777,
-       "recall": 0.9668,
-       "source_file": "results/lancedb/result_20260925_open_20260925_ef500_lancedb.json"
-      }
-     ],
-     "db": "LanceDB",
-     "display": "LanceDB Standard_D16ads_v7",
-     "engine_id": "lancedb",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "IVF_HNSW_SQ",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40
-      ],
-      "q": [
-       430.8006,
-       1424.3153,
-       1982.4759,
-       2042.7229,
-       2650.5027,
-       2462.8375
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 5.3,
-     "qps": 2650.5027,
-     "quantization": "SQ",
-     "rank": 8,
-     "recall": 0.9014,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef": 112
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/lancedb/result_20260925_open_20260925_ef112_lancedb.json",
-     "version": "0.39.0",
-     "version_raw": "0.39.0",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "index": "vchordrq"
-     },
-     "config": "vchordrq (RaBitQ) with residual quantization",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 7.2,
-       "params": {
-        "probes": 10
-       },
-       "peak_c": 20,
-       "qps": 3025.1197,
-       "recall": 0.8238,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef10_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.0,
-       "params": {
-        "probes": 13
-       },
-       "peak_c": 20,
-       "qps": 2552.073,
-       "recall": 0.8571,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef13_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.2,
-       "params": {
-        "probes": 16
-       },
-       "peak_c": 20,
-       "qps": 2224.3529,
-       "recall": 0.8799,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef16_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 10.2,
-       "params": {
-        "probes": 20
-       },
-       "peak_c": 20,
-       "qps": 1896.7695,
-       "recall": 0.9022,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef20_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 11.1,
-       "params": {
-        "probes": 25
-       },
-       "peak_c": 20,
-       "qps": 1610.6681,
-       "recall": 0.9211,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef25_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 12.5,
-       "params": {
-        "probes": 32
-       },
-       "peak_c": 20,
-       "qps": 1346.3882,
-       "recall": 0.9378,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef32_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 13.9,
-       "params": {
-        "probes": 40
-       },
-       "peak_c": 20,
-       "qps": 1155.5369,
-       "recall": 0.9514,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef40_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 19.8,
-       "params": {
-        "probes": 80
-       },
-       "peak_c": 20,
-       "qps": 697.1877,
-       "recall": 0.9777,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef80_vectorchord.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 26.7,
-       "params": {
-        "probes": 160
-       },
-       "peak_c": 20,
-       "qps": 420.0505,
-       "recall": 0.99,
-       "source_file": "results/vectorchord/result_20260925_open_20260925b_ef160_vectorchord.json"
-      }
-     ],
-     "db": "VectorChord",
-     "display": "VectorChord Standard_D16ads_v7",
-     "engine_id": "vectorchord",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": "vchordrq",
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       213.0416,
-       892.4974,
-       1469.3087,
-       1896.7695,
-       1834.225,
-       1809.2431,
-       1745.8496,
-       1716.7987
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 10.2,
-     "qps": 1896.7695,
-     "quantization": "RaBitQ+residual",
-     "rank": 9,
-     "recall": 0.9022,
-     "runs_in_series": 9,
-     "search_params": {
-      "probes": 20
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/vectorchord/result_20260925_open_20260925b_ef20_vectorchord.json",
-     "version": "vchord 0.4.3 \u00b7 PostgreSQL 17.4",
-     "version_raw": "17.4 (Debian 17.4-1.pgdg120+2) / vchord 0.4.3",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "efConstruction": 300
-     },
-     "config": "HNSW float32",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.6,
-       "params": {
-        "ef": 100
-       },
-       "peak_c": 20,
-       "qps": 1510.127,
-       "recall": 0.8766,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef100_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.7,
-       "params": {
-        "ef": 126
-       },
-       "peak_c": 30,
-       "qps": 1418.5357,
-       "recall": 0.9037,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef126_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 6.4,
-       "params": {
-        "ef": 159
-       },
-       "peak_c": 30,
-       "qps": 1365.3394,
-       "recall": 0.9255,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef159_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 6.9,
-       "params": {
-        "ef": 200
-       },
-       "peak_c": 20,
-       "qps": 1302.8517,
-       "recall": 0.9434,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef200_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.6,
-       "params": {
-        "ef": 400
-       },
-       "peak_c": 30,
-       "qps": 1043.2678,
-       "recall": 0.9758,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef400_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 12.0,
-       "params": {
-        "ef": 800
-       },
-       "peak_c": 40,
-       "qps": 776.5094,
-       "recall": 0.9899,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef800_weaviatecloud.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 19.0,
-       "params": {
-        "ef": 1600
-       },
-       "peak_c": 20,
-       "qps": 507.3882,
-       "recall": 0.9957,
-       "source_file": "results/weaviate/result_20260925_open_20260925_ef1600_weaviatecloud.json"
-      }
-     ],
-     "db": "WeaviateCloud",
-     "display": "Weaviate (self-hosted) Standard_D16ads_v7",
-     "engine_id": "weaviate",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       207.4371,
-       814.1025,
-       1264.2638,
-       1410.7667,
-       1418.5357,
-       1399.0584,
-       1396.8922,
-       1386.0598
-      ]
-     },
-     "load_s": 1086.6274,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 5.7,
-     "qps": 1418.5357,
-     "quantization": "none (float32)",
-     "rank": 10,
-     "recall": 0.9037,
-     "runs_in_series": 7,
-     "search_params": {
-      "ef": 126
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/weaviate/result_20260925_open_20260925_ef126_weaviatecloud.json",
-     "version": "1.28.2",
-     "version_raw": "1.28.2",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {
-      "M": 16,
-      "efConstruction": 300
-     },
-     "config": "HNSW + scalar quantization (fp16), force-merge to 1 segment",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.8,
-       "params": {
-        "efSearch": 100
-       },
-       "peak_c": 30,
-       "qps": 1173.2506,
-       "recall": 0.8865,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef100_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.9,
-       "params": {
-        "efSearch": 112
-       },
-       "peak_c": 30,
-       "qps": 1156.7806,
-       "recall": 0.8999,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef112_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 8.9,
-       "params": {
-        "efSearch": 128
-       },
-       "peak_c": 30,
-       "qps": 1139.1374,
-       "recall": 0.9133,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef128_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.1,
-       "params": {
-        "efSearch": 150
-       },
-       "peak_c": 30,
-       "qps": 1140.8155,
-       "recall": 0.9272,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef150_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.2,
-       "params": {
-        "efSearch": 200
-       },
-       "peak_c": 30,
-       "qps": 1123.9175,
-       "recall": 0.9478,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef200_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 9.6,
-       "params": {
-        "efSearch": 300
-       },
-       "peak_c": 60,
-       "qps": 1089.4957,
-       "recall": 0.9678,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef300_ossopensearch.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 10.5,
-       "params": {
-        "efSearch": 500
-       },
-       "peak_c": 40,
-       "qps": 1026.3768,
-       "recall": 0.9816,
-       "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef500_ossopensearch.json"
-      }
-     ],
-     "db": "OSSOpenSearch",
-     "display": "OpenSearch (self-hosted) Standard_D16ads_v7",
-     "engine_id": "opensearch-selfhosted",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       117.4125,
-       543.7613,
-       911.1177,
-       1123.2348,
-       1140.8155,
-       1134.115,
-       1136.8808,
-       1129.4554
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 9.1,
-     "qps": 1140.8155,
-     "quantization": "FaissSQfp16",
-     "rank": 11,
-     "recall": 0.9272,
-     "runs_in_series": 7,
-     "search_params": {
-      "efSearch": 150
-     },
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/opensearch-selfhosted/result_20260925_open_20260925_ef150_ossopensearch.json",
-     "version": "3.8.0",
-     "version_raw": "3.8.0",
+     "source_file": "results/elasticsearch/result_20261209_open10m_20261209_ef300_elasticcloud.json",
+     "version": "9.6.0",
+     "version_raw": "9.6.0",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -3033,81 +271,81 @@
      "config": "HNSW float32 (the client offers FLOAT32 or FLOAT64 only)",
      "curve": [
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.5,
+       "measured": "2026-12-09",
+       "p99_ms": 1.8,
        "params": {
         "ef": 100
        },
-       "peak_c": 5,
-       "qps": 1284.1268,
-       "recall": 0.8761,
-       "source_file": "results/redis/result_20260925_open_20260925_ef100_redis.json"
+       "peak_c": 10,
+       "qps": 3786.2857,
+       "recall": 0.8433,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef100_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.6,
+       "measured": "2026-12-09",
+       "p99_ms": 1.8,
        "params": {
         "ef": 112
        },
-       "peak_c": 5,
-       "qps": 1223.2733,
-       "recall": 0.8903,
-       "source_file": "results/redis/result_20260925_open_20260925_ef112_redis.json"
+       "peak_c": 10,
+       "qps": 3917.0663,
+       "recall": 0.8576,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef112_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.7,
+       "measured": "2026-12-09",
+       "p99_ms": 2.0,
        "params": {
         "ef": 128
        },
-       "peak_c": 5,
-       "qps": 1107.6767,
-       "recall": 0.9054,
-       "source_file": "results/redis/result_20260925_open_20260925_ef128_redis.json"
+       "peak_c": 10,
+       "qps": 3685.6803,
+       "recall": 0.8732,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef128_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 1.7,
+       "measured": "2026-12-09",
+       "p99_ms": 2.1,
        "params": {
         "ef": 150
        },
-       "peak_c": 5,
-       "qps": 991.2529,
-       "recall": 0.9208,
-       "source_file": "results/redis/result_20260925_open_20260925_ef150_redis.json"
+       "peak_c": 10,
+       "qps": 3462.6752,
+       "recall": 0.8896,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef150_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 2.0,
+       "measured": "2026-12-09",
+       "p99_ms": 2.5,
        "params": {
         "ef": 200
        },
-       "peak_c": 5,
-       "qps": 817.4071,
-       "recall": 0.9433,
-       "source_file": "results/redis/result_20260925_open_20260925_ef200_redis.json"
+       "peak_c": 10,
+       "qps": 3120.827,
+       "recall": 0.9149,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef200_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 2.4,
+       "measured": "2026-12-09",
+       "p99_ms": 2.9,
        "params": {
         "ef": 300
        },
-       "peak_c": 5,
-       "qps": 621.5578,
-       "recall": 0.9654,
-       "source_file": "results/redis/result_20260925_open_20260925_ef300_redis.json"
+       "peak_c": 20,
+       "qps": 2641.1351,
+       "recall": 0.9418,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef300_redis.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 3.3,
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
        "params": {
         "ef": 500
        },
-       "peak_c": 5,
-       "qps": 419.9797,
-       "recall": 0.9819,
-       "source_file": "results/redis/result_20260925_open_20260925_ef500_redis.json"
+       "peak_c": 60,
+       "qps": 2141.9862,
+       "recall": 0.963,
+       "source_file": "results/redis/result_20261209_open10m_20261209_ef500_redis.json"
       }
      ],
      "db": "Redis",
@@ -3131,14 +369,14 @@
        80
       ],
       "q": [
-       725.992,
-       1107.6767,
-       1084.4936,
-       1058.0758,
-       1063.4347,
-       1005.0492,
-       1007.7966,
-       1004.8905
+       516.5268,
+       2042.0714,
+       3120.827,
+       2966.0033,
+       2864.3992,
+       2812.7978,
+       2809.9837,
+       2825.1254
       ]
      },
      "load_s": 0.0,
@@ -3148,216 +386,117 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-25",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 1.7,
-     "qps": 1107.6767,
+     "p99_ms": 2.5,
+     "qps": 3120.827,
      "quantization": "none (float32)",
-     "rank": 12,
-     "recall": 0.9054,
+     "rank": 3,
+     "recall": 0.9149,
      "runs_in_series": 7,
      "search_params": {
-      "ef": 128
+      "ef": 200
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/redis/result_20260925_open_20260925_ef128_redis.json",
-     "version": "7.4.7",
-     "version_raw": "7.4.7",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {},
-     "config": "HNSW ann_index, float32",
-     "curve": [
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 50.0,
-       "params": {},
-       "peak_c": 80,
-       "qps": 990.0276,
-       "recall": 0.8897,
-       "source_file": "results/doris/result_20260925_open_20260925_ef32_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 50.4,
-       "params": {},
-       "peak_c": 80,
-       "qps": 937.7323,
-       "recall": 0.9091,
-       "source_file": "results/doris/result_20260925_open_20260925_ef40_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 50.2,
-       "params": {},
-       "peak_c": 80,
-       "qps": 873.2204,
-       "recall": 0.9268,
-       "source_file": "results/doris/result_20260925_open_20260925_ef51_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 50.8,
-       "params": {},
-       "peak_c": 80,
-       "qps": 811.765,
-       "recall": 0.943,
-       "source_file": "results/doris/result_20260925_open_20260925_ef64_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 52.8,
-       "params": {},
-       "peak_c": 80,
-       "qps": 593.2638,
-       "recall": 0.9734,
-       "source_file": "results/doris/result_20260925_open_20260925_ef128_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 55.6,
-       "params": {},
-       "peak_c": 60,
-       "qps": 387.9053,
-       "recall": 0.9881,
-       "source_file": "results/doris/result_20260925_open_20260925_ef256_doris.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 60.4,
-       "params": {},
-       "peak_c": 30,
-       "qps": 244.9431,
-       "recall": 0.9946,
-       "source_file": "results/doris/result_20260925_open_20260925_ef500_doris.json"
-      }
-     ],
-     "db": "Doris",
-     "display": "Apache Doris Standard_D16ads_v7",
-     "engine_id": "doris",
-     "flags": [
-      "no quantization"
-     ],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       20.8628,
-       97.54,
-       180.1547,
-       351.1223,
-       528.2521,
-       698.9052,
-       894.2906,
-       937.7323
-      ]
-     },
-     "load_s": 0.0,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-25",
-     "met_recall_bar": true,
-     "p99_ms": 50.4,
-     "qps": 937.7323,
-     "quantization": "none (float32)",
-     "rank": 13,
-     "recall": 0.9091,
-     "runs_in_series": 7,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/doris/result_20260925_open_20260925_ef40_doris.json",
-     "version": "4.1.4-rc04",
-     "version_raw": "doris version doris-4.1.4-rc04-ad35a140c7f",
+     "source_file": "results/redis/result_20261209_open10m_20261209_ef200_redis.json",
+     "version": "8.12.2",
+     "version_raw": "8.12.2",
      "vm": "Standard_D16ads_v7"
     },
     {
      "age_months": 0,
      "build_params": {
-      "index": "DISKANN",
-      "num_neighbors": 50
+      "ef_construction": 300,
+      "index": "hnsw",
+      "m": 16
      },
-     "config": "StreamingDiskANN, memory_optimized storage (SBQ), rescore 400",
+     "config": "HNSW on halfvec (fp16)",
      "curve": [
       {
-       "measured": "2026-09-21",
-       "p99_ms": 22.0,
+       "measured": "2026-12-09",
+       "p99_ms": 8.4,
        "params": {
-        "search_list_size": 100
+        "ef_search": 100
        },
        "peak_c": 20,
-       "qps": 751.1288,
-       "recall": 0.945,
-       "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef50_pgvectorscale.json"
+       "qps": 3614.332,
+       "recall": 0.8811,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef100_pgvector.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 21.8,
+       "measured": "2026-12-09",
+       "p99_ms": 9.2,
        "params": {
-        "search_list_size": 100
+        "ef_search": 112
        },
        "peak_c": 20,
-       "qps": 736.2385,
-       "recall": 0.9452,
-       "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef75_pgvectorscale.json"
+       "qps": 3287.5101,
+       "recall": 0.8923,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef112_pgvector.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 22.5,
+       "measured": "2026-12-09",
+       "p99_ms": 10.2,
        "params": {
-        "search_list_size": 100
+        "ef_search": 128
        },
        "peak_c": 20,
-       "qps": 724.1567,
-       "recall": 0.9456,
-       "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef100_pgvectorscale.json"
+       "qps": 2934.0218,
+       "recall": 0.905,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef128_pgvector.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 23.2,
+       "measured": "2026-12-09",
+       "p99_ms": 10.8,
        "params": {
-        "search_list_size": 100
+        "ef_search": 150
        },
        "peak_c": 20,
-       "qps": 682.7443,
-       "recall": 0.9459,
-       "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef150_pgvectorscale.json"
+       "qps": 2608.0351,
+       "recall": 0.9185,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef150_pgvector.json"
       },
       {
-       "measured": "2026-09-21",
-       "p99_ms": 27.1,
+       "measured": "2026-12-09",
+       "p99_ms": 14.1,
        "params": {
-        "search_list_size": 100
+        "ef_search": 200
        },
        "peak_c": 20,
-       "qps": 603.8905,
-       "recall": 0.9465,
-       "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef250_pgvectorscale.json"
+       "qps": 2013.1204,
+       "recall": 0.9391,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef200_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 17.2,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 20,
+       "qps": 1354.951,
+       "recall": 0.9588,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef300_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 27.5,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 20,
+       "qps": 741.5015,
+       "recall": 0.9748,
+       "source_file": "results/pgvector/result_20261209_open10m_20261209_ef500_pgvector.json"
       }
      ],
-     "db": "PgVectorScale",
-     "display": "pgvectorscale Standard_D16ads_v7",
-     "engine_id": "pgvectorscale",
+     "db": "PgVector",
+     "display": "pgvector Standard_D16ads_v7",
+     "engine_id": "pgvector",
      "flags": [],
      "group": "ranked",
      "hw": "same",
-     "index": "DISKANN",
+     "index": "hnsw",
      "ladder": {
       "c": [
        1,
@@ -3370,38 +509,437 @@
        80
       ],
       "q": [
-       64.2099,
-       301.2814,
-       536.9978,
-       751.1288,
-       721.8413,
-       679.0141,
-       647.1956,
-       625.3229
+       307.269,
+       1443.6464,
+       2336.5441,
+       2934.0218,
+       2719.4811,
+       2550.5204,
+       2321.7217,
+       2177.0768
       ]
      },
-     "load_s": 1724.7854,
+     "load_s": 0.0,
      "machine": {
       "disclosed": true,
       "ram_gb": 64,
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-21",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 22.0,
-     "qps": 751.1288,
-     "quantization": "SBQ+rescore=400",
-     "rank": 14,
-     "recall": 0.945,
-     "runs_in_series": 5,
+     "p99_ms": 10.2,
+     "qps": 2934.0218,
+     "quantization": "halfvec",
+     "rank": 4,
+     "recall": 0.905,
+     "runs_in_series": 7,
      "search_params": {
-      "search_list_size": 100
+      "ef_search": 128
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/pgvectorscale/result_20260921_open_20260921_ef50_pgvectorscale.json",
-     "version": "vectorscale 0.9.1 \u00b7 PostgreSQL 17.11",
-     "version_raw": "17.11 (Ubuntu 17.11-1.pgdg22.04+2) / vectorscale 0.9.1",
+     "source_file": "results/pgvector/result_20261209_open10m_20261209_ef128_pgvector.json",
+     "version": "pgvector 1.0.0 \u00b7 PostgreSQL 17.12",
+     "version_raw": "17.12 (Debian 17.12-1.pgdg13+1) / pgvector 1.0.0",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "index": "HNSW",
+      "m": 16
+     },
+     "config": "HNSW, no quantization, vectors 0.4.0",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.5,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 20,
+       "qps": 3197.9198,
+       "recall": 0.853,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef100_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.3,
+       "params": {
+        "ef_search": 112
+       },
+       "peak_c": 20,
+       "qps": 3084.9852,
+       "recall": 0.8668,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef112_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 50.3,
+       "params": {
+        "ef_search": 128
+       },
+       "peak_c": 20,
+       "qps": 2961.3704,
+       "recall": 0.8822,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef128_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 13.6,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 20,
+       "qps": 2781.2665,
+       "recall": 0.8971,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef150_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 18.8,
+       "params": {
+        "ef_search": 165
+       },
+       "peak_c": 20,
+       "qps": 2667.4054,
+       "recall": 0.9061,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef165_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 16.0,
+       "params": {
+        "ef_search": 182
+       },
+       "peak_c": 20,
+       "qps": 2684.4949,
+       "recall": 0.9143,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef182_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.1,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 20,
+       "qps": 2432.711,
+       "recall": 0.9214,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef200_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.3,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 20,
+       "qps": 1897.5516,
+       "recall": 0.9473,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef300_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 26.3,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 20,
+       "qps": 1306.0759,
+       "recall": 0.9671,
+       "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef500_pgvectors.json"
+      }
+     ],
+     "db": "PgVectoRS",
+     "display": "pgvecto.rs Standard_D16ads_v7",
+     "engine_id": "pgvecto-rs",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       398.8175,
+       1797.5939,
+       2472.0993,
+       2684.4949,
+       2305.5562,
+       2169.2169,
+       2033.5302,
+       100.4247
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 16.0,
+     "qps": 2684.4949,
+     "quantization": "trivial",
+     "rank": 5,
+     "recall": 0.9143,
+     "runs_in_series": 9,
+     "search_params": {
+      "ef_search": 182
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/pgvecto-rs/result_20261209_open10m_20261209_ef182_pgvectors.json",
+     "version": "vectors 0.4.0 \u00b7 PostgreSQL 16.8",
+     "version_raw": "16.8 (Debian 16.8-1.pgdg120+1) / vectors 0.4.0",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "HNSW_SQ"
+     },
+     "config": "HNSW_SQ, SQ4U with FP16 refinement, refine_k 2",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.2,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 80,
+       "qps": 2353.7505,
+       "recall": 0.9545,
+       "source_file": "results/milvus/result_20261209_open10m_20261209_ef100_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.1,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 80,
+       "qps": 2356.9406,
+       "recall": 0.9545,
+       "source_file": "results/milvus/result_20261209_open10m_20261209_ef150_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.2,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 80,
+       "qps": 2353.141,
+       "recall": 0.9545,
+       "source_file": "results/milvus/result_20261209_open10m_20261209_ef200_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.6,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 80,
+       "qps": 1904.1261,
+       "recall": 0.966,
+       "source_file": "results/milvus/result_20261209_open10m_20261209_ef300_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.6,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 60,
+       "qps": 1386.9518,
+       "recall": 0.9757,
+       "source_file": "results/milvus/result_20261209_open10m_20261209_ef500_milvus.json"
+      }
+     ],
+     "db": "Milvus",
+     "display": "Milvus Standard_D16ads_v7",
+     "engine_id": "milvus",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW_SQ",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       544.4894,
+       1557.4076,
+       1867.9649,
+       2115.8764,
+       2203.9946,
+       2257.9889,
+       2331.3384,
+       2356.9406
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 2.1,
+     "qps": 2356.9406,
+     "quantization": "SQ4U+refine=FP16",
+     "rank": 6,
+     "recall": 0.9545,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef": 150
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/milvus/result_20261209_open10m_20261209_ef150_milvus.json",
+     "version": "2.6.28",
+     "version_raw": "v2.6.28",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "index": "HNSW"
+     },
+     "config": "HNSW, MariaDB stores vectors as binary16 internally",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 11.7,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 40,
+       "qps": 1976.9559,
+       "recall": 0.9838,
+       "source_file": "results/mariadb/result_20261210_open10m_20261209_ef100_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 16.4,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 10,
+       "qps": 1420.5839,
+       "recall": 0.9904,
+       "source_file": "results/mariadb/result_20261210_open10m_20261209_ef150_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 21.0,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 20,
+       "qps": 1023.8981,
+       "recall": 0.9932,
+       "source_file": "results/mariadb/result_20261210_open10m_20261209_ef200_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 29.6,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 10,
+       "qps": 732.6329,
+       "recall": 0.9956,
+       "source_file": "results/mariadb/result_20261210_open10m_20261209_ef300_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 46.2,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 10,
+       "qps": 420.4667,
+       "recall": 0.9974,
+       "source_file": "results/mariadb/result_20261210_open10m_20261209_ef500_mariadb.json"
+      }
+     ],
+     "db": "MariaDB",
+     "display": "MariaDB Standard_D16ads_v7",
+     "engine_id": "mariadb",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       2.1729,
+       5.1063,
+       10.7886,
+       90.9215,
+       1471.5631,
+       1976.9559,
+       1929.343,
+       1911.6171
+      ]
+     },
+     "load_s": 26107.5204,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 11.7,
+     "qps": 1976.9559,
+     "quantization": "none (float32)",
+     "rank": 7,
+     "recall": 0.9838,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef_search": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/mariadb/result_20261210_open10m_20261209_ef100_mariadb.json",
+     "version": "13.1.2",
+     "version_raw": "13.1.2-MariaDB-ubu2604",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -3410,89 +948,161 @@
       "M": 16,
       "efConstruction": 300
      },
-     "config": "HNSW float32 (the only quantized option, binary, has no rescoring)",
+     "config": "HNSW + scalar quantization (fp16), force-merge to 1 segment",
      "curve": [
       {
-       "measured": "2026-09-25",
-       "p99_ms": 3.3,
+       "measured": "2026-12-09",
+       "p99_ms": 9.3,
        "params": {
-        "ef": 100
+        "efSearch": 100
+       },
+       "peak_c": 30,
+       "qps": 1093.1456,
+       "recall": 0.8586,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef100_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.3,
+       "params": {
+        "efSearch": 112
+       },
+       "peak_c": 60,
+       "qps": 1079.0345,
+       "recall": 0.8723,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef112_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.6,
+       "params": {
+        "efSearch": 128
+       },
+       "peak_c": 30,
+       "qps": 1066.3332,
+       "recall": 0.8861,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef128_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.2,
+       "params": {
+        "efSearch": 150
+       },
+       "peak_c": 20,
+       "qps": 1029.1564,
+       "recall": 0.9018,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef150_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.7,
+       "params": {
+        "efSearch": 200
        },
        "peak_c": 80,
-       "qps": 605.9356,
-       "recall": 0.8671,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef100_vespa.json"
+       "qps": 1001.2627,
+       "recall": 0.9254,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef200_ossopensearch.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 3.3,
+       "measured": "2026-12-09",
+       "p99_ms": 11.3,
        "params": {
-        "ef": 112
+        "efSearch": 300
        },
-       "peak_c": 40,
-       "qps": 655.0712,
-       "recall": 0.8819,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef112_vespa.json"
+       "peak_c": 80,
+       "qps": 948.9003,
+       "recall": 0.949,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef300_ossopensearch.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 5.7,
+       "measured": "2026-12-09",
+       "p99_ms": 12.1,
        "params": {
-        "ef": 128
+        "efSearch": 500
        },
-       "peak_c": 5,
-       "qps": 600.9217,
-       "recall": 0.898,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef128_vespa.json"
-      },
+       "peak_c": 80,
+       "qps": 878.5302,
+       "recall": 0.9685,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef500_ossopensearch.json"
+      }
+     ],
+     "db": "OSSOpenSearch",
+     "display": "OpenSearch (self-hosted) Standard_D16ads_v7",
+     "engine_id": "opensearch-selfhosted",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       109.6899,
+       475.3475,
+       801.4673,
+       1029.1564,
+       1017.2551,
+       1014.0071,
+       1017.1986,
+       1020.6552
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 10.2,
+     "qps": 1029.1564,
+     "quantization": "FaissSQfp16",
+     "rank": 8,
+     "recall": 0.9018,
+     "runs_in_series": 7,
+     "search_params": {
+      "efSearch": 150
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef150_ossopensearch.json",
+     "version": "3.10.1",
+     "version_raw": "3.10.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "efConstruction": 300
+     },
+     "config": "HNSW float32",
+     "curve": [
       {
-       "measured": "2026-09-25",
-       "p99_ms": 3.5,
-       "params": {
-        "ef": 150
-       },
-       "peak_c": 40,
-       "qps": 700.3633,
-       "recall": 0.9143,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef150_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 3.8,
+       "measured": "2026-12-09",
+       "p99_ms": 34.6,
        "params": {
         "ef": 200
        },
-       "peak_c": 5,
-       "qps": 629.5427,
-       "recall": 0.9385,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef200_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 4.3,
-       "params": {
-        "ef": 300
-       },
-       "peak_c": 5,
-       "qps": 640.2658,
-       "recall": 0.963,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef300_vespa.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 5.3,
-       "params": {
-        "ef": 500
-       },
        "peak_c": 80,
-       "qps": 630.364,
-       "recall": 0.9812,
-       "source_file": "results/vespa/result_20260925_open_20260925_ef500_vespa.json"
+       "qps": 839.2148,
+       "recall": 0.9182,
+       "source_file": "results/weaviate/result_20261209_open10m_20261209_ef200_weaviatecloud.json"
       }
      ],
-     "db": "Vespa",
-     "display": "Vespa Standard_D16ads_v7",
-     "engine_id": "vespa",
+     "db": "WeaviateCloud",
+     "display": "Weaviate (self-hosted) Standard_D16ads_v7",
+     "engine_id": "weaviate",
      "flags": [
       "no quantization"
      ],
@@ -3511,14 +1121,152 @@
        80
       ],
       "q": [
-       243.2432,
-       666.7527,
-       612.5196,
-       460.0415,
-       536.0011,
-       700.3633,
-       454.6188,
-       491.2287
+       45.3319,
+       262.3248,
+       383.519,
+       574.7884,
+       699.9964,
+       774.6504,
+       771.9559,
+       839.2148
+      ]
+     },
+     "load_s": 27754.2829,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 34.6,
+     "qps": 839.2148,
+     "quantization": "none (float32)",
+     "rank": 9,
+     "recall": 0.9182,
+     "runs_in_series": 1,
+     "search_params": {
+      "ef": 200
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/weaviate/result_20261209_open10m_20261209_ef200_weaviatecloud.json",
+     "version": "1.41.2",
+     "version_raw": "1.41.2",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "index": "vchordrq"
+     },
+     "config": "vchordrq (RaBitQ) with residual quantization",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 34.5,
+       "params": {
+        "probes": 10
+       },
+       "peak_c": 20,
+       "qps": 604.5481,
+       "recall": 0.8771,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef10_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 40.9,
+       "params": {
+        "probes": 13
+       },
+       "peak_c": 20,
+       "qps": 494.929,
+       "recall": 0.9038,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef13_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 43.9,
+       "params": {
+        "probes": 16
+       },
+       "peak_c": 20,
+       "qps": 413.4265,
+       "recall": 0.9207,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef16_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 50.7,
+       "params": {
+        "probes": 20
+       },
+       "peak_c": 20,
+       "qps": 343.7272,
+       "recall": 0.9359,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef20_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 77.7,
+       "params": {
+        "probes": 40
+       },
+       "peak_c": 20,
+       "qps": 188.7761,
+       "recall": 0.9714,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef40_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 114.0,
+       "params": {
+        "probes": 80
+       },
+       "peak_c": 20,
+       "qps": 101.2654,
+       "recall": 0.9883,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef80_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 164.9,
+       "params": {
+        "probes": 160
+       },
+       "peak_c": 20,
+       "qps": 62.9986,
+       "recall": 0.9944,
+       "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef160_vectorchord.json"
+      }
+     ],
+     "db": "VectorChord",
+     "display": "VectorChord Standard_D16ads_v7",
+     "engine_id": "vectorchord",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "vchordrq",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       48.4252,
+       237.5223,
+       394.5328,
+       494.929,
+       469.2957,
+       480.1478,
+       442.082,
+       407.3986
       ]
      },
      "load_s": 0.0,
@@ -3528,21 +1276,21 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-25",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 3.5,
-     "qps": 700.3633,
-     "quantization": "none (float32)",
-     "rank": 15,
-     "recall": 0.9143,
+     "p99_ms": 40.9,
+     "qps": 494.929,
+     "quantization": "RaBitQ+residual",
+     "rank": 10,
+     "recall": 0.9038,
      "runs_in_series": 7,
      "search_params": {
-      "ef": 150
+      "probes": 13
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/vespa/result_20260925_open_20260925_ef150_vespa.json",
-     "version": "8.754.14",
-     "version_raw": "vespa-logfmt version 8.754.14",
+     "source_file": "results/vectorchord/result_20261209_open10m_20261209_ef13_vectorchord.json",
+     "version": "vchord 1.1.1 \u00b7 PostgreSQL 17.9",
+     "version_raw": "17.9 (Debian 17.9-1.pgdg12+1) / vchord 1.1.1",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -3553,49 +1301,49 @@
      "config": "HNSW float32",
      "curve": [
       {
-       "measured": "2026-09-18",
-       "p99_ms": 5.2,
+       "measured": "2026-12-09",
+       "p99_ms": 7.2,
        "params": {},
-       "peak_c": 80,
-       "qps": 642.4515,
-       "recall": 0.9488,
-       "source_file": "results/qdrant/result_20260918_open_20260918_ef100_qdrantlocal.json"
+       "peak_c": 20,
+       "qps": 264.0426,
+       "recall": 0.9616,
+       "source_file": "results/qdrant/result_20261209_open10m_20261209_ef100_qdrantlocal.json"
       },
       {
-       "measured": "2026-09-18",
-       "p99_ms": 6.2,
+       "measured": "2026-12-09",
+       "p99_ms": 9.2,
        "params": {},
-       "peak_c": 40,
-       "qps": 461.5048,
-       "recall": 0.9696,
-       "source_file": "results/qdrant/result_20260918_open_20260918_ef150_qdrantlocal.json"
+       "peak_c": 20,
+       "qps": 183.6888,
+       "recall": 0.9747,
+       "source_file": "results/qdrant/result_20261209_open10m_20261209_ef150_qdrantlocal.json"
       },
       {
-       "measured": "2026-09-18",
-       "p99_ms": 7.3,
+       "measured": "2026-12-09",
+       "p99_ms": 11.2,
        "params": {},
-       "peak_c": 60,
-       "qps": 360.2854,
-       "recall": 0.9795,
-       "source_file": "results/qdrant/result_20260918_open_20260918_ef200_qdrantlocal.json"
+       "peak_c": 20,
+       "qps": 140.6477,
+       "recall": 0.9809,
+       "source_file": "results/qdrant/result_20261209_open10m_20261209_ef200_qdrantlocal.json"
       },
       {
-       "measured": "2026-09-18",
-       "p99_ms": 8.6,
+       "measured": "2026-12-09",
+       "p99_ms": 14.6,
        "params": {},
-       "peak_c": 60,
-       "qps": 313.4011,
-       "recall": 0.988,
-       "source_file": "results/qdrant/result_20260918_open_20260918_ef300_qdrantlocal.json"
+       "peak_c": 10,
+       "qps": 96.3793,
+       "recall": 0.9875,
+       "source_file": "results/qdrant/result_20261209_open10m_20261209_ef300_qdrantlocal.json"
       },
       {
-       "measured": "2026-09-18",
-       "p99_ms": 11.8,
+       "measured": "2026-12-09",
+       "p99_ms": 21.7,
        "params": {},
-       "peak_c": 40,
-       "qps": 177.3241,
-       "recall": 0.9947,
-       "source_file": "results/qdrant/result_20260918_open_20260918_ef500_qdrantlocal.json"
+       "peak_c": 5,
+       "qps": 59.7011,
+       "recall": 0.9928,
+       "source_file": "results/qdrant/result_20261209_open10m_20261209_ef500_qdrantlocal.json"
       }
      ],
      "db": "QdrantLocal",
@@ -3619,102 +1367,36 @@
        80
       ],
       "q": [
-       240.0474,
-       565.6699,
-       629.5587,
-       639.5356,
-       638.1067,
-       636.7073,
-       639.2162,
-       642.4515
+       122.8078,
+       246.6527,
+       257.096,
+       264.0426,
+       262.4513,
+       260.6776,
+       257.9303,
+       254.3368
       ]
      },
-     "load_s": 511.8447,
+     "load_s": 5643.6755,
      "machine": {
       "disclosed": true,
       "ram_gb": 64,
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-18",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 5.2,
-     "qps": 642.4515,
+     "p99_ms": 7.2,
+     "qps": 264.0426,
      "quantization": "none (float32)",
-     "rank": 16,
-     "recall": 0.9488,
+     "rank": 11,
+     "recall": 0.9616,
      "runs_in_series": 5,
      "search_params": {},
      "series": "Standard_D16ads_v7",
-     "source_file": "results/qdrant/result_20260918_open_20260918_ef100_qdrantlocal.json",
-     "version": "1.19.1",
-     "version_raw": "1.19.1",
-     "vm": "Standard_D16ads_v7"
-    },
-    {
-     "age_months": 0,
-     "build_params": {},
-     "config": "HNSW on a TiFlash replica, float32 (the client sets no index parameters)",
-     "curve": [
-      {
-       "measured": "2026-09-18",
-       "p99_ms": 19.4,
-       "params": {},
-       "peak_c": 80,
-       "qps": 547.6738,
-       "recall": 0.9013,
-       "source_file": "results/tidb/result_20260918_open_20260918_tidb.json"
-      }
-     ],
-     "db": "TiDB",
-     "display": "TiDB Standard_D16ads_v7",
-     "engine_id": "tidb",
-     "flags": [],
-     "group": "ranked",
-     "hw": "same",
-     "index": null,
-     "ladder": {
-      "c": [
-       1,
-       5,
-       10,
-       20,
-       30,
-       40,
-       60,
-       80
-      ],
-      "q": [
-       57.0128,
-       213.6631,
-       335.6561,
-       482.3766,
-       536.554,
-       546.0061,
-       546.4366,
-       547.6738
-      ]
-     },
-     "load_s": 1968.946,
-     "machine": {
-      "disclosed": true,
-      "ram_gb": 64,
-      "raw": "Standard_D16ads_v7",
-      "vcpu": 16
-     },
-     "measured": "2026-09-18",
-     "met_recall_bar": true,
-     "p99_ms": 19.4,
-     "qps": 547.6738,
-     "quantization": "not disclosed",
-     "rank": 17,
-     "recall": 0.9013,
-     "runs_in_series": 1,
-     "search_params": {},
-     "series": "Standard_D16ads_v7",
-     "source_file": "results/tidb/result_20260918_open_20260918_tidb.json",
-     "version": "8.5.1",
-     "version_raw": "8.0.11-TiDB-v8.5.1",
+     "source_file": "results/qdrant/result_20261209_open10m_20261209_ef100_qdrantlocal.json",
+     "version": "1.20.3",
+     "version_raw": "1.20.3",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -3725,15 +1407,15 @@
      "config": "HNSW float32",
      "curve": [
       {
-       "measured": "2026-09-21",
-       "p99_ms": 5.9,
+       "measured": "2026-12-09",
+       "p99_ms": 9.5,
        "params": {
         "ef_search": 500
        },
-       "peak_c": 5,
-       "qps": 291.5972,
-       "recall": 0.9819,
-       "source_file": "results/chroma/result_20260921_open_20260921_chroma.json"
+       "peak_c": 10,
+       "qps": 224.9547,
+       "recall": 0.9663,
+       "source_file": "results/chroma/result_20261209_open10m_20261209_chroma.json"
       }
      ],
      "db": "Chroma",
@@ -3757,38 +1439,260 @@
        80
       ],
       "q": [
-       205.3932,
-       291.5972,
-       288.5852,
-       287.5971,
-       285.5135,
-       282.8565,
-       280.4265,
-       284.2901
+       120.2996,
+       220.182,
+       224.9547,
+       218.0706,
+       219.929,
+       219.6117,
+       223.1313,
+       219.2177
       ]
      },
-     "load_s": 875.239,
+     "load_s": 40882.7877,
      "machine": {
       "disclosed": true,
       "ram_gb": 64,
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-21",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 5.9,
-     "qps": 291.5972,
+     "p99_ms": 9.5,
+     "qps": 224.9547,
      "quantization": "none (float32)",
-     "rank": 18,
-     "recall": 0.9819,
+     "rank": 12,
+     "recall": 0.9663,
      "runs_in_series": 1,
      "search_params": {
       "ef_search": 500
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/chroma/result_20260921_open_20260921_chroma.json",
-     "version": "1.0.0",
-     "version_raw": "1.0.0",
+     "source_file": "results/chroma/result_20261209_open10m_20261209_chroma.json",
+     "version": "1.5.9",
+     "version_raw": "1.5.9",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "HNSW"
+     },
+     "config": "vector_similarity HNSW, bf16 quantization",
+     "curve": [
+      {
+       "measured": "2026-12-10",
+       "p99_ms": 48.2,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 80,
+       "qps": 198.112,
+       "recall": 0.9248,
+       "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef100_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-10",
+       "p99_ms": 47.8,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 80,
+       "qps": 179.1001,
+       "recall": 0.9434,
+       "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef150_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-10",
+       "p99_ms": 51.1,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 80,
+       "qps": 163.7557,
+       "recall": 0.9542,
+       "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef200_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-10",
+       "p99_ms": 51.4,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 80,
+       "qps": 145.6656,
+       "recall": 0.9647,
+       "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef300_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-10",
+       "p99_ms": 57.4,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 80,
+       "qps": 123.8904,
+       "recall": 0.9726,
+       "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef500_clickhouse.json"
+      }
+     ],
+     "db": "Clickhouse",
+     "display": "ClickHouse Standard_D16ads_v7",
+     "engine_id": "clickhouse",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       13.67,
+       85.3822,
+       122.676,
+       143.9662,
+       152.2461,
+       155.5895,
+       164.2306,
+       198.112
+      ]
+     },
+     "load_s": 7801.1783,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-10",
+     "met_recall_bar": true,
+     "p99_ms": 48.2,
+     "qps": 198.112,
+     "quantization": "bf16",
+     "rank": 13,
+     "recall": 0.9248,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/clickhouse/result_20261210_open10m_20261209_ef100_clickhouse.json",
+     "version": "26.11.14.9",
+     "version_raw": "26.11.14.9",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {},
+     "config": "HNSW ann_index, float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 99.7,
+       "params": {},
+       "peak_c": 40,
+       "qps": 142.5826,
+       "recall": 0.9377,
+       "source_file": "results/doris/result_20261209_open10m_20261209_ef32_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 106.0,
+       "params": {},
+       "peak_c": 30,
+       "qps": 105.6125,
+       "recall": 0.9648,
+       "source_file": "results/doris/result_20261209_open10m_20261209_ef64_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 87.7,
+       "params": {},
+       "peak_c": 20,
+       "qps": 106.8649,
+       "recall": 0.9818,
+       "source_file": "results/doris/result_20261209_open10m_20261209_ef128_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 115.2,
+       "params": {},
+       "peak_c": 20,
+       "qps": 63.2504,
+       "recall": 0.9912,
+       "source_file": "results/doris/result_20261209_open10m_20261209_ef256_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 161.3,
+       "params": {},
+       "peak_c": 40,
+       "qps": 37.4187,
+       "recall": 0.9958,
+       "source_file": "results/doris/result_20261209_open10m_20261209_ef500_doris.json"
+      }
+     ],
+     "db": "Doris",
+     "display": "Apache Doris Standard_D16ads_v7",
+     "engine_id": "doris",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       0.0209,
+       42.3382,
+       87.268,
+       128.7569,
+       136.1035,
+       142.5826,
+       140.8128,
+       17.4367
+      ]
+     },
+     "load_s": 3754.4971,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 99.7,
+     "qps": 142.5826,
+     "quantization": "none (float32)",
+     "rank": 14,
+     "recall": 0.9377,
+     "runs_in_series": 5,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/doris/result_20261209_open10m_20261209_ef32_doris.json",
+     "version": "4.1.5",
+     "version_raw": "doris version doris-4.1.5-release-917b20be838",
      "vm": "Standard_D16ads_v7"
     },
     {
@@ -3799,67 +1703,67 @@
      "config": "C-SPANN vector index, float32",
      "curve": [
       {
-       "measured": "2026-09-25",
-       "p99_ms": 10.5,
+       "measured": "2026-12-09",
+       "p99_ms": 11.2,
        "params": {},
        "peak_c": 20,
-       "qps": 634.0097,
-       "recall": 0.7314,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef64_cockroachdb.json"
+       "qps": 486.413,
+       "recall": 0.6654,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef64_cockroachdb.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 17.5,
-       "params": {},
-       "peak_c": 20,
-       "qps": 432.3515,
-       "recall": 0.8197,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef128_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 25.2,
+       "measured": "2026-12-09",
+       "p99_ms": 15.1,
        "params": {},
        "peak_c": 10,
-       "qps": 263.4227,
-       "recall": 0.8917,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef256_cockroachdb.json"
+       "qps": 366.7051,
+       "recall": 0.7548,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef128_cockroachdb.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 26.4,
-       "params": {},
-       "peak_c": 20,
-       "qps": 235.4254,
-       "recall": 0.9115,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef323_cockroachdb.json"
-      },
-      {
-       "measured": "2026-09-25",
-       "p99_ms": 29.1,
+       "measured": "2026-12-09",
+       "p99_ms": 24.1,
        "params": {},
        "peak_c": 10,
-       "qps": 207.8943,
-       "recall": 0.9284,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef406_cockroachdb.json"
+       "qps": 243.0414,
+       "recall": 0.8327,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef256_cockroachdb.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 32.9,
+       "measured": "2026-12-09",
+       "p99_ms": 44.6,
        "params": {},
        "peak_c": 10,
-       "qps": 180.6323,
-       "recall": 0.9436,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef512_cockroachdb.json"
+       "qps": 146.6655,
+       "recall": 0.8939,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef512_cockroachdb.json"
       },
       {
-       "measured": "2026-09-25",
-       "p99_ms": 47.5,
+       "measured": "2026-12-09",
+       "p99_ms": 50.5,
        "params": {},
        "peak_c": 10,
-       "qps": 114.8312,
-       "recall": 0.9749,
-       "source_file": "results/cockroachdb/result_20260925_open_20260925_ef1024_cockroachdb.json"
+       "qps": 122.5505,
+       "recall": 0.9102,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef645_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 60.2,
+       "params": {},
+       "peak_c": 10,
+       "qps": 100.04,
+       "recall": 0.9253,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef813_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 71.0,
+       "params": {},
+       "peak_c": 10,
+       "qps": 83.539,
+       "recall": 0.9382,
+       "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef1024_cockroachdb.json"
       }
      ],
      "db": "CockroachDB",
@@ -3883,14 +1787,14 @@
        80
       ],
       "q": [
-       54.5518,
-       183.9479,
-       234.6274,
-       235.4254,
-       221.5659,
-       206.9808,
-       185.2751,
-       162.524
+       27.6465,
+       94.7582,
+       122.5505,
+       116.644,
+       108.6907,
+       101.7677,
+       88.0536,
+       75.7338
       ]
      },
      "load_s": 0.0,
@@ -3900,26 +1804,2831 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-09-25",
+     "measured": "2026-12-09",
      "met_recall_bar": true,
-     "p99_ms": 26.4,
-     "qps": 235.4254,
+     "p99_ms": 50.5,
+     "qps": 122.5505,
      "quantization": "none (float32)",
-     "rank": 19,
-     "recall": 0.9115,
+     "rank": 15,
+     "recall": 0.9102,
      "runs_in_series": 7,
      "search_params": {},
      "series": "Standard_D16ads_v7",
-     "source_file": "results/cockroachdb/result_20260925_open_20260925_ef323_cockroachdb.json",
-     "version": "26.2.6",
-     "version_raw": "v26.2.6",
+     "source_file": "results/cockroachdb/result_20261209_open10m_20261209_ef645_cockroachdb.json",
+     "version": "26.4.2",
+     "version_raw": "v26.4.2",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {},
+     "config": "HNSW on a TiFlash replica, float32 (the client sets no index parameters)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 31.5,
+       "params": {},
+       "peak_c": 60,
+       "qps": 91.7675,
+       "recall": 0.9114,
+       "source_file": "results/tidb/result_20261209_open10m_20261209_tidb.json"
+      }
+     ],
+     "db": "TiDB",
+     "display": "TiDB Standard_D16ads_v7",
+     "engine_id": "tidb",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       0.328,
+       48.6447,
+       88.635,
+       90.8844,
+       91.3015,
+       91.3501,
+       91.7675,
+       91.0827
+      ]
+     },
+     "load_s": 17823.5871,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 31.5,
+     "qps": 91.7675,
+     "quantization": "not disclosed",
+     "rank": 16,
+     "recall": 0.9114,
+     "runs_in_series": 1,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/tidb/result_20261209_open10m_20261209_tidb.json",
+     "version": "8.5.8",
+     "version_raw": "8.0.11-TiDB-v8.5.8",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300
+     },
+     "config": "HNSW float32 (the only quantized option, binary, has no rescoring)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.6,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 40,
+       "qps": 721.487,
+       "recall": 0.7744,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef100_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.0,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 5,
+       "qps": 612.8579,
+       "recall": 0.8186,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef150_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 5,
+       "qps": 638.4172,
+       "recall": 0.8434,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef200_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.7,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 5,
+       "qps": 643.3895,
+       "recall": 0.8686,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef300_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.2,
+       "params": {
+        "ef": 356
+       },
+       "peak_c": 80,
+       "qps": 832.3922,
+       "recall": 0.8775,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef356_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.6,
+       "params": {
+        "ef": 422
+       },
+       "peak_c": 5,
+       "qps": 704.9647,
+       "recall": 0.8849,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef422_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.0,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 60,
+       "qps": 690.3851,
+       "recall": 0.8904,
+       "source_file": "results/vespa/result_20261209_open10m_20261209_ef500_vespa.json"
+      }
+     ],
+     "db": "Vespa",
+     "display": "Vespa Standard_D16ads_v7",
+     "engine_id": "vespa",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "no_rank",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       181.4448,
+       602.9824,
+       531.3332,
+       654.2338,
+       546.1611,
+       592.7574,
+       690.3851,
+       438.3482
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": false,
+     "p99_ms": 6.0,
+     "qps": 690.3851,
+     "quantization": "none (float32)",
+     "recall": 0.8904,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 500
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/vespa/result_20261209_open10m_20261209_ef500_vespa.json",
+     "version": "8.797.12",
+     "version_raw": "vespa-logfmt version 8.797.12",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "index": "DISKANN",
+      "num_neighbors": 50
+     },
+     "config": "StreamingDiskANN, memory_optimized storage (SBQ), rescore 400",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 47.3,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 527.5326,
+       "recall": 0.7239,
+       "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef50_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 50.0,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 506.5959,
+       "recall": 0.7251,
+       "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef75_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 51.3,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 486.5247,
+       "recall": 0.7267,
+       "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef100_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 53.0,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 463.7418,
+       "recall": 0.7293,
+       "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef150_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 53.8,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 407.572,
+       "recall": 0.7332,
+       "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef250_pgvectorscale.json"
+      }
+     ],
+     "db": "PgVectorScale",
+     "display": "pgvectorscale Standard_D16ads_v7",
+     "engine_id": "pgvectorscale",
+     "flags": [],
+     "group": "no_rank",
+     "hw": "same",
+     "index": "DISKANN",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       31.6765,
+       155.1099,
+       292.7883,
+       407.572,
+       378.2216,
+       359.2318,
+       316.42,
+       293.5578
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": false,
+     "p99_ms": 53.8,
+     "qps": 407.572,
+     "quantization": "SBQ+rescore=400",
+     "recall": 0.7332,
+     "runs_in_series": 5,
+     "search_params": {
+      "search_list_size": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/pgvectorscale/result_20261209_open10m_20261209_ef250_pgvectorscale.json",
+     "version": "vectorscale 0.9.1 \u00b7 PostgreSQL 17.12",
+     "version_raw": "17.12 (Ubuntu 17.12-1.pgdg22.04+1) / vectorscale 0.9.1",
+     "vm": "Standard_D16ads_v7"
+    }
+   ],
+   "rows": 10000000
+  },
+  "5": {
+   "case": "Search Performance Test (1M Dataset, 768 Dim)",
+   "case_id": 5,
+   "dataset": "Cohere",
+   "dim": 768,
+   "entries": [
+    {
+     "age_months": 0,
+     "build_params": {},
+     "config": "resident HNSW, Infino stores vectors as Sq16 internally (hnsw_ivf)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 0.6,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 10,
+       "qps": 15278.3255,
+       "recall": 0.8716,
+       "source_file": "results/infino/result_20261209_open_20261209_ef100_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 0.7,
+       "params": {
+        "ef": 112
+       },
+       "peak_c": 10,
+       "qps": 13034.3312,
+       "recall": 0.9065,
+       "source_file": "results/infino/result_20261209_open_20261209_ef112_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 0.8,
+       "params": {
+        "ef": 128
+       },
+       "peak_c": 10,
+       "qps": 11964.2285,
+       "recall": 0.9317,
+       "source_file": "results/infino/result_20261209_open_20261209_ef128_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 0.9,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 10,
+       "qps": 9854.4358,
+       "recall": 0.9487,
+       "source_file": "results/infino/result_20261209_open_20261209_ef150_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.1,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 10,
+       "qps": 7652.9588,
+       "recall": 0.9668,
+       "source_file": "results/infino/result_20261209_open_20261209_ef200_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.5,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 10,
+       "qps": 5500.4087,
+       "recall": 0.9801,
+       "source_file": "results/infino/result_20261209_open_20261209_ef300_infino.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.2,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 10,
+       "qps": 3543.0718,
+       "recall": 0.9905,
+       "source_file": "results/infino/result_20261209_open_20261209_ef500_infino.json"
+      }
+     ],
+     "db": "Infino",
+     "display": "Infino Standard_D16ads_v7",
+     "engine_id": "infino",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       1734.7171,
+       8170.5743,
+       13034.3312,
+       11181.2868,
+       10356.7592,
+       10229.517,
+       10135.582,
+       10254.8947
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 0.7,
+     "qps": 13034.3312,
+     "quantization": "not disclosed",
+     "rank": 1,
+     "recall": 0.9065,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 112
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/infino/result_20261209_open_20261209_ef112_infino.json",
+     "version": "0.13.5",
+     "version_raw": "0.13.5",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "efConstruction": 300,
+      "index": "HNSW_SQ",
+      "m": 16
+     },
+     "config": "HNSW_SQ, M 16, efConstruction 300",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.2,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 80,
+       "qps": 9050.9557,
+       "recall": 0.8834,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef100_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.2,
+       "params": {
+        "ef_search": 112
+       },
+       "peak_c": 80,
+       "qps": 8729.5313,
+       "recall": 0.8952,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef112_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.3,
+       "params": {
+        "ef_search": 128
+       },
+       "peak_c": 80,
+       "qps": 8269.9119,
+       "recall": 0.9087,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef128_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.4,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 80,
+       "qps": 7804.6056,
+       "recall": 0.9221,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef150_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.6,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 80,
+       "qps": 6880.1024,
+       "recall": 0.9408,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef200_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.0,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 80,
+       "qps": 5609.4771,
+       "recall": 0.9595,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef300_oceanbase.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.6,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 80,
+       "qps": 4111.9505,
+       "recall": 0.9716,
+       "source_file": "results/oceanbase/result_20261209_open_20261209_ef500_oceanbase.json"
+      }
+     ],
+     "db": "OceanBase",
+     "display": "OceanBase Standard_D16ads_v7",
+     "engine_id": "oceanbase",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW_SQ",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       947.8132,
+       3985.6183,
+       7177.2693,
+       7755.2491,
+       7933.4861,
+       8032.3893,
+       8218.2636,
+       8269.9119
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 1.3,
+     "qps": 8269.9119,
+     "quantization": "SQ",
+     "rank": 2,
+     "recall": 0.9087,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef_search": 128
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/oceanbase/result_20261209_open_20261209_ef128_oceanbase.json",
+     "version": "4.4.2.1",
+     "version_raw": "5.7.25-OceanBase_CE-v4.4.2.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "int8_hnsw"
+     },
+     "config": "int8_hnsw with rescore, oversample 2.0",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.5,
+       "params": {
+        "num_candidates": 100
+       },
+       "peak_c": 80,
+       "qps": 5556.1219,
+       "recall": 0.9089,
+       "source_file": "results/elasticsearch/result_20261209_open_20261209_ef100_elasticcloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
+       "params": {
+        "num_candidates": 150
+       },
+       "peak_c": 60,
+       "qps": 5505.7481,
+       "recall": 0.9089,
+       "source_file": "results/elasticsearch/result_20261209_open_20261209_ef150_elasticcloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.7,
+       "params": {
+        "num_candidates": 200
+       },
+       "peak_c": 80,
+       "qps": 5504.1835,
+       "recall": 0.9089,
+       "source_file": "results/elasticsearch/result_20261209_open_20261209_ef200_elasticcloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.0,
+       "params": {
+        "num_candidates": 300
+       },
+       "peak_c": 80,
+       "qps": 5126.0054,
+       "recall": 0.9323,
+       "source_file": "results/elasticsearch/result_20261209_open_20261209_ef300_elasticcloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.3,
+       "params": {
+        "num_candidates": 500
+       },
+       "peak_c": 80,
+       "qps": 4546.0663,
+       "recall": 0.9517,
+       "source_file": "results/elasticsearch/result_20261209_open_20261209_ef500_elasticcloud.json"
+      }
+     ],
+     "db": "ElasticCloud",
+     "display": "Elasticsearch (self-hosted) Standard_D16ads_v7",
+     "engine_id": "elasticsearch",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "int8_hnsw",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       577.291,
+       2582.5002,
+       4292.6423,
+       4949.1768,
+       5198.9414,
+       5417.3258,
+       5486.258,
+       5556.1219
+      ]
+     },
+     "load_s": 604.6348,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 2.5,
+     "qps": 5556.1219,
+     "quantization": "int8+rescore",
+     "rank": 3,
+     "recall": 0.9089,
+     "runs_in_series": 5,
+     "search_params": {
+      "num_candidates": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/elasticsearch/result_20261209_open_20261209_ef100_elasticcloud.json",
+     "version": "9.6.0",
+     "version_raw": "9.6.0",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "HNSW_SQ"
+     },
+     "config": "HNSW_SQ, SQ4U with FP16 refinement, refine_k 2",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.0,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 80,
+       "qps": 5017.3224,
+       "recall": 0.9421,
+       "source_file": "results/milvus/result_20261209_open_20261209_ef100_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.0,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 40,
+       "qps": 4893.1893,
+       "recall": 0.9421,
+       "source_file": "results/milvus/result_20261209_open_20261209_ef150_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.3,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 80,
+       "qps": 5051.1794,
+       "recall": 0.9421,
+       "source_file": "results/milvus/result_20261209_open_20261209_ef200_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.5,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 80,
+       "qps": 4540.4663,
+       "recall": 0.961,
+       "source_file": "results/milvus/result_20261209_open_20261209_ef300_milvus.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.9,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 80,
+       "qps": 3901.631,
+       "recall": 0.9752,
+       "source_file": "results/milvus/result_20261209_open_20261209_ef500_milvus.json"
+      }
+     ],
+     "db": "Milvus",
+     "display": "Milvus Standard_D16ads_v7",
+     "engine_id": "milvus",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW_SQ",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       713.5018,
+       2695.93,
+       4339.0577,
+       4625.8562,
+       4890.2584,
+       4877.5013,
+       5023.405,
+       5051.1794
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 2.3,
+     "qps": 5051.1794,
+     "quantization": "SQ4U+refine=FP16",
+     "rank": 4,
+     "recall": 0.9421,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef": 200
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/milvus/result_20261209_open_20261209_ef200_milvus.json",
+     "version": "2.6.28",
+     "version_raw": "v2.6.28",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "index": "hnsw",
+      "m": 16
+     },
+     "config": "HNSW on halfvec (fp16)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.8,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 20,
+       "qps": 4392.5633,
+       "recall": 0.9105,
+       "source_file": "results/pgvector/result_20261209_open_20261209_ef100_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.7,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 20,
+       "qps": 3129.6019,
+       "recall": 0.9444,
+       "source_file": "results/pgvector/result_20261209_open_20261209_ef150_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.5,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 20,
+       "qps": 2410.9047,
+       "recall": 0.9605,
+       "source_file": "results/pgvector/result_20261209_open_20261209_ef200_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.9,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 20,
+       "qps": 1643.5299,
+       "recall": 0.9761,
+       "source_file": "results/pgvector/result_20261209_open_20261209_ef300_pgvector.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 11.5,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 20,
+       "qps": 1029.2682,
+       "recall": 0.987,
+       "source_file": "results/pgvector/result_20261209_open_20261209_ef500_pgvector.json"
+      }
+     ],
+     "db": "PgVector",
+     "display": "pgvector Standard_D16ads_v7",
+     "engine_id": "pgvector",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "hnsw",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       484.947,
+       2023.6607,
+       3324.411,
+       4392.5633,
+       4231.4522,
+       4036.6516,
+       3757.4464,
+       3661.4275
+      ]
+     },
+     "load_s": 405.2569,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 4.8,
+     "qps": 4392.5633,
+     "quantization": "halfvec",
+     "rank": 5,
+     "recall": 0.9105,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef_search": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/pgvector/result_20261209_open_20261209_ef100_pgvector.json",
+     "version": "pgvector 1.0.0 \u00b7 PostgreSQL 17.12",
+     "version_raw": "17.12 (Debian 17.12-1.pgdg13+1) / pgvector 1.0.0",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "index": "HNSW"
+     },
+     "config": "HNSW, MariaDB stores vectors as binary16 internally",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 60,
+       "qps": 4310.7044,
+       "recall": 0.9742,
+       "source_file": "results/mariadb/result_20261209_open_20261209_ef100_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.0,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 40,
+       "qps": 3109.242,
+       "recall": 0.9831,
+       "source_file": "results/mariadb/result_20261209_open_20261209_ef150_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.3,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 20,
+       "qps": 2267.4774,
+       "recall": 0.9876,
+       "source_file": "results/mariadb/result_20261209_open_20261209_ef200_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.0,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 20,
+       "qps": 1584.1791,
+       "recall": 0.992,
+       "source_file": "results/mariadb/result_20261209_open_20261209_ef300_mariadb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 14.9,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 20,
+       "qps": 1019.1102,
+       "recall": 0.9952,
+       "source_file": "results/mariadb/result_20261209_open_20261209_ef500_mariadb.json"
+      }
+     ],
+     "db": "MariaDB",
+     "display": "MariaDB Standard_D16ads_v7",
+     "engine_id": "mariadb",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       364.9361,
+       2436.1086,
+       3769.677,
+       4099.3203,
+       4076.8355,
+       3958.0372,
+       4310.7044,
+       3926.9694
+      ]
+     },
+     "load_s": 1214.8776,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 4.1,
+     "qps": 4310.7044,
+     "quantization": "none (float32)",
+     "rank": 6,
+     "recall": 0.9742,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef_search": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/mariadb/result_20261209_open_20261209_ef100_mariadb.json",
+     "version": "13.1.2",
+     "version_raw": "13.1.2-MariaDB-ubu2604",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "HNSW"
+     },
+     "config": "HNSW float32 (the client offers FLOAT32 or FLOAT64 only)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.4,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 10,
+       "qps": 3960.6193,
+       "recall": 0.8763,
+       "source_file": "results/redis/result_20261209_open_20261209_ef100_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.5,
+       "params": {
+        "ef": 112
+       },
+       "peak_c": 10,
+       "qps": 3781.5453,
+       "recall": 0.8908,
+       "source_file": "results/redis/result_20261209_open_20261209_ef112_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.6,
+       "params": {
+        "ef": 128
+       },
+       "peak_c": 10,
+       "qps": 3657.7423,
+       "recall": 0.9054,
+       "source_file": "results/redis/result_20261209_open_20261209_ef128_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.6,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 10,
+       "qps": 3410.7628,
+       "recall": 0.9204,
+       "source_file": "results/redis/result_20261209_open_20261209_ef150_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 1.9,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 10,
+       "qps": 3327.8147,
+       "recall": 0.9428,
+       "source_file": "results/redis/result_20261209_open_20261209_ef200_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.3,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 10,
+       "qps": 2435.6394,
+       "recall": 0.9652,
+       "source_file": "results/redis/result_20261209_open_20261209_ef300_redis.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.2,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 40,
+       "qps": 1772.5781,
+       "recall": 0.9819,
+       "source_file": "results/redis/result_20261209_open_20261209_ef500_redis.json"
+      }
+     ],
+     "db": "Redis",
+     "display": "Redis Standard_D16ads_v7",
+     "engine_id": "redis",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       754.8345,
+       2861.5087,
+       3657.7423,
+       3078.9148,
+       2967.2432,
+       2838.8844,
+       2992.0354,
+       3009.1185
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 1.6,
+     "qps": 3657.7423,
+     "quantization": "none (float32)",
+     "rank": 7,
+     "recall": 0.9054,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 128
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/redis/result_20261209_open_20261209_ef128_redis.json",
+     "version": "8.12.2",
+     "version_raw": "8.12.2",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "index": "HNSW",
+      "m": 16
+     },
+     "config": "HNSW, no quantization, vectors 0.4.0",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.6,
+       "params": {
+        "ef_search": 100
+       },
+       "peak_c": 20,
+       "qps": 3530.0197,
+       "recall": 0.8817,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef100_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.6,
+       "params": {
+        "ef_search": 112
+       },
+       "peak_c": 20,
+       "qps": 3426.4255,
+       "recall": 0.8951,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef112_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 2.8,
+       "params": {
+        "ef_search": 128
+       },
+       "peak_c": 20,
+       "qps": 3276.3329,
+       "recall": 0.9094,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef128_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.0,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 20,
+       "qps": 3076.4025,
+       "recall": 0.924,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef150_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.1,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 20,
+       "qps": 2720.5708,
+       "recall": 0.9451,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef200_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.6,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 20,
+       "qps": 2164.4442,
+       "recall": 0.9651,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef300_pgvectors.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.5,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 20,
+       "qps": 1486.1292,
+       "recall": 0.9801,
+       "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef500_pgvectors.json"
+      }
+     ],
+     "db": "PgVectoRS",
+     "display": "pgvecto.rs Standard_D16ads_v7",
+     "engine_id": "pgvecto-rs",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       622.1636,
+       2408.75,
+       3245.7413,
+       3276.3329,
+       2868.0792,
+       2741.0234,
+       2565.0637,
+       2469.5586
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 2.8,
+     "qps": 3276.3329,
+     "quantization": "trivial",
+     "rank": 8,
+     "recall": 0.9094,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef_search": 128
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/pgvecto-rs/result_20261209_open_20261209_ef128_pgvectors.json",
+     "version": "vectors 0.4.0 \u00b7 PostgreSQL 16.8",
+     "version_raw": "16.8 (Debian 16.8-1.pgdg120+1) / vectors 0.4.0",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "index": "vchordrq"
+     },
+     "config": "vchordrq (RaBitQ) with residual quantization",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.0,
+       "params": {
+        "probes": 10
+       },
+       "peak_c": 20,
+       "qps": 3638.2266,
+       "recall": 0.8208,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef10_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.8,
+       "params": {
+        "probes": 13
+       },
+       "peak_c": 20,
+       "qps": 3116.6255,
+       "recall": 0.8561,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef13_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.2,
+       "params": {
+        "probes": 16
+       },
+       "peak_c": 20,
+       "qps": 2572.4882,
+       "recall": 0.881,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef16_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.0,
+       "params": {
+        "probes": 20
+       },
+       "peak_c": 20,
+       "qps": 2300.3711,
+       "recall": 0.9033,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef20_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.4,
+       "params": {
+        "probes": 25
+       },
+       "peak_c": 20,
+       "qps": 2009.3984,
+       "recall": 0.9222,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef25_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 11.3,
+       "params": {
+        "probes": 32
+       },
+       "peak_c": 20,
+       "qps": 1714.945,
+       "recall": 0.9398,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef32_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 12.2,
+       "params": {
+        "probes": 40
+       },
+       "peak_c": 20,
+       "qps": 1411.7844,
+       "recall": 0.9522,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef40_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 17.4,
+       "params": {
+        "probes": 80
+       },
+       "peak_c": 20,
+       "qps": 831.5657,
+       "recall": 0.9788,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef80_vectorchord.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 23.6,
+       "params": {
+        "probes": 160
+       },
+       "peak_c": 20,
+       "qps": 491.7126,
+       "recall": 0.9902,
+       "source_file": "results/vectorchord/result_20261209_open_20261209_ef160_vectorchord.json"
+      }
+     ],
+     "db": "VectorChord",
+     "display": "VectorChord Standard_D16ads_v7",
+     "engine_id": "vectorchord",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "vchordrq",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       249.1073,
+       1051.0954,
+       1755.3234,
+       2300.3711,
+       2223.438,
+       2087.1374,
+       1802.6002,
+       1760.5247
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 9.0,
+     "qps": 2300.3711,
+     "quantization": "RaBitQ+residual",
+     "rank": 9,
+     "recall": 0.9033,
+     "runs_in_series": 9,
+     "search_params": {
+      "probes": 20
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/vectorchord/result_20261209_open_20261209_ef20_vectorchord.json",
+     "version": "vchord 1.1.1 \u00b7 PostgreSQL 17.9",
+     "version_raw": "17.9 (Debian 17.9-1.pgdg12+1) / vchord 1.1.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "efConstruction": 300
+     },
+     "config": "HNSW float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.9,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 20,
+       "qps": 1608.736,
+       "recall": 0.8767,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef100_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.4,
+       "params": {
+        "ef": 126
+       },
+       "peak_c": 20,
+       "qps": 1529.8879,
+       "recall": 0.9047,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef126_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.4,
+       "params": {
+        "ef": 159
+       },
+       "peak_c": 20,
+       "qps": 1456.7821,
+       "recall": 0.9256,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef159_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.9,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 20,
+       "qps": 1365.8996,
+       "recall": 0.9427,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef200_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.4,
+       "params": {
+        "ef": 400
+       },
+       "peak_c": 20,
+       "qps": 1089.8679,
+       "recall": 0.976,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef400_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.5,
+       "params": {
+        "ef": 800
+       },
+       "peak_c": 20,
+       "qps": 781.1625,
+       "recall": 0.9899,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef800_weaviatecloud.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 16.7,
+       "params": {
+        "ef": 1600
+       },
+       "peak_c": 20,
+       "qps": 503.5985,
+       "recall": 0.9956,
+       "source_file": "results/weaviate/result_20261209_open_20261209_ef1600_weaviatecloud.json"
+      }
+     ],
+     "db": "WeaviateCloud",
+     "display": "Weaviate (self-hosted) Standard_D16ads_v7",
+     "engine_id": "weaviate",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       222.5735,
+       877.9089,
+       1379.0912,
+       1529.8879,
+       1510.9524,
+       1477.2605,
+       1429.5286,
+       1425.6213
+      ]
+     },
+     "load_s": 999.6634,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 5.4,
+     "qps": 1529.8879,
+     "quantization": "none (float32)",
+     "rank": 10,
+     "recall": 0.9047,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 126
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/weaviate/result_20261209_open_20261209_ef126_weaviatecloud.json",
+     "version": "1.41.2",
+     "version_raw": "1.41.2",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300
+     },
+     "config": "HNSW + scalar quantization (fp16), force-merge to 1 segment",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.2,
+       "params": {
+        "efSearch": 100
+       },
+       "peak_c": 40,
+       "qps": 1202.6349,
+       "recall": 0.8882,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef100_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.1,
+       "params": {
+        "efSearch": 112
+       },
+       "peak_c": 80,
+       "qps": 1202.4633,
+       "recall": 0.9007,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef112_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.3,
+       "params": {
+        "efSearch": 128
+       },
+       "peak_c": 60,
+       "qps": 1192.51,
+       "recall": 0.9146,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef128_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.5,
+       "params": {
+        "efSearch": 150
+       },
+       "peak_c": 80,
+       "qps": 1173.1393,
+       "recall": 0.9288,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef150_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 8.7,
+       "params": {
+        "efSearch": 200
+       },
+       "peak_c": 40,
+       "qps": 1154.6124,
+       "recall": 0.9501,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef200_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.3,
+       "params": {
+        "efSearch": 300
+       },
+       "peak_c": 80,
+       "qps": 1112.2035,
+       "recall": 0.9689,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef300_ossopensearch.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.1,
+       "params": {
+        "efSearch": 500
+       },
+       "peak_c": 80,
+       "qps": 1026.3711,
+       "recall": 0.983,
+       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef500_ossopensearch.json"
+      }
+     ],
+     "db": "OSSOpenSearch",
+     "display": "OpenSearch (self-hosted) Standard_D16ads_v7",
+     "engine_id": "opensearch-selfhosted",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       128.8746,
+       566.6024,
+       954.2553,
+       1172.1652,
+       1194.6359,
+       1194.3217,
+       1192.9067,
+       1202.4633
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 8.1,
+     "qps": 1202.4633,
+     "quantization": "FaissSQfp16",
+     "rank": 11,
+     "recall": 0.9007,
+     "runs_in_series": 7,
+     "search_params": {
+      "efSearch": 112
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef112_ossopensearch.json",
+     "version": "3.10.1",
+     "version_raw": "3.10.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {},
+     "config": "HNSW ann_index, float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 51.1,
+       "params": {},
+       "peak_c": 80,
+       "qps": 983.5164,
+       "recall": 0.8904,
+       "source_file": "results/doris/result_20261209_open_20261209_ef32_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 50.4,
+       "params": {},
+       "peak_c": 80,
+       "qps": 937.8231,
+       "recall": 0.9093,
+       "source_file": "results/doris/result_20261209_open_20261209_ef40_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 50.8,
+       "params": {},
+       "peak_c": 80,
+       "qps": 878.0983,
+       "recall": 0.9277,
+       "source_file": "results/doris/result_20261209_open_20261209_ef51_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 51.2,
+       "params": {},
+       "peak_c": 80,
+       "qps": 818.2702,
+       "recall": 0.9432,
+       "source_file": "results/doris/result_20261209_open_20261209_ef64_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 53.3,
+       "params": {},
+       "peak_c": 80,
+       "qps": 610.3474,
+       "recall": 0.9735,
+       "source_file": "results/doris/result_20261209_open_20261209_ef128_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 57.0,
+       "params": {},
+       "peak_c": 80,
+       "qps": 407.1561,
+       "recall": 0.9884,
+       "source_file": "results/doris/result_20261209_open_20261209_ef256_doris.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 63.1,
+       "params": {},
+       "peak_c": 30,
+       "qps": 259.0782,
+       "recall": 0.9949,
+       "source_file": "results/doris/result_20261209_open_20261209_ef500_doris.json"
+      }
+     ],
+     "db": "Doris",
+     "display": "Apache Doris Standard_D16ads_v7",
+     "engine_id": "doris",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       20.7462,
+       96.6327,
+       181.2718,
+       354.3765,
+       527.4102,
+       697.7646,
+       896.906,
+       937.8231
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 50.4,
+     "qps": 937.8231,
+     "quantization": "none (float32)",
+     "rank": 12,
+     "recall": 0.9093,
+     "runs_in_series": 7,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/doris/result_20261209_open_20261209_ef40_doris.json",
+     "version": "4.1.5",
+     "version_raw": "doris version doris-4.1.5-release-917b20be838",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "index": "DISKANN",
+      "num_neighbors": 50
+     },
+     "config": "StreamingDiskANN, memory_optimized storage (SBQ), rescore 400",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 26.2,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 711.7603,
+       "recall": 0.936,
+       "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef50_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 27.0,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 689.3751,
+       "recall": 0.9364,
+       "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef75_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 27.4,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 669.4369,
+       "recall": 0.9369,
+       "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef100_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 29.1,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 635.2244,
+       "recall": 0.9376,
+       "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef150_pgvectorscale.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 32.6,
+       "params": {
+        "search_list_size": 100
+       },
+       "peak_c": 20,
+       "qps": 582.9382,
+       "recall": 0.9382,
+       "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef250_pgvectorscale.json"
+      }
+     ],
+     "db": "PgVectorScale",
+     "display": "pgvectorscale Standard_D16ads_v7",
+     "engine_id": "pgvectorscale",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "DISKANN",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       51.3224,
+       259.3819,
+       510.7265,
+       711.7603,
+       674.6909,
+       659.1644,
+       617.096,
+       601.6631
+      ]
+     },
+     "load_s": 2076.33,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 26.2,
+     "qps": 711.7603,
+     "quantization": "SBQ+rescore=400",
+     "rank": 13,
+     "recall": 0.936,
+     "runs_in_series": 5,
+     "search_params": {
+      "search_list_size": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/pgvectorscale/result_20261209_open_20261209_ef50_pgvectorscale.json",
+     "version": "vectorscale 0.9.1 \u00b7 PostgreSQL 17.12",
+     "version_raw": "17.12 (Ubuntu 17.12-1.pgdg22.04+1) / vectorscale 0.9.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300
+     },
+     "config": "HNSW float32 (the only quantized option, binary, has no rescoring)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.3,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 40,
+       "qps": 740.6746,
+       "recall": 0.8665,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef100_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.5,
+       "params": {
+        "ef": 112
+       },
+       "peak_c": 60,
+       "qps": 696.9501,
+       "recall": 0.8808,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef112_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
+       "params": {
+        "ef": 128
+       },
+       "peak_c": 60,
+       "qps": 720.5814,
+       "recall": 0.8971,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef128_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 3.9,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 5,
+       "qps": 663.1752,
+       "recall": 0.9139,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef150_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.1,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 5,
+       "qps": 663.9028,
+       "recall": 0.938,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef200_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.4,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 5,
+       "qps": 671.6354,
+       "recall": 0.963,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef300_vespa.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.4,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 5,
+       "qps": 655.6962,
+       "recall": 0.9811,
+       "source_file": "results/vespa/result_20261209_open_20261209_ef500_vespa.json"
+      }
+     ],
+     "db": "Vespa",
+     "display": "Vespa Standard_D16ads_v7",
+     "engine_id": "vespa",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       262.3167,
+       671.6354,
+       491.0325,
+       547.4412,
+       589.29,
+       523.2406,
+       546.9556,
+       616.3667
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 4.4,
+     "qps": 671.6354,
+     "quantization": "none (float32)",
+     "rank": 14,
+     "recall": 0.963,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 300
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/vespa/result_20261209_open_20261209_ef300_vespa.json",
+     "version": "8.797.12",
+     "version_raw": "vespa-logfmt version 8.797.12",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "M": 16,
+      "efConstruction": 300,
+      "index": "HNSW"
+     },
+     "config": "vector_similarity HNSW, bf16 quantization",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.3,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 60,
+       "qps": 636.0586,
+       "recall": 0.9353,
+       "source_file": "results/clickhouse/result_20261209_open_20261209_ef100_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 9.7,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 60,
+       "qps": 587.9082,
+       "recall": 0.9581,
+       "source_file": "results/clickhouse/result_20261209_open_20261209_ef150_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.0,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 80,
+       "qps": 541.8548,
+       "recall": 0.9709,
+       "source_file": "results/clickhouse/result_20261209_open_20261209_ef200_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.9,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 80,
+       "qps": 479.4088,
+       "recall": 0.9821,
+       "source_file": "results/clickhouse/result_20261209_open_20261209_ef300_clickhouse.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 13.2,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 60,
+       "qps": 388.3624,
+       "recall": 0.9893,
+       "source_file": "results/clickhouse/result_20261209_open_20261209_ef500_clickhouse.json"
+      }
+     ],
+     "db": "Clickhouse",
+     "display": "ClickHouse Standard_D16ads_v7",
+     "engine_id": "clickhouse",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "HNSW",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       118.2281,
+       386.9895,
+       483.6704,
+       555.0732,
+       608.0876,
+       621.7731,
+       636.0586,
+       633.349
+      ]
+     },
+     "load_s": 679.712,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 9.3,
+     "qps": 636.0586,
+     "quantization": "bf16",
+     "rank": 15,
+     "recall": 0.9353,
+     "runs_in_series": 5,
+     "search_params": {
+      "ef": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/clickhouse/result_20261209_open_20261209_ef100_clickhouse.json",
+     "version": "26.11.14.9",
+     "version_raw": "26.11.14.9",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "m": 16
+     },
+     "config": "HNSW float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 4.1,
+       "params": {},
+       "peak_c": 60,
+       "qps": 593.3434,
+       "recall": 0.9778,
+       "source_file": "results/qdrant/result_20261209_open_20261209_ef100_qdrantlocal.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.0,
+       "params": {},
+       "peak_c": 60,
+       "qps": 420.333,
+       "recall": 0.987,
+       "source_file": "results/qdrant/result_20261209_open_20261209_ef150_qdrantlocal.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 5.7,
+       "params": {},
+       "peak_c": 40,
+       "qps": 330.0247,
+       "recall": 0.9916,
+       "source_file": "results/qdrant/result_20261209_open_20261209_ef200_qdrantlocal.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 7.5,
+       "params": {},
+       "peak_c": 30,
+       "qps": 229.7838,
+       "recall": 0.9951,
+       "source_file": "results/qdrant/result_20261209_open_20261209_ef300_qdrantlocal.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.9,
+       "params": {},
+       "peak_c": 10,
+       "qps": 145.7531,
+       "recall": 0.9977,
+       "source_file": "results/qdrant/result_20261209_open_20261209_ef500_qdrantlocal.json"
+      }
+     ],
+     "db": "QdrantLocal",
+     "display": "Qdrant (self-hosted) Standard_D16ads_v7",
+     "engine_id": "qdrant",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       256.684,
+       552.9497,
+       591.5428,
+       592.5515,
+       590.3804,
+       590.1881,
+       593.3434,
+       588.5372
+      ]
+     },
+     "load_s": 422.9006,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 4.1,
+     "qps": 593.3434,
+     "quantization": "none (float32)",
+     "rank": 16,
+     "recall": 0.9778,
+     "runs_in_series": 5,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/qdrant/result_20261209_open_20261209_ef100_qdrantlocal.json",
+     "version": "1.20.3",
+     "version_raw": "1.20.3",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {},
+     "config": "HNSW on a TiFlash replica, float32 (the client sets no index parameters)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 19.4,
+       "params": {},
+       "peak_c": 60,
+       "qps": 557.8234,
+       "recall": 0.9021,
+       "source_file": "results/tidb/result_20261209_open_20261209_tidb.json"
+      }
+     ],
+     "db": "TiDB",
+     "display": "TiDB Standard_D16ads_v7",
+     "engine_id": "tidb",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       57.1066,
+       204.5011,
+       322.1302,
+       441.9179,
+       526.8144,
+       546.0989,
+       557.8234,
+       556.0924
+      ]
+     },
+     "load_s": 1801.3659,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 19.4,
+     "qps": 557.8234,
+     "quantization": "not disclosed",
+     "rank": 17,
+     "recall": 0.9021,
+     "runs_in_series": 1,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/tidb/result_20261209_open_20261209_tidb.json",
+     "version": "8.5.8",
+     "version_raw": "8.0.11-TiDB-v8.5.8",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "index": "IVF_HNSW_SQ",
+      "m": 16
+     },
+     "config": "IVF_HNSW_SQ (scalar quantization)",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.6,
+       "params": {
+        "ef": 100
+       },
+       "peak_c": 10,
+       "qps": 509.6901,
+       "recall": 0.9565,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef100_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 10.5,
+       "params": {
+        "ef": 112
+       },
+       "peak_c": 10,
+       "qps": 479.233,
+       "recall": 0.9578,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef112_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 11.3,
+       "params": {
+        "ef": 128
+       },
+       "peak_c": 10,
+       "qps": 446.243,
+       "recall": 0.9588,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef128_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 13.6,
+       "params": {
+        "ef": 150
+       },
+       "peak_c": 10,
+       "qps": 413.3874,
+       "recall": 0.9597,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef150_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 13.5,
+       "params": {
+        "ef": 200
+       },
+       "peak_c": 10,
+       "qps": 354.4083,
+       "recall": 0.9606,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef200_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 16.1,
+       "params": {
+        "ef": 300
+       },
+       "peak_c": 10,
+       "qps": 284.0047,
+       "recall": 0.9611,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef300_lancedb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 16.4,
+       "params": {
+        "ef": 500
+       },
+       "peak_c": 40,
+       "qps": 235.7672,
+       "recall": 0.9612,
+       "source_file": "results/lancedb/result_20261209_open_20261209_ef500_lancedb.json"
+      }
+     ],
+     "db": "LanceDB",
+     "display": "LanceDB Standard_D16ads_v7",
+     "engine_id": "lancedb",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": "IVF_HNSW_SQ",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40
+      ],
+      "q": [
+       230.3752,
+       470.1592,
+       509.6901,
+       508.7548,
+       496.9099,
+       477.9937
+      ]
+     },
+     "load_s": 200.9551,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 10.6,
+     "qps": 509.6901,
+     "quantization": "SQ",
+     "rank": 18,
+     "recall": 0.9565,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef": 100
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/lancedb/result_20261209_open_20261209_ef100_lancedb.json",
+     "version": "0.42.1",
+     "version_raw": "0.42.1",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "m": 16
+     },
+     "config": "HNSW float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 6.2,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 30,
+       "qps": 279.2264,
+       "recall": 0.9818,
+       "source_file": "results/chroma/result_20261209_open_20261209_chroma.json"
+      }
+     ],
+     "db": "Chroma",
+     "display": "Chroma Standard_D16ads_v7",
+     "engine_id": "chroma",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       194.7126,
+       278.5692,
+       277.3345,
+       276.8577,
+       279.2264,
+       275.8726,
+       273.621,
+       275.5603
+      ]
+     },
+     "load_s": 886.8851,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 6.2,
+     "qps": 279.2264,
+     "quantization": "none (float32)",
+     "rank": 19,
+     "recall": 0.9818,
+     "runs_in_series": 1,
+     "search_params": {
+      "ef_search": 500
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/chroma/result_20261209_open_20261209_chroma.json",
+     "version": "1.5.9",
+     "version_raw": "1.5.9",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
+     "build_params": {
+      "index": "FLAT"
+     },
+     "config": "C-SPANN vector index, float32",
+     "curve": [
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 14.8,
+       "params": {},
+       "peak_c": 20,
+       "qps": 715.912,
+       "recall": 0.7343,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef64_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 14.6,
+       "params": {},
+       "peak_c": 20,
+       "qps": 479.788,
+       "recall": 0.821,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef128_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 23.0,
+       "params": {},
+       "peak_c": 10,
+       "qps": 292.3919,
+       "recall": 0.8924,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef256_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 26.9,
+       "params": {},
+       "peak_c": 10,
+       "qps": 258.1398,
+       "recall": 0.9119,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef323_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 28.3,
+       "params": {},
+       "peak_c": 10,
+       "qps": 227.8736,
+       "recall": 0.9287,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef406_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 38.1,
+       "params": {},
+       "peak_c": 10,
+       "qps": 198.1865,
+       "recall": 0.9442,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef512_cockroachdb.json"
+      },
+      {
+       "measured": "2026-12-09",
+       "p99_ms": 51.1,
+       "params": {},
+       "peak_c": 10,
+       "qps": 126.0388,
+       "recall": 0.9748,
+       "source_file": "results/cockroachdb/result_20261209_open_20261209_ef1024_cockroachdb.json"
+      }
+     ],
+     "db": "CockroachDB",
+     "display": "CockroachDB Standard_D16ads_v7",
+     "engine_id": "cockroachdb",
+     "flags": [
+      "no quantization"
+     ],
+     "group": "ranked",
+     "hw": "same",
+     "index": "FLAT",
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       54.4717,
+       195.007,
+       258.1398,
+       256.0891,
+       235.8596,
+       217.0436,
+       186.5092,
+       162.0594
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-09",
+     "met_recall_bar": true,
+     "p99_ms": 26.9,
+     "qps": 258.1398,
+     "quantization": "none (float32)",
+     "rank": 20,
+     "recall": 0.9119,
+     "runs_in_series": 7,
+     "search_params": {},
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/cockroachdb/result_20261209_open_20261209_ef323_cockroachdb.json",
+     "version": "26.4.2",
+     "version_raw": "v26.4.2",
      "vm": "Standard_D16ads_v7"
     }
    ],
    "rows": 1000000
   }
  },
- "generated": "2026-09-26",
+ "generated": "2026-12-09",
  "min_recall": 0.9,
  "reference_machine": {
   "ram_gb": 64,

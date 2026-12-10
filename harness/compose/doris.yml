@@ -2,10 +2,10 @@
 # hnsw_ef_search, and its parser answers "mismatched input 'ANN' expecting
 # {BITMAP, INVERTED, NGRAM_BF}" to the index DDL the client sends. 4.1.4 has
 # hnsw_ef_search, hnsw_bounded_queue and hnsw_check_relative_distance, and
-# accepts USING ANN. The images auto-register through FE_SERVERS and BE_ADDR.
+# accepts USING ANN; this runs 4.1.5. The images auto-register through FE_SERVERS and BE_ADDR.
 services:
   fe:
-    image: apache/doris:fe-4.1.4
+    image: apache/doris:fe-4.1.5
     network_mode: host
     environment:
       - FE_SERVERS=fe1:127.0.0.1:9010
@@ -17,7 +17,7 @@ services:
     restart: on-failure
 
   be:
-    image: apache/doris:be-4.1.4
+    image: apache/doris:be-4.1.5
     network_mode: host
     environment:
       - FE_SERVERS=fe1:127.0.0.1:9010

@@ -39,13 +39,14 @@ lists where.
 
 Each engine is swept across its search-time parameter (`ef_search`, `probes`,
 `nprobe`, depending on the engine), one full run per value, which produces a
-recall/QPS curve. Ranking takes the highest-QPS point that reached recall
-≥ 0.90. An engine that never reaches 0.90 is listed with its best recall and no
-rank.
+recall/QPS curve. Ranking takes the highest-QPS point that reached the recall
+bar. The board opens at 0.95, and its recall filter re-picks every engine's
+point at 0.90 and 0.99. An engine that never reaches the bar is listed with its
+best recall and no rank. 0.90 is the floor: `data/leaderboard_data.json` ranks
+at 0.90, and the sweep is densified around it (below).
 
-Ranked points sit at whatever recall each engine reached above 0.90, so two
-ranked rows can be compared at different recalls. The board's recall filter
-re-picks every engine's point at 0.95 and 0.99.
+Ranked points sit at whatever recall each engine reached above the bar, so two
+ranked rows can be compared at different recalls.
 
 Where a curve jumps across 0.90 between two sweep values, two more values are
 run inside the jump, for every engine it happens to. On the ef ladder that is
@@ -77,7 +78,7 @@ Each engine's index and compression, from `index_config` in
 | OceanBase | HNSW_SQ, M 16, efConstruction 300 |
 | OpenSearch | HNSW + scalar quantization (fp16), force-merge to 1 segment |
 | Qdrant | HNSW float32 |
-| Redis | HNSW float32 (the client offers FLOAT32 or FLOAT64 only) |
+| Redis | HNSW float32 at 1M, float16 at 10M (`AUDIT.md` has why) |
 | TiDB | HNSW on a TiFlash replica, float32 (the client sets no index parameters) |
 | VectorChord | vchordrq (RaBitQ) with residual quantization |
 | Vespa | HNSW float32 (the only quantized option, binary, has no rescoring) |

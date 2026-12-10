@@ -27,6 +27,12 @@
 
 set -euo pipefail
 
+# Engines in containers get their file limit from docker run. An embedded
+# engine runs inside the benchmark process and inherits the login default of
+# 1024, which Infino's 10M index build exceeds (os error 24). Raise the soft
+# limit to the hard one; the benchmark client never opens enough to notice.
+ulimit -n "$(ulimit -Hn)"
+
 : "${ENGINE_ID:?}" "${ENGINE_FN:?}" "${VDB_CMD:?}" "${CASE:?}" "${TASK_LABEL:?}"
 ENGINE_IMAGE=${ENGINE_IMAGE:-}
 VDB_ARGS=${VDB_ARGS:-}

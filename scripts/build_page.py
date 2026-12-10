@@ -68,6 +68,7 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
 .by { margin-top: 8px; font-family: var(--font-mono); font-size: 14px; color: var(--muted); }
 .by a { color: var(--accent-700); }
 .by a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.about { margin: 18px 0 0; max-width: 72ch; font-size: 15px; line-height: 1.65; color: var(--ink-2); text-wrap: pretty; }
 .spec { display: flex; flex-wrap: wrap; gap: 12px 36px; margin: 20px 0 0; font-family: var(--font-mono); }
 .spec dt { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.09em; color: var(--faint); }
 .spec dd { margin: 3px 0 0; font-size: 13.5px; color: var(--ink-2); }
@@ -168,7 +169,7 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
 
 /* recall sweep */
 .chart { overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 0 12px 4px; }
-.plot { position: relative; min-width: 640px; }
+.plot { position: relative; }
 .plot svg { width: 100%; height: auto; }
 .ax { fill: var(--faint); font-family: var(--font-mono); font-size: 12px; }
 .ax.acc { fill: var(--accent-700); }
@@ -227,6 +228,7 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
         <a class="btn btn-primary" href="__REPO__#submit-a-result">submit a result</a>
       </div>
     </div>
+    <p class="about">This board runs Milvus's VectorDBBench on every engine, each on an identical machine, and ranks them by queries per second at the recall you pick. Anyone can submit an engine.</p>
     <dl class="spec" id="spec"></dl>
   </div>
 
@@ -284,7 +286,7 @@ h1 { font-size: clamp(1.9rem, 1.1rem + 2.4vw, 2.75rem); letter-spacing: -0.035em
 </footer>
 
 <script>
-const DATA = __DATA__, ENGINES = __ENGINES__, DEFAULTS = __DEFAULTS__, REPO = "__REPO__";
+const DATA = __DATA__, ENGINES = __ENGINES__, DEFAULTS = __DEFAULTS__, REPO = "__REPO__", BAR0 = __BAR__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const CASES = Object.values(DATA.cases).sort((a, b) => a.rows - b.rows);
@@ -316,7 +318,7 @@ const pct = (v, max) => `${max ? Math.max(v / max * 100, 0).toFixed(2) : 0}%`;
 const short = s => String(s || "").split(" (")[0];
 const params = p => Object.entries(p || {}).map(([k, v]) => `${k} ${v}`).join(", ") || "not recorded";
 
-const S = {case: CASES[0], idx: "all", bar: DATA.min_recall, key: "qps", dir: -1, metric: "qps"};
+const S = {case: CASES[0], idx: "all", bar: BAR0, key: "qps", dir: -1, metric: "qps"};
 const open = new Set(), focus = new Set();
 let hover = null, PTS = [], LABS = [];
 
@@ -379,7 +381,7 @@ function results() {
     return `<div class="row${o ? " open" : ""}">
       <button class="rr" data-id="${esc(id)}" aria-expanded="${o}" aria-controls="d-${esc(id)}">
         <span class="rk">${r.rank}</span>
-        <span class="nm"><b>${esc(name(id))}</b><small>${esc(short(e.config))}</small></span>
+        <span class="nm"><b>${esc(name(id))}</b></span>
         <span class="bars">
           <span class="lt"><span class="v">${f1(p.p99_ms)}</span><span class="bar" style="--w:${pct(p.p99_ms || 0, lmax)}"></span></span>
           <span class="qp"><span class="bar" style="--w:${pct(p.qps || 0, qmax)}"></span><span class="v">${f1(p.qps)}</span></span>
@@ -585,6 +587,18 @@ REPO = "https://github.com/infino-ai/open-vdbbench"
 URL = "https://infino.ai/open-vdbbench/"
 DESCRIPTION = ("Vector databases measured on one Azure Standard_D16ads_v7 with "
                "VectorDBBench at 1M and 10M Cohere vectors.")
+# The recall bar the board opens at. Engines below data["min_recall"] are never
+# ranked; the filter also offers that floor and 0.99.
+DEFAULT_BAR = 0.95
+INERT = "search parameter had no effect"
+
+
+def best_at(e, bar):
+    """The highest-QPS point an engine measured at or above the bar, as the page's pick() does."""
+    if INERT in (e.get("flags") or []):
+        return None
+    ok = [p for p in e.get("curve") or [] if p["recall"] >= bar - 1e-12]
+    return max(ok, key=lambda p: p["qps"]) if ok else None
 
 # The hosted copy is a whole document. The artifact copy must not be one,
 # because the artifact wraps the page in its own skeleton.
@@ -616,15 +630,21 @@ def fallback(data, engines):
     out = ["<noscript>"]
     for case in sorted(data["cases"].values(), key=lambda c: c["rows"]):
         out.append(f'<table class="nojs"><caption>{esc(case["dataset"])} {case["rows"] // 1_000_000}M, '
-                   f'{case["dim"]} dimensions, highest QPS at recall &#x2265; {data["min_recall"]:.2f}</caption>'
+                   f'{case["dim"]} dimensions, highest QPS at recall &#x2265; {DEFAULT_BAR:.2f}</caption>'
                    "<thead><tr><th>#</th><th>engine</th><th>version</th><th>index</th><th>QPS</th>"
                    "<th>recall</th><th>p99 ms</th><th>measured</th></tr></thead><tbody>")
-        for e in case["entries"]:
+        picked = [(e, best_at(e, DEFAULT_BAR)) for e in case["entries"]]
+        ranked = sorted([x for x in picked if x[1]], key=lambda x: -x[1]["qps"])
+        # an engine below the bar shows its highest-recall point, unranked
+        below = sorted([(e, max(e.get("curve") or [e], key=lambda p: p["recall"])) for e, p in picked if not p],
+                       key=lambda x: -x[1]["recall"])
+        for i, (e, p) in enumerate(ranked + below):
             shown = (engines.get(e["engine_id"], {}).get("display") or e["db"]).replace(" (self-hosted)", "")
-            p99 = f'{e["p99_ms"]:.1f}' if e.get("p99_ms") is not None else ""
-            out.append(f'<tr><td>{e.get("rank") or ""}</td><td>{esc(shown)}</td><td>{esc(e.get("version"))}</td>'
-                       f'<td>{esc(str(e.get("config") or "").split(" (")[0])}</td><td>{e["qps"]:,.1f}</td>'
-                       f'<td>{e["recall"]:.4f}</td><td>{p99}</td><td>{esc(e.get("measured"))}</td></tr>')
+            p99 = f'{p["p99_ms"]:.1f}' if p.get("p99_ms") is not None else ""
+            rank = i + 1 if i < len(ranked) else ""
+            out.append(f'<tr><td>{rank}</td><td>{esc(shown)}</td><td>{esc(e.get("version"))}</td>'
+                       f'<td>{esc(str(e.get("config") or "").split(" (")[0])}</td><td>{p["qps"]:,.1f}</td>'
+                       f'<td>{p["recall"]:.4f}</td><td>{p99}</td><td>{esc(p.get("measured"))}</td></tr>')
         out.append("</tbody></table>")
     out.append("</noscript>")
     return "".join(out)
@@ -683,7 +703,8 @@ def main(root="."):
             .replace("__ENGINES__", json.dumps(engines, separators=(",", ":")))
             .replace("__DEFAULTS__", json.dumps(defaults, separators=(",", ":")))
             .replace("__NOSCRIPT__", fallback(data, engines))
-            .replace("__REPO__", REPO))
+            .replace("__REPO__", REPO)
+            .replace("__BAR__", repr(DEFAULT_BAR)))
     ld = dataset_ld(data)
     # site/open-vdbbench.html is what infino.ai serves at /open-vdbbench/: the
     # website's layout supplies the document, the title and the fonts, and this
@@ -691,7 +712,15 @@ def main(root="."):
     # site/index.html is the same page as a standalone document.
     # leaderboard/index.html is a preview without the document wrapper, and is
     # not committed.
-    body = html[html.index("<style>"):]
+    # On infino.ai the by-line would credit the site to itself, so the embed drops
+    # it, and the heading names the kind of benchmark, as the site's other
+    # benchmark pages do, with the board's own name in the first sentence.
+    by = '\n        <div class="by">published by <a href="https://infino.ai">Infino</a></div>'
+    body = (html[html.index("<style>"):]
+            .replace(by, "", 1)
+            .replace("<h1>Open Vector Database Benchmark</h1>", "<h1>Vector benchmark</h1>", 1)
+            .replace('<p class="about">This board runs',
+                     '<p class="about">The Open Vector Database Benchmark runs', 1))
     embed = ("<!-- Generated by scripts/build_page.py in https://github.com/infino-ai/open-vdbbench. "
              "Edit it there, not here. -->\n" + ld + body)
     head_end = html.index("</style>") + len("</style>")

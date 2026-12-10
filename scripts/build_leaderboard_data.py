@@ -79,10 +79,17 @@ def clean_version(raw):
     return v[1:] if re.fullmatch(r"v[\d.]+", v) else v
 
 
-# Engines measured here and kept off the board. ClickHouse's client never sends
-# the ef its sweep sets, so the 1M run is five copies of one unindexed point,
-# and its 10M leg produced no result. Its rows stay in results/ and AUDIT.md.
-OFF_BOARD = {"clickhouse"}
+# Engines measured here and kept off the board. ClickHouse was, until upstream
+# VectorDBBench #913 made its client send the ef the sweep sets; the December
+# 2026 run is the first whose curve moves, so it is back on.
+OFF_BOARD: set[str] = set()
+
+# One size kept off while the other stays on. LanceDB is embedded, so every
+# search process the benchmark forks opens its own copy of the index; at 10M
+# that is about 7 GB each, and from ten clients up the kernel kills them, so
+# the ladder stops at five clients and 9 QPS. That measures the harness's
+# process model against an embedded library, which is no reading of LanceDB.
+OFF_BOARD_CASES: set[tuple[str, str]] = {("lancedb", "Performance768D10M")}
 
 
 def peak_concurrency(r):
@@ -98,7 +105,9 @@ def main(datadir="data"):
     configs = engine_configs()
     with open(os.path.join(datadir, "measured_results.json"), encoding="utf-8") as fh:
         rows = [r for r in json.load(fh)
-                if (r.get("run_meta") or {}).get("engine_id") not in OFF_BOARD]
+                if (r.get("run_meta") or {}).get("engine_id") not in OFF_BOARD
+                and ((r.get("run_meta") or {}).get("engine_id"),
+                     (r.get("run_meta") or {}).get("case")) not in OFF_BOARD_CASES]
     today = date.today()
 
     board = {}

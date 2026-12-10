@@ -18,8 +18,22 @@ from schema import (CASES, BUILD_KEYS, SEARCH_KEYS, QUANT_KEYS,  # noqa: E402
                          BASELINE_VM, machine_of, pick, quant_summary)
 
 
-def publish(path, engine):
-    """Copy a result file into results/ and return its repo-relative path.
+def published_name(path, case_id):
+    """The file name a result gets in results/<engine>/.
+
+    The task label names the sweep point and not the case, so a 1M and a 10M
+    leg run under one label write files of the same name, and copying both into
+    one directory keeps whichever came second. A 10M file gets open10m in its
+    name, the label earlier runs gave 10M legs.
+    """
+    name = os.path.basename(path)
+    if case_id == 4 and "open10m" not in name:
+        name = name.replace("_open_", "_open10m_", 1)
+    return name
+
+
+def publish(path, engine, name):
+    """Copy a result file into results/ under the given name.
 
     Every row links to the JSON it came from, so the JSON has to be in the
     repository. runs/ holds raw output and is not committed.
@@ -27,9 +41,7 @@ def publish(path, engine):
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     dest_dir = os.path.join(root, "results", engine)
     os.makedirs(dest_dir, exist_ok=True)
-    dest = os.path.join(dest_dir, os.path.basename(path))
-    shutil.copyfile(path, dest)
-    return f"results/{engine}/{os.path.basename(path)}"
+    shutil.copyfile(path, os.path.join(dest_dir, name))
 
 
 def when(row):
@@ -75,7 +87,7 @@ def main(rundir, datadir):
             cname, dsname, dsrows, dsdim = CASES.get(cid, (str(cid), None, None, None))
             measured = (meta.get("measured_at") or "")[:10] or None
             rows.append({
-                "source_file": f"results/{engine}/{os.path.basename(path)}",
+                "source_file": f"results/{engine}/{published_name(path, cid)}",
                 "_src_path": path,
                 "_engine": engine,
                 "vendor_dir": engine,
@@ -173,7 +185,7 @@ def main(rundir, datadir):
     touched = {}
     for r in merged:
         engine = r.pop("_engine")
-        publish(r.pop("_src_path"), engine)
+        publish(r.pop("_src_path"), engine, os.path.basename(r["source_file"]))
         touched.setdefault(engine, set()).add(os.path.basename(r["source_file"]))
     for r in rows:
         r.pop("_src_path", None)

@@ -1,0 +1,201 @@
+{
+  "file_fmt": "result_{}_{}_{}.json",
+  "results": [
+    {
+      "dataset_metadata": null,
+      "label": ":)",
+      "metrics": {
+        "additional_parameters": {
+          "ground_truth": {
+            "file": "neighbors.parquet",
+            "query_count": 1000,
+            "width": 1000
+          },
+          "insert_batch_size": 100,
+          "load_concurrency": 0
+        },
+        "conc_latency_avg_list": [
+          0.0038787485380838292,
+          0.008992898761979484,
+          0.016780933448533954,
+          0.033309573619470095,
+          0.04989182509407706,
+          0.0661912237811706,
+          0.0969627709139351,
+          0.1287148957277448
+        ],
+        "conc_latency_p50_list": [
+          0.0036357449999968594,
+          0.009049748999927942,
+          0.01651481200002536,
+          0.030515255000068464,
+          0.046940994000010505,
+          0.06311587400000462,
+          0.09417670799996358,
+          0.12462236850001318
+        ],
+        "conc_latency_p95_list": [
+          0.0055604662000177975,
+          0.010969620799994572,
+          0.02366221574999372,
+          0.057215009199921965,
+          0.08978718680002651,
+          0.11428825800007304,
+          0.14130446610006397,
+          0.18901130869996902
+        ],
+        "conc_latency_p99_list": [
+          0.008935257520020064,
+          0.012537886339991923,
+          0.027752440750020924,
+          0.07383400091997375,
+          0.11452529715997575,
+          0.15007953519996026,
+          0.1813243198199167,
+          0.2581183127100321
+        ],
+        "conc_num_list": [
+          1,
+          5,
+          10,
+          20,
+          30,
+          40,
+          60,
+          80
+        ],
+        "conc_qps_list": [
+          256.684,
+          552.9497,
+          591.5428,
+          592.5515,
+          590.3804,
+          590.1881,
+          593.3434,
+          588.5372
+        ],
+        "indexed_after_searchable_seconds": 0.0,
+        "insert_completion_seconds": 0.0,
+        "insert_duration": 137.3325,
+        "insert_rows_per_second": 0.0,
+        "inserted_count": 1000000,
+        "load_duration": 422.9006,
+        "max_load_count": 0,
+        "mrr": 0.0,
+        "ndcg": 0.9784,
+        "optimize_duration": 285.5681,
+        "payload_estimated_bytes_per_query": 2000,
+        "payload_profile": "ids_only",
+        "qps": 593.3434,
+        "recall": 0.9778,
+        "recall_at": {
+          "100": 0.9778
+        },
+        "recall_min": 0.73,
+        "recall_p1": 0.82,
+        "recall_p10": 0.93,
+        "recall_p5": 0.9,
+        "searchable_after_insert_seconds": 0.0,
+        "serial_latency_p50": 0.0037,
+        "serial_latency_p95": 0.0039,
+        "serial_latency_p99": 0.0041,
+        "st_conc_failed_rate_list": [],
+        "st_conc_latency_avg_list_list": [],
+        "st_conc_latency_p95_list_list": [],
+        "st_conc_latency_p99_list_list": [],
+        "st_conc_num_list_list": [],
+        "st_conc_qps_list_list": [],
+        "st_ideal_insert_duration": 0,
+        "st_max_qps_list_list": [],
+        "st_ndcg_list": [],
+        "st_recall_list": [],
+        "st_recall_min_list": [],
+        "st_recall_p10_list": [],
+        "st_recall_p1_list": [],
+        "st_recall_p5_list": [],
+        "st_search_stage_list": [],
+        "st_search_time_list": [],
+        "st_serial_latency_p95_list": [],
+        "st_serial_latency_p99_list": []
+      },
+      "task_config": {
+        "case_config": {
+          "case_id": 5,
+          "concurrency_search_config": {
+            "concurrency_duration": 30,
+            "concurrency_timeout": 3600,
+            "num_concurrency": [
+              1,
+              5,
+              10,
+              20,
+              30,
+              40,
+              60,
+              80
+            ],
+            "serial_cooldown": 0.0
+          },
+          "custom_case": {},
+          "k": 100,
+          "nq": 1,
+          "payload_profile": "ids_only"
+        },
+        "db": "QdrantLocal",
+        "db_case_config": {
+          "ef_construct": 300,
+          "hnsw_ef": 100,
+          "m": 16,
+          "metric_type": "COSINE",
+          "on_disk": false
+        },
+        "db_config": {
+          "db_label": "",
+          "note": "Standard_D16ads_v7 azure",
+          "url": "**********",
+          "version": "1.20.3"
+        },
+        "insert_batch_size": 100,
+        "load_concurrency": 0,
+        "stages": [
+          "drop_old",
+          "load",
+          "search_serial",
+          "search_concurrent"
+        ]
+      }
+    }
+  ],
+  "run_id": "52f04d4c95724587a125c406bd6887cf",
+  "run_meta": {
+    "case": "Performance768D1M",
+    "cloud": "azure",
+    "cpu_count": 16,
+    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+    "db_label": "Standard_D16ads_v7",
+    "ef_flag": "--hnsw-ef",
+    "ef_sweep": [
+      "100",
+      "150",
+      "200",
+      "300",
+      "500"
+    ],
+    "engine_id": "qdrant",
+    "engine_image": "qdrant/qdrant:v1.20.3",
+    "engine_version_reported": "1.20.3",
+    "k": 100,
+    "kernel": "7.0.0-1020-azure",
+    "measured_at": "2026-12-09T02:28:46Z",
+    "measured_until": "2026-12-09T03:06:50Z",
+    "mem_total_kb": 65834768,
+    "num_concurrency": "1,5,10,20,30,40,60,80",
+    "task_label": "open_20261209",
+    "vdbbench_commit": "f08162f3d202c449b0ae0aded9c5379c70bfda31",
+    "vdbbench_ref": "open-leaderboard",
+    "vdbbench_repo": "infino-ai/VectorDBBench",
+    "vm_size": "Standard_D16ads_v7"
+  },
+  "task_label": "open_20261209_ef100",
+  "timestamp": 1796774400.0
+}

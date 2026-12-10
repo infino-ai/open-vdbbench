@@ -29,7 +29,7 @@ Numbers come only from our run on the reference machine.
 | query | top 100 |
 | concurrency | 1, 5, 10, 20, 30, 40, 60, 80, 30 seconds each |
 | sweep | one full run per value of the engine's search parameter |
-| rank | highest QPS at recall ≥ 0.90 across the sweep |
+| rank | highest QPS at recall ≥ 0.95 across the sweep; the board also ranks at 0.90 and 0.99 |
 
 `METHODOLOGY.md` has the full rules and every engine's configuration.
 

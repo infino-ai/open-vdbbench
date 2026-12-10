@@ -2,7 +2,7 @@
 # columnar replica, so TiFlash is not optional for this benchmark.
 services:
   pd:
-    image: pingcap/pd:v8.5.1
+    image: pingcap/pd:v8.5.8
     network_mode: host
     command:
       - --name=pd0
@@ -16,7 +16,7 @@ services:
     restart: on-failure
 
   tikv:
-    image: pingcap/tikv:v8.5.1
+    image: pingcap/tikv:v8.5.8
     network_mode: host
     command:
       - --addr=0.0.0.0:20160
@@ -32,7 +32,7 @@ services:
     restart: on-failure
 
   tidb:
-    image: pingcap/tidb:v8.5.1
+    image: pingcap/tidb:v8.5.8
     network_mode: host
     command:
       - --store=tikv
@@ -44,7 +44,7 @@ services:
     restart: on-failure
 
   tiflash:
-    image: pingcap/tiflash:v8.5.1
+    image: pingcap/tiflash:v8.5.8
     network_mode: host
     volumes:
       - "/mnt/bench/tidb/tiflash:/data"

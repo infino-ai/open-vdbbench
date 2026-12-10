@@ -97,7 +97,7 @@ up_redis() {
   $DOCKER run -d --name engine --network host \
     -v "$BENCH_DIR/redis-data:/data" \
     "$ENGINE_IMAGE" \
-    redis-stack-server --save "" --appendonly no --maxmemory "${REDIS_MAXMEMORY:-56gb}" --maxmemory-policy noeviction >/dev/null
+    "$(case "$ENGINE_IMAGE" in *redis-stack*) echo redis-stack-server;; *) echo redis-server;; esac)" --save "" --appendonly no --maxmemory "${REDIS_MAXMEMORY:-56gb}" --maxmemory-policy noeviction >/dev/null
   wait_tcp 127.0.0.1 6379 60 redis
 }
 version_redis() { $DOCKER exec engine redis-cli INFO server | awk -F: '/^redis_version/{print $2}' | tr -d '\r'; }
@@ -114,8 +114,10 @@ up_chroma() {
     || wait_http http://localhost:8000/api/v1/heartbeat 30 chroma
 }
 version_chroma() {
-  curl -fsS http://localhost:8000/api/v2/version 2>/dev/null | tr -d '"' \
-    || curl -fsS http://localhost:8000/api/v1/version | tr -d '"'
+  # /api/v2/version answers with the API version, 1.0.0 on every 1.x release,
+  # and the server reports its release nowhere else, so this reads the tag of
+  # the image the container is running.
+  $DOCKER inspect --format '{{.Config.Image}}' engine | sed 's/.*://'
 }
 down_chroma() { $DOCKER rm -f engine >/dev/null 2>&1 || true; }
 
@@ -139,10 +141,14 @@ down_vespa() { $DOCKER rm -f engine >/dev/null 2>&1 || true; }
 # ----------------------------------------------------------------- ClickHouse
 up_clickhouse() {
   host_dir "$BENCH_DIR/ch-conf" "$BENCH_DIR/ch-data"
-  cat > "$BENCH_DIR/ch-conf/bench.xml" <<'XML'
+  # The vector index cache defaults to 5 GiB. The 10M index is 11.8 GiB on
+  # disk, so at the default every query reloads parts of it and evicts others:
+  # 14.7 s a query, 12 TB evicted over one point.
+  cat > "$BENCH_DIR/ch-conf/bench.xml" <<XML
 <clickhouse>
   <max_server_memory_usage_to_ram_ratio>0.9</max_server_memory_usage_to_ram_ratio>
   <mark_cache_size>8589934592</mark_cache_size>
+  <vector_similarity_index_cache_size>${CLICKHOUSE_VECTOR_CACHE:-5368709120}</vector_similarity_index_cache_size>
 </clickhouse>
 XML
   $DOCKER run -d --name engine --network host \
@@ -171,8 +177,8 @@ up_mariadb() {
     -e MARIADB_ROOT_PASSWORD=bench \
     -v "$BENCH_DIR/mariadb-data:/var/lib/mysql" \
     "$ENGINE_IMAGE" \
-    --innodb-buffer-pool-size=32G \
-    --mhnsw-max-cache-size=16G \
+    --innodb-buffer-pool-size="${MARIADB_BUFFER_POOL:-32G}" \
+    --mhnsw-max-cache-size="${MARIADB_MHNSW_CACHE:-16G}" \
     --max-allowed-packet=1G \
     --innodb-flush-log-at-trx-commit=0 >/dev/null
   wait_tcp 127.0.0.1 3306 90 mariadb

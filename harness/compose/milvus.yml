@@ -12,7 +12,7 @@
 # after that are the crash loop, which is why this read as a networking fault.
 services:
   etcd:
-    image: quay.io/coreos/etcd:v3.5.18
+    image: quay.io/coreos/etcd:v3.5.25
     environment:
       - ETCD_AUTO_COMPACTION_MODE=revision
       - ETCD_AUTO_COMPACTION_RETENTION=1000
@@ -27,9 +27,10 @@ services:
     restart: on-failure
 
   minio:
-    # Docker Hub no longer serves minio/minio; quay is the live registry. MinIO is
-    # object-storage plumbing for Milvus, not the engine under test.
-    image: quay.io/minio/minio:latest
+    # MinIO no longer publishes images on Docker Hub or quay; this is the mirror
+    # Milvus's own v2.6 compose file pins. MinIO is object-storage plumbing for
+    # Milvus, not the engine under test.
+    image: milvusdb/minio:RELEASE.2024-12-18T13-15-44Z
     environment:
       - MINIO_ACCESS_KEY=minioadmin
       - MINIO_SECRET_KEY=minioadmin
@@ -42,7 +43,7 @@ services:
     restart: on-failure
 
   standalone:
-    image: milvusdb/milvus:v2.6.14
+    image: milvusdb/milvus:v2.6.28
     command: ["milvus", "run", "standalone"]
     environment:
       - ETCD_ENDPOINTS=etcd:2379
