@@ -949,6 +949,62 @@
           ]
         }
       }
+    },
+    {
+      "id": "warm",
+      "display": "WARM",
+      "client_dir": "warm",
+      "cmd": "warm",
+      "image": null,
+      "embedded": true,
+      "port": null,
+      "quantized": true,
+      "index_config": "graph index over 4-bit codes, 8-bit residual rerank, max-recall build",
+      "args": [
+        "--path",
+        "/mnt/bench/warm",
+        "--m",
+        "16",
+        "--ef-construction",
+        "300",
+        "--code-bits",
+        "4",
+        "--residual-bits",
+        "8",
+        "--build-profile",
+        "max-recall",
+        "--residency",
+        "mapped"
+      ],
+      "ef_sweep": [
+        "120",
+        "128",
+        "150",
+        "200",
+        "300",
+        "500",
+        "800"
+      ],
+      "ef_flag": "--ef-search",
+      "pip_extra": "warm",
+      "pip_pins": "warm-python==0.7.5",
+      "disclosure_note": "The leg runs --residency mapped, so the search processes share one read-only mapping of the saved index. With the default heap residency each process loads its own copy, which the submitter measured at about 1.4 GB per process at 1M, more than 64 GB holds at 80 processes.",
+      "per_case": {
+        "Performance768D10M": {
+          "ef_sweep": [
+            "120",
+            "128",
+            "150",
+            "165",
+            "182",
+            "200",
+            "250",
+            "300",
+            "500",
+            "800"
+          ]
+        }
+      }
     }
   ]
 }
