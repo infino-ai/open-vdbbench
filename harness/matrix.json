@@ -68,7 +68,7 @@
       ],
       "ef_flag": "--ef-search",
       "pip_extra": "opensearch",
-      "patch_note": "upstream main + bits on the sq encoder, without which OpenSearch 3.6 and later reject the index and the run measures nothing",
+      "patch_note": "upstream main + bits on the sq encoder, without which OpenSearch 3.6 and later reject the index and the run measures nothing, + an uncompressed connection and ids-only responses through filter_path, as the Elasticsearch client already has",
       "per_case": {
         "Performance768D10M": {
           "env": {
