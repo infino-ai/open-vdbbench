@@ -9,6 +9,584 @@
    "entries": [
     {
      "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "m": 16
+     },
+     "config": "graph index over 4-bit codes, 8-bit residual rerank, max-recall build",
+     "curve": [
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.26,
+         0.3,
+         0.42,
+         3.8,
+         3.97,
+         6.82,
+         11.75,
+         15.76
+        ],
+        "q": [
+         5557.6,
+         24447.9,
+         39108.7,
+         25666.4,
+         25005.9,
+         28633.9,
+         22281.2,
+         22258.1
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 120
+       },
+       "peak_c": 10,
+       "qps": 39108.6742,
+       "recall": 0.7148,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef120_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.26,
+         0.31,
+         0.44,
+         3.85,
+         6.62,
+         7.0,
+         10.8,
+         15.85
+        ],
+        "q": [
+         5355.3,
+         23409.3,
+         37814.2,
+         23891.0,
+         22857.7,
+         21058.2,
+         20967.3,
+         20545.6
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 128
+       },
+       "peak_c": 10,
+       "qps": 37814.1683,
+       "recall": 0.7333,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef128_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.29,
+         0.36,
+         0.51,
+         4.0,
+         4.35,
+         7.12,
+         11.77,
+         15.96
+        ],
+        "q": [
+         4689.5,
+         20477.1,
+         32797.0,
+         20430.3,
+         21179.4,
+         18316.6,
+         18065.1,
+         17870.9
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 10,
+       "qps": 32796.9732,
+       "recall": 0.7756,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef150_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.31,
+         0.38,
+         0.54,
+         4.1,
+         6.81,
+         7.25,
+         10.29,
+         16.11
+        ],
+        "q": [
+         4382.8,
+         19231.2,
+         30506.4,
+         18339.8,
+         18049.4,
+         16723.1,
+         17547.3,
+         16346.8
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 165
+       },
+       "peak_c": 10,
+       "qps": 30506.436,
+       "recall": 0.7982,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef165_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.33,
+         0.4,
+         0.62,
+         4.2,
+         6.72,
+         7.33,
+         12.8,
+         16.2
+        ],
+        "q": [
+         4016.5,
+         17692.9,
+         27543.3,
+         17145.6,
+         16614.5,
+         15450.5,
+         15441.3,
+         15075.4
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 182
+       },
+       "peak_c": 10,
+       "qps": 27543.2645,
+       "recall": 0.8192,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef182_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.35,
+         0.47,
+         0.72,
+         4.3,
+         4.6,
+         7.45,
+         11.91,
+         16.29
+        ],
+        "q": [
+         3722.3,
+         15983.9,
+         24789.2,
+         15833.9,
+         15699.8,
+         14135.5,
+         14197.6,
+         13781.1
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.5,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 10,
+       "qps": 24789.1953,
+       "recall": 0.8374,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef200_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.41,
+         0.62,
+         0.76,
+         4.41,
+         7.25,
+         7.8,
+         12.49,
+         16.58
+        ],
+        "q": [
+         3098.4,
+         10730.2,
+         21115.8,
+         16363.6,
+         12444.2,
+         11587.0,
+         11603.4,
+         11409.5
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.5,
+       "params": {
+        "ef_search": 250
+       },
+       "peak_c": 10,
+       "qps": 21115.7886,
+       "recall": 0.8749,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef250_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.48,
+         0.73,
+         0.93,
+         4.91,
+         5.08,
+         8.3,
+         13.53,
+         16.96
+        ],
+        "q": [
+         2637.6,
+         8722.9,
+         16952.9,
+         10530.9,
+         10711.3,
+         9957.3,
+         9789.1,
+         9467.7
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.6,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 10,
+       "qps": 16952.8682,
+       "recall": 0.8995,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef300_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.56,
+         0.84,
+         1.08,
+         5.25,
+         7.82,
+         8.5,
+         13.88,
+         18.24
+        ],
+        "q": [
+         2262.8,
+         7535.4,
+         15384.5,
+         9122.8,
+         9135.6,
+         8367.5,
+         8219.5,
+         8119.5
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.7,
+       "params": {
+        "ef_search": 356
+       },
+       "peak_c": 10,
+       "qps": 15384.4665,
+       "recall": 0.9184,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef356_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.64,
+         0.97,
+         1.37,
+         5.66,
+         8.18,
+         9.37,
+         14.42,
+         17.82
+        ],
+        "q": [
+         1944.4,
+         6487.4,
+         13066.0,
+         7571.0,
+         7839.9,
+         7057.9,
+         7004.7,
+         6913.9
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.8,
+       "params": {
+        "ef_search": 422
+       },
+       "peak_c": 10,
+       "qps": 13066.0047,
+       "recall": 0.9335,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef422_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.76,
+         1.09,
+         1.53,
+         6.11,
+         8.44,
+         11.2,
+         15.6,
+         18.99
+        ],
+        "q": [
+         1647.5,
+         6680.9,
+         10791.5,
+         6604.9,
+         8299.1,
+         6066.0,
+         5952.0,
+         5858.1
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.9,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 10,
+       "qps": 10791.5091,
+       "recall": 0.9462,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef500_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         1.17,
+         1.74,
+         2.44,
+         10.74,
+         15.99,
+         17.13,
+         25.96,
+         34.71
+        ],
+        "q": [
+         1073.1,
+         3628.8,
+         6684.8,
+         4113.9,
+         4080.7,
+         3915.0,
+         3786.0,
+         3713.5
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 1.2,
+       "params": {
+        "ef_search": 800
+       },
+       "peak_c": 10,
+       "qps": 6684.7793,
+       "recall": 0.9698,
+       "source_file": "results/warm/result_20261217_open10m_20261217c_ef800_warm.json"
+      }
+     ],
+     "db": "Warm",
+     "display": "WARM Standard_D16ads_v7",
+     "engine_id": "warm",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       2262.801,
+       7535.4333,
+       15384.4665,
+       9122.8251,
+       9135.6406,
+       8367.5425,
+       8219.5332,
+       8119.4719
+      ]
+     },
+     "load_s": 0.0,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-17",
+     "met_recall_bar": true,
+     "p99_ms": 0.7,
+     "qps": 15384.4665,
+     "quantization": "4-bit codes+8-bit residual",
+     "rank": 1,
+     "recall": 0.9184,
+     "runs_in_series": 12,
+     "search_params": {
+      "ef_search": 356
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/warm/result_20261217_open10m_20261217c_ef356_warm.json",
+     "version": "0.7.5",
+     "version_raw": "0.7.5",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
      "build_params": {},
      "config": "resident HNSW, Infino stores vectors as Sq16 internally (hnsw_ivf)",
      "curve": [
@@ -355,7 +933,7 @@
      "p99_ms": 1.0,
      "qps": 9775.803,
      "quantization": "not disclosed",
-     "rank": 1,
+     "rank": 2,
      "recall": 0.901,
      "runs_in_series": 7,
      "search_params": {
@@ -633,7 +1211,7 @@
      "p99_ms": 200.6,
      "qps": 4560.2703,
      "quantization": "int8+rescore",
-     "rank": 2,
+     "rank": 3,
      "recall": 0.905,
      "runs_in_series": 5,
      "search_params": {
@@ -999,7 +1577,7 @@
      "p99_ms": 2.5,
      "qps": 3120.827,
      "quantization": "none (float32)",
-     "rank": 3,
+     "rank": 4,
      "recall": 0.9149,
      "runs_in_series": 7,
      "search_params": {
@@ -1363,7 +1941,7 @@
      "p99_ms": 10.2,
      "qps": 2934.0218,
      "quantization": "halfvec",
-     "rank": 4,
+     "rank": 5,
      "recall": 0.905,
      "runs_in_series": 7,
      "search_params": {
@@ -1813,7 +2391,7 @@
      "p99_ms": 16.0,
      "qps": 2684.4949,
      "quantization": "trivial",
-     "rank": 5,
+     "rank": 6,
      "recall": 0.9143,
      "runs_in_series": 9,
      "search_params": {
@@ -2091,7 +2669,7 @@
      "p99_ms": 2.1,
      "qps": 2356.9406,
      "quantization": "SQ4U+refine=FP16",
-     "rank": 6,
+     "rank": 7,
      "recall": 0.9545,
      "runs_in_series": 5,
      "search_params": {
@@ -2370,7 +2948,7 @@
      "p99_ms": 11.7,
      "qps": 1976.9559,
      "quantization": "none (float32)",
-     "rank": 7,
+     "rank": 8,
      "recall": 0.9838,
      "runs_in_series": 5,
      "search_params": {
@@ -2403,35 +2981,35 @@
          80
         ],
         "p99": [
-         42.78,
-         52.99,
-         13.81,
-         29.7,
-         48.42,
-         61.08,
-         80.27,
-         101.65
+         39.7,
+         11.97,
+         12.28,
+         27.95,
+         48.3,
+         59.23,
+         74.34,
+         90.92
         ],
         "q": [
-         28.1,
-         435.9,
-         859.5,
-         1078.0,
-         1093.1,
-         1090.4,
-         1082.0,
-         1082.8
+         33.1,
+         572.8,
+         979.5,
+         1183.9,
+         1183.4,
+         1183.0,
+         1197.9,
+         1202.3
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 9.3,
+       "measured": "2026-12-17",
+       "p99_ms": 7.9,
        "params": {
         "efSearch": 100
        },
-       "peak_c": 30,
-       "qps": 1093.1456,
-       "recall": 0.8586,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef100_ossopensearch.json"
+       "peak_c": 80,
+       "qps": 1202.2818,
+       "recall": 0.8603,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef100_ossopensearch.json"
       },
       {
        "conc": {
@@ -2446,35 +3024,35 @@
          80
         ],
         "p99": [
-         11.55,
-         12.63,
-         14.15,
-         30.12,
-         49.18,
-         61.03,
-         80.45,
-         120.12
+         9.8,
+         11.18,
+         12.62,
+         27.45,
+         48.55,
+         60.43,
+         73.71,
+         93.05
         ],
         "q": [
-         112.2,
-         494.0,
-         844.8,
-         1060.2,
-         1078.0,
-         1076.4,
-         1079.0,
-         1063.3
+         131.6,
+         574.1,
+         959.4,
+         1175.8,
+         1180.3,
+         1170.9,
+         1192.0,
+         1190.4
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 9.3,
+       "measured": "2026-12-17",
+       "p99_ms": 8.0,
        "params": {
         "efSearch": 112
        },
        "peak_c": 60,
-       "qps": 1079.0345,
-       "recall": 0.8723,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef112_ossopensearch.json"
+       "qps": 1191.9598,
+       "recall": 0.8731,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef112_ossopensearch.json"
       },
       {
        "conc": {
@@ -2489,35 +3067,35 @@
          80
         ],
         "p99": [
-         11.72,
-         12.57,
-         14.12,
-         30.41,
-         50.01,
-         64.92,
-         83.01,
-         105.69
+         10.05,
+         12.07,
+         12.61,
+         27.74,
+         47.27,
+         57.29,
+         73.32,
+         92.2
         ],
         "q": [
-         111.0,
-         494.1,
-         839.0,
-         1049.4,
-         1066.3,
-         1048.4,
-         1052.6,
-         1052.3
+         129.8,
+         554.3,
+         949.2,
+         1166.5,
+         1173.1,
+         1175.4,
+         1183.4,
+         1185.3
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 9.6,
+       "measured": "2026-12-17",
+       "p99_ms": 8.1,
        "params": {
         "efSearch": 128
        },
-       "peak_c": 30,
-       "qps": 1066.3332,
-       "recall": 0.8861,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef128_ossopensearch.json"
+       "peak_c": 80,
+       "qps": 1185.2875,
+       "recall": 0.8872,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef128_ossopensearch.json"
       },
       {
        "conc": {
@@ -2532,35 +3110,35 @@
          80
         ],
         "p99": [
-         11.7,
-         13.27,
-         14.96,
-         31.0,
-         52.01,
-         64.17,
-         84.68,
-         107.95
+         11.03,
+         11.46,
+         12.8,
+         28.77,
+         47.89,
+         59.12,
+         76.13,
+         94.17
         ],
         "q": [
-         109.7,
-         475.3,
-         801.5,
-         1029.2,
-         1017.3,
-         1014.0,
-         1017.2,
-         1020.7
+         127.3,
+         557.5,
+         934.8,
+         1145.9,
+         1157.7,
+         1151.3,
+         1153.4,
+         1160.3
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 10.2,
+       "measured": "2026-12-17",
+       "p99_ms": 8.2,
        "params": {
         "efSearch": 150
        },
-       "peak_c": 20,
-       "qps": 1029.1564,
-       "recall": 0.9018,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef150_ossopensearch.json"
+       "peak_c": 80,
+       "qps": 1160.2563,
+       "recall": 0.9031,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef150_ossopensearch.json"
       },
       {
        "conc": {
@@ -2575,35 +3153,35 @@
          80
         ],
         "p99": [
-         14.61,
-         13.69,
-         15.4,
-         32.62,
-         51.78,
-         65.06,
-         85.81,
-         110.42
+         11.62,
+         12.28,
+         13.33,
+         29.2,
+         45.74,
+         56.22,
+         75.35,
+         96.31
         ],
         "q": [
-         98.4,
-         458.5,
-         776.6,
-         977.4,
-         994.9,
-         995.7,
-         997.7,
-         1001.3
+         122.0,
+         532.4,
+         903.7,
+         1111.8,
+         1136.7,
+         1137.8,
+         1133.7,
+         1134.8
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 10.7,
+       "measured": "2026-12-17",
+       "p99_ms": 8.6,
        "params": {
         "efSearch": 200
        },
-       "peak_c": 80,
-       "qps": 1001.2627,
-       "recall": 0.9254,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef200_ossopensearch.json"
+       "peak_c": 40,
+       "qps": 1137.7868,
+       "recall": 0.927,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef200_ossopensearch.json"
       },
       {
        "conc": {
@@ -2618,35 +3196,35 @@
          80
         ],
         "p99": [
-         15.47,
-         14.84,
-         16.48,
-         34.67,
-         53.6,
-         67.17,
-         89.52,
-         117.38
+         12.69,
+         12.79,
+         14.4,
+         31.1,
+         48.7,
+         58.93,
+         77.4,
+         100.67
         ],
         "q": [
-         92.5,
-         431.4,
-         729.5,
-         920.6,
-         939.5,
-         940.8,
-         944.5,
-         948.9
+         114.0,
+         510.0,
+         845.2,
+         1043.8,
+         1067.0,
+         1073.0,
+         1072.8,
+         1071.7
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 11.3,
+       "measured": "2026-12-17",
+       "p99_ms": 9.3,
        "params": {
         "efSearch": 300
        },
-       "peak_c": 80,
-       "qps": 948.9003,
-       "recall": 0.949,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef300_ossopensearch.json"
+       "peak_c": 40,
+       "qps": 1073.0495,
+       "recall": 0.95,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef300_ossopensearch.json"
       },
       {
        "conc": {
@@ -2661,35 +3239,35 @@
          80
         ],
         "p99": [
-         16.05,
-         16.1,
-         18.07,
-         37.15,
-         56.65,
-         71.0,
-         94.48,
-         124.51
+         13.69,
+         14.55,
+         16.74,
+         33.99,
+         52.87,
+         63.54,
+         84.93,
+         113.55
         ],
         "q": [
-         86.3,
-         398.2,
-         675.6,
-         855.6,
-         874.1,
-         877.9,
-         877.9,
-         878.5
+         101.2,
+         451.4,
+         747.4,
+         940.8,
+         957.2,
+         964.1,
+         961.6,
+         962.1
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 12.1,
+       "measured": "2026-12-17",
+       "p99_ms": 10.7,
        "params": {
         "efSearch": 500
        },
-       "peak_c": 80,
-       "qps": 878.5302,
-       "recall": 0.9685,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef500_ossopensearch.json"
+       "peak_c": 40,
+       "qps": 964.1005,
+       "recall": 0.9687,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef500_ossopensearch.json"
       }
      ],
      "db": "OSSOpenSearch",
@@ -2711,14 +3289,14 @@
        80
       ],
       "q": [
-       109.6899,
-       475.3475,
-       801.4673,
-       1029.1564,
-       1017.2551,
-       1014.0071,
-       1017.1986,
-       1020.6552
+       127.349,
+       557.4654,
+       934.8363,
+       1145.8569,
+       1157.6933,
+       1151.3438,
+       1153.419,
+       1160.2563
       ]
      },
      "load_s": 0.0,
@@ -2728,19 +3306,19 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-12-09",
+     "measured": "2026-12-17",
      "met_recall_bar": true,
-     "p99_ms": 10.2,
-     "qps": 1029.1564,
+     "p99_ms": 8.2,
+     "qps": 1160.2563,
      "quantization": "FaissSQfp16",
-     "rank": 8,
-     "recall": 0.9018,
+     "rank": 9,
+     "recall": 0.9031,
      "runs_in_series": 7,
      "search_params": {
       "efSearch": 150
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/opensearch-selfhosted/result_20261209_open10m_20261209_ef150_ossopensearch.json",
+     "source_file": "results/opensearch-selfhosted/result_20261217_open10m_20261217_ef150_ossopensearch.json",
      "version": "3.10.1",
      "version_raw": "3.10.1",
      "vm": "Standard_D16ads_v7"
@@ -2839,7 +3417,7 @@
      "p99_ms": 34.6,
      "qps": 839.2148,
      "quantization": "none (float32)",
-     "rank": 9,
+     "rank": 10,
      "recall": 0.9182,
      "runs_in_series": 1,
      "search_params": {
@@ -3201,7 +3779,7 @@
      "p99_ms": 40.9,
      "qps": 494.929,
      "quantization": "RaBitQ+residual",
-     "rank": 10,
+     "rank": 11,
      "recall": 0.9038,
      "runs_in_series": 7,
      "search_params": {
@@ -3469,7 +4047,7 @@
      "p99_ms": 7.2,
      "qps": 264.0426,
      "quantization": "none (float32)",
-     "rank": 11,
+     "rank": 12,
      "recall": 0.9616,
      "runs_in_series": 5,
      "search_params": {},
@@ -3573,7 +4151,7 @@
      "p99_ms": 9.5,
      "qps": 224.9547,
      "quantization": "none (float32)",
-     "rank": 12,
+     "rank": 13,
      "recall": 0.9663,
      "runs_in_series": 1,
      "search_params": {
@@ -3851,7 +4429,7 @@
      "p99_ms": 48.2,
      "qps": 198.112,
      "quantization": "bf16",
-     "rank": 13,
+     "rank": 14,
      "recall": 0.9248,
      "runs_in_series": 5,
      "search_params": {
@@ -4117,7 +4695,7 @@
      "p99_ms": 99.7,
      "qps": 142.5826,
      "quantization": "none (float32)",
-     "rank": 14,
+     "rank": 15,
      "recall": 0.9377,
      "runs_in_series": 5,
      "search_params": {},
@@ -4465,7 +5043,7 @@
      "p99_ms": 50.5,
      "qps": 122.5505,
      "quantization": "none (float32)",
-     "rank": 15,
+     "rank": 16,
      "recall": 0.9102,
      "runs_in_series": 7,
      "search_params": {},
@@ -4563,7 +5141,7 @@
      "p99_ms": 31.5,
      "qps": 91.7675,
      "quantization": "not disclosed",
-     "rank": 16,
+     "rank": 17,
      "recall": 0.9114,
      "runs_in_series": 1,
      "search_params": {},
@@ -5224,6 +5802,369 @@
    "entries": [
     {
      "age_months": 0,
+     "build_params": {
+      "ef_construction": 300,
+      "m": 16
+     },
+     "config": "graph index over 4-bit codes, 8-bit residual rerank, max-recall build",
+     "curve": [
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.18,
+         0.2,
+         0.31,
+         3.48,
+         3.53,
+         6.54,
+         9.58,
+         12.67
+        ],
+        "q": [
+         6911.3,
+         32571.5,
+         53877.1,
+         46919.7,
+         45780.7,
+         41523.0,
+         40619.1,
+         35197.6
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.2,
+       "params": {
+        "ef_search": 120
+       },
+       "peak_c": 10,
+       "qps": 53877.1481,
+       "recall": 0.909,
+       "source_file": "results/warm/result_20261217_open_20261217_ef120_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.18,
+         0.2,
+         0.34,
+         3.49,
+         3.63,
+         6.57,
+         9.59,
+         15.49
+        ],
+        "q": [
+         6606.5,
+         31197.5,
+         49413.0,
+         45667.2,
+         36416.6,
+         39038.5,
+         39876.3,
+         38932.5
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.2,
+       "params": {
+        "ef_search": 128
+       },
+       "peak_c": 10,
+       "qps": 49412.9995,
+       "recall": 0.9203,
+       "source_file": "results/warm/result_20261217_open_20261217_ef128_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.21,
+         0.23,
+         0.43,
+         3.66,
+         3.64,
+         6.74,
+         9.72,
+         15.69
+        ],
+        "q": [
+         5817.4,
+         27388.8,
+         44706.0,
+         32318.7,
+         38055.7,
+         27358.2,
+         33330.1,
+         26721.4
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.2,
+       "params": {
+        "ef_search": 150
+       },
+       "peak_c": 10,
+       "qps": 44706.0361,
+       "recall": 0.9406,
+       "source_file": "results/warm/result_20261217_open_20261217_ef150_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.26,
+         0.32,
+         0.54,
+         3.86,
+         5.05,
+         6.85,
+         12.68,
+         15.81
+        ],
+        "q": [
+         4606.5,
+         21334.9,
+         33634.5,
+         24603.0,
+         27906.6,
+         26106.9,
+         20637.7,
+         25841.2
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.3,
+       "params": {
+        "ef_search": 200
+       },
+       "peak_c": 10,
+       "qps": 33634.4706,
+       "recall": 0.9595,
+       "source_file": "results/warm/result_20261217_open_20261217_ef200_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.37,
+         0.46,
+         0.66,
+         4.28,
+         6.94,
+         7.25,
+         12.17,
+         16.17
+        ],
+        "q": [
+         3261.6,
+         14816.3,
+         24901.4,
+         16260.7,
+         19590.8,
+         18441.6,
+         14559.6,
+         18030.3
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.4,
+       "params": {
+        "ef_search": 300
+       },
+       "peak_c": 10,
+       "qps": 24901.3533,
+       "recall": 0.9756,
+       "source_file": "results/warm/result_20261217_open_20261217_ef300_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.58,
+         0.64,
+         0.97,
+         4.84,
+         7.51,
+         8.84,
+         13.76,
+         17.99
+        ],
+        "q": [
+         2069.8,
+         9653.5,
+         15399.3,
+         12359.8,
+         12277.7,
+         9271.2,
+         9203.1,
+         9063.4
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.6,
+       "params": {
+        "ef_search": 500
+       },
+       "peak_c": 10,
+       "qps": 15399.2906,
+       "recall": 0.9875,
+       "source_file": "results/warm/result_20261217_open_20261217_ef500_warm.json"
+      },
+      {
+       "conc": {
+        "c": [
+         1,
+         5,
+         10,
+         20,
+         30,
+         40,
+         60,
+         80
+        ],
+        "p99": [
+         0.9,
+         1.19,
+         1.62,
+         5.9,
+         8.6,
+         9.7,
+         14.6,
+         21.2
+        ],
+        "q": [
+         1337.0,
+         5705.4,
+         10020.1,
+         7953.4,
+         7948.4,
+         7605.4,
+         7487.9,
+         5935.6
+        ]
+       },
+       "measured": "2026-12-17",
+       "p99_ms": 0.9,
+       "params": {
+        "ef_search": 800
+       },
+       "peak_c": 10,
+       "qps": 10020.0684,
+       "recall": 0.9931,
+       "source_file": "results/warm/result_20261217_open_20261217_ef800_warm.json"
+      }
+     ],
+     "db": "Warm",
+     "display": "WARM Standard_D16ads_v7",
+     "engine_id": "warm",
+     "flags": [],
+     "group": "ranked",
+     "hw": "same",
+     "index": null,
+     "ladder": {
+      "c": [
+       1,
+       5,
+       10,
+       20,
+       30,
+       40,
+       60,
+       80
+      ],
+      "q": [
+       6911.2641,
+       32571.46,
+       53877.1481,
+       46919.6994,
+       45780.7101,
+       41522.9785,
+       40619.072,
+       35197.6426
+      ]
+     },
+     "load_s": 255.2909,
+     "machine": {
+      "disclosed": true,
+      "ram_gb": 64,
+      "raw": "Standard_D16ads_v7",
+      "vcpu": 16
+     },
+     "measured": "2026-12-17",
+     "met_recall_bar": true,
+     "p99_ms": 0.2,
+     "qps": 53877.1481,
+     "quantization": "4-bit codes+8-bit residual",
+     "rank": 1,
+     "recall": 0.909,
+     "runs_in_series": 7,
+     "search_params": {
+      "ef_search": 120
+     },
+     "series": "Standard_D16ads_v7",
+     "source_file": "results/warm/result_20261217_open_20261217_ef120_warm.json",
+     "version": "0.7.5",
+     "version_raw": "0.7.5",
+     "vm": "Standard_D16ads_v7"
+    },
+    {
+     "age_months": 0,
      "build_params": {},
      "config": "resident HNSW, Infino stores vectors as Sq16 internally (hnsw_ivf)",
      "curve": [
@@ -5570,7 +6511,7 @@
      "p99_ms": 0.7,
      "qps": 13034.3312,
      "quantization": "not disclosed",
-     "rank": 1,
+     "rank": 2,
      "recall": 0.9065,
      "runs_in_series": 7,
      "search_params": {
@@ -5934,7 +6875,7 @@
      "p99_ms": 1.3,
      "qps": 8269.9119,
      "quantization": "SQ",
-     "rank": 2,
+     "rank": 3,
      "recall": 0.9087,
      "runs_in_series": 7,
      "search_params": {
@@ -6212,7 +7153,7 @@
      "p99_ms": 2.5,
      "qps": 5556.1219,
      "quantization": "int8+rescore",
-     "rank": 3,
+     "rank": 4,
      "recall": 0.9089,
      "runs_in_series": 5,
      "search_params": {
@@ -6490,7 +7431,7 @@
      "p99_ms": 2.3,
      "qps": 5051.1794,
      "quantization": "SQ4U+refine=FP16",
-     "rank": 4,
+     "rank": 5,
      "recall": 0.9421,
      "runs_in_series": 5,
      "search_params": {
@@ -6768,7 +7709,7 @@
      "p99_ms": 4.8,
      "qps": 4392.5633,
      "quantization": "halfvec",
-     "rank": 5,
+     "rank": 6,
      "recall": 0.9105,
      "runs_in_series": 5,
      "search_params": {
@@ -7047,7 +7988,7 @@
      "p99_ms": 4.1,
      "qps": 4310.7044,
      "quantization": "none (float32)",
-     "rank": 6,
+     "rank": 7,
      "recall": 0.9742,
      "runs_in_series": 5,
      "search_params": {
@@ -7413,7 +8354,7 @@
      "p99_ms": 1.6,
      "qps": 3657.7423,
      "quantization": "none (float32)",
-     "rank": 7,
+     "rank": 8,
      "recall": 0.9054,
      "runs_in_series": 7,
      "search_params": {
@@ -7777,7 +8718,7 @@
      "p99_ms": 2.8,
      "qps": 3276.3329,
      "quantization": "trivial",
-     "rank": 8,
+     "rank": 9,
      "recall": 0.9094,
      "runs_in_series": 7,
      "search_params": {
@@ -8225,7 +9166,7 @@
      "p99_ms": 9.0,
      "qps": 2300.3711,
      "quantization": "RaBitQ+residual",
-     "rank": 9,
+     "rank": 10,
      "recall": 0.9033,
      "runs_in_series": 9,
      "search_params": {
@@ -8589,7 +9530,7 @@
      "p99_ms": 5.4,
      "qps": 1529.8879,
      "quantization": "none (float32)",
-     "rank": 10,
+     "rank": 11,
      "recall": 0.9047,
      "runs_in_series": 7,
      "search_params": {
@@ -8622,35 +9563,35 @@
          80
         ],
         "p99": [
-         10.66,
-         11.38,
-         12.31,
-         27.98,
-         47.92,
-         57.03,
-         74.67,
-         92.18
+         10.19,
+         10.7,
+         11.43,
+         26.57,
+         45.15,
+         53.17,
+         69.24,
+         87.52
         ],
         "q": [
-         124.3,
-         566.3,
-         952.0,
-         1170.6,
-         1175.7,
-         1202.6,
-         1194.0,
-         1198.2
+         129.4,
+         594.7,
+         1021.7,
+         1233.5,
+         1261.7,
+         1271.4,
+         1264.4,
+         1261.4
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 8.2,
+       "measured": "2026-12-17",
+       "p99_ms": 8.0,
        "params": {
         "efSearch": 100
        },
        "peak_c": 40,
-       "qps": 1202.6349,
-       "recall": 0.8882,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef100_ossopensearch.json"
+       "qps": 1271.4369,
+       "recall": 0.8889,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef100_ossopensearch.json"
       },
       {
        "conc": {
@@ -8665,35 +9606,35 @@
          80
         ],
         "p99": [
-         8.45,
-         11.16,
-         12.31,
-         27.79,
-         45.07,
-         56.94,
-         73.6,
-         91.13
+         8.24,
+         10.53,
+         11.61,
+         25.99,
+         42.97,
+         53.86,
+         68.63,
+         86.19
         ],
         "q": [
-         128.9,
-         566.6,
-         954.3,
-         1172.2,
-         1194.6,
-         1194.3,
-         1192.9,
-         1202.5
+         132.4,
+         592.7,
+         1013.1,
+         1258.9,
+         1277.6,
+         1265.6,
+         1269.1,
+         1270.1
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 8.1,
+       "measured": "2026-12-17",
+       "p99_ms": 8.0,
        "params": {
         "efSearch": 112
        },
-       "peak_c": 80,
-       "qps": 1202.4633,
-       "recall": 0.9007,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef112_ossopensearch.json"
+       "peak_c": 30,
+       "qps": 1277.639,
+       "recall": 0.9017,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef112_ossopensearch.json"
       },
       {
        "conc": {
@@ -8708,35 +9649,35 @@
          80
         ],
         "p99": [
-         8.52,
-         11.23,
-         12.47,
-         27.95,
-         44.61,
-         56.31,
-         73.24,
-         93.13
+         8.14,
+         10.56,
+         11.63,
+         26.09,
+         45.02,
+         55.26,
+         69.51,
+         86.65
         ],
         "q": [
-         128.0,
-         563.4,
-         946.0,
-         1161.7,
-         1188.1,
-         1185.3,
-         1192.5,
-         1186.7
+         132.5,
+         592.9,
+         1007.3,
+         1235.9,
+         1254.4,
+         1249.4,
+         1257.4,
+         1271.1
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 8.3,
+       "measured": "2026-12-17",
+       "p99_ms": 8.1,
        "params": {
         "efSearch": 128
        },
-       "peak_c": 60,
-       "qps": 1192.51,
-       "recall": 0.9146,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef128_ossopensearch.json"
+       "peak_c": 80,
+       "qps": 1271.0994,
+       "recall": 0.915,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef128_ossopensearch.json"
       },
       {
        "conc": {
@@ -8751,35 +9692,35 @@
          80
         ],
         "p99": [
-         8.68,
-         11.37,
-         12.61,
-         28.11,
-         45.0,
-         56.97,
-         78.82,
-         94.82
+         8.34,
+         10.65,
+         11.74,
+         26.19,
+         42.34,
+         51.68,
+         68.75,
+         87.22
         ],
         "q": [
-         126.3,
-         553.0,
-         934.4,
-         1149.4,
-         1172.5,
-         1169.2,
-         1160.0,
-         1173.1
+         130.4,
+         588.9,
+         997.1,
+         1245.3,
+         1267.4,
+         1265.9,
+         1250.2,
+         1249.7
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 8.5,
+       "measured": "2026-12-17",
+       "p99_ms": 8.2,
        "params": {
         "efSearch": 150
        },
-       "peak_c": 80,
-       "qps": 1173.1393,
-       "recall": 0.9288,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef150_ossopensearch.json"
+       "peak_c": 30,
+       "qps": 1267.353,
+       "recall": 0.9292,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef150_ossopensearch.json"
       },
       {
        "conc": {
@@ -8794,35 +9735,35 @@
          80
         ],
         "p99": [
-         9.04,
-         12.02,
-         13.0,
-         28.59,
-         45.9,
-         56.02,
-         75.21,
-         96.42
+         8.61,
+         10.95,
+         12.06,
+         26.47,
+         42.62,
+         51.76,
+         67.99,
+         88.45
         ],
         "q": [
-         122.7,
-         529.5,
-         908.6,
-         1120.6,
-         1146.0,
-         1154.6,
-         1145.3,
-         1144.9
+         127.0,
+         572.3,
+         972.5,
+         1214.8,
+         1238.8,
+         1241.2,
+         1240.4,
+         1242.0
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 8.7,
+       "measured": "2026-12-17",
+       "p99_ms": 8.4,
        "params": {
         "efSearch": 200
        },
-       "peak_c": 40,
-       "qps": 1154.6124,
-       "recall": 0.9501,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef200_ossopensearch.json"
+       "peak_c": 80,
+       "qps": 1241.9883,
+       "recall": 0.9483,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef200_ossopensearch.json"
       },
       {
        "conc": {
@@ -8837,35 +9778,35 @@
          80
         ],
         "p99": [
-         9.58,
-         12.37,
-         13.8,
-         29.93,
-         46.9,
-         57.41,
-         76.26,
-         100.01
+         9.2,
+         11.69,
+         12.76,
+         27.87,
+         43.94,
+         53.02,
+         70.29,
+         90.68
         ],
         "q": [
-         116.8,
-         515.2,
-         863.7,
-         1073.1,
-         1099.5,
-         1107.6,
-         1111.1,
-         1112.2
+         120.4,
+         540.3,
+         925.7,
+         1154.0,
+         1180.5,
+         1192.1,
+         1180.2,
+         1185.3
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 9.3,
+       "measured": "2026-12-17",
+       "p99_ms": 8.9,
        "params": {
         "efSearch": 300
        },
-       "peak_c": 80,
-       "qps": 1112.2035,
-       "recall": 0.9689,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef300_ossopensearch.json"
+       "peak_c": 40,
+       "qps": 1192.0776,
+       "recall": 0.9687,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef300_ossopensearch.json"
       },
       {
        "conc": {
@@ -8880,35 +9821,35 @@
          80
         ],
         "p99": [
-         10.47,
-         13.75,
-         15.25,
-         32.51,
-         48.94,
-         60.87,
-         81.6,
-         106.48
+         10.12,
+         12.78,
+         14.58,
+         30.16,
+         45.34,
+         55.69,
+         74.62,
+         99.34
         ],
         "q": [
-         106.8,
-         465.9,
-         789.5,
-         991.1,
-         1023.4,
-         1025.3,
-         1025.0,
-         1026.4
+         108.9,
+         499.0,
+         828.0,
+         1054.6,
+         1097.8,
+         1104.3,
+         1102.5,
+         1101.2
         ]
        },
-       "measured": "2026-12-09",
-       "p99_ms": 10.1,
+       "measured": "2026-12-17",
+       "p99_ms": 9.9,
        "params": {
         "efSearch": 500
        },
-       "peak_c": 80,
-       "qps": 1026.3711,
-       "recall": 0.983,
-       "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef500_ossopensearch.json"
+       "peak_c": 40,
+       "qps": 1104.3437,
+       "recall": 0.9825,
+       "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef500_ossopensearch.json"
       }
      ],
      "db": "OSSOpenSearch",
@@ -8930,14 +9871,14 @@
        80
       ],
       "q": [
-       128.8746,
-       566.6024,
-       954.2553,
-       1172.1652,
-       1194.6359,
-       1194.3217,
-       1192.9067,
-       1202.4633
+       132.3855,
+       592.7425,
+       1013.1395,
+       1258.8744,
+       1277.639,
+       1265.5744,
+       1269.129,
+       1270.1144
       ]
      },
      "load_s": 0.0,
@@ -8947,19 +9888,19 @@
       "raw": "Standard_D16ads_v7",
       "vcpu": 16
      },
-     "measured": "2026-12-09",
+     "measured": "2026-12-17",
      "met_recall_bar": true,
-     "p99_ms": 8.1,
-     "qps": 1202.4633,
+     "p99_ms": 8.0,
+     "qps": 1277.639,
      "quantization": "FaissSQfp16",
-     "rank": 11,
-     "recall": 0.9007,
+     "rank": 12,
+     "recall": 0.9017,
      "runs_in_series": 7,
      "search_params": {
       "efSearch": 112
      },
      "series": "Standard_D16ads_v7",
-     "source_file": "results/opensearch-selfhosted/result_20261209_open_20261209_ef112_ossopensearch.json",
+     "source_file": "results/opensearch-selfhosted/result_20261217_open_20261217_ef112_ossopensearch.json",
      "version": "3.10.1",
      "version_raw": "3.10.1",
      "vm": "Standard_D16ads_v7"
@@ -9300,7 +10241,7 @@
      "p99_ms": 50.4,
      "qps": 937.8231,
      "quantization": "none (float32)",
-     "rank": 12,
+     "rank": 13,
      "recall": 0.9093,
      "runs_in_series": 7,
      "search_params": {},
@@ -9575,7 +10516,7 @@
      "p99_ms": 26.2,
      "qps": 711.7603,
      "quantization": "SBQ+rescore=400",
-     "rank": 13,
+     "rank": 14,
      "recall": 0.936,
      "runs_in_series": 5,
      "search_params": {
@@ -9940,7 +10881,7 @@
      "p99_ms": 4.4,
      "qps": 671.6354,
      "quantization": "none (float32)",
-     "rank": 14,
+     "rank": 15,
      "recall": 0.963,
      "runs_in_series": 7,
      "search_params": {
@@ -10218,7 +11159,7 @@
      "p99_ms": 9.3,
      "qps": 636.0586,
      "quantization": "bf16",
-     "rank": 15,
+     "rank": 16,
      "recall": 0.9353,
      "runs_in_series": 5,
      "search_params": {
@@ -10486,7 +11427,7 @@
      "p99_ms": 4.1,
      "qps": 593.3434,
      "quantization": "none (float32)",
-     "rank": 16,
+     "rank": 17,
      "recall": 0.9778,
      "runs_in_series": 5,
      "search_params": {},
@@ -10584,7 +11525,7 @@
      "p99_ms": 19.4,
      "qps": 557.8234,
      "quantization": "not disclosed",
-     "rank": 17,
+     "rank": 18,
      "recall": 0.9021,
      "runs_in_series": 1,
      "search_params": {},
@@ -10900,7 +11841,7 @@
      "p99_ms": 10.6,
      "qps": 509.6901,
      "quantization": "SQ",
-     "rank": 18,
+     "rank": 19,
      "recall": 0.9565,
      "runs_in_series": 7,
      "search_params": {
@@ -11006,7 +11947,7 @@
      "p99_ms": 6.2,
      "qps": 279.2264,
      "quantization": "none (float32)",
-     "rank": 19,
+     "rank": 20,
      "recall": 0.9818,
      "runs_in_series": 1,
      "search_params": {
@@ -11356,7 +12297,7 @@
      "p99_ms": 26.9,
      "qps": 258.1398,
      "quantization": "none (float32)",
-     "rank": 20,
+     "rank": 21,
      "recall": 0.9119,
      "runs_in_series": 7,
      "search_params": {},
@@ -11370,7 +12311,7 @@
    "rows": 1000000
   }
  },
- "generated": "2026-12-10",
+ "generated": "2026-12-17",
  "min_recall": 0.9,
  "reference_machine": {
   "ram_gb": 64,

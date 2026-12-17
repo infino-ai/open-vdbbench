@@ -31,7 +31,7 @@ QUANT_KEYS = (
     "sq_type", "quantization_type", "quantizationType", "use_quant",
     "element_type", "compression", "encoder", "pq", "bq", "rabitq",
     "refine", "refine_type", "refine_k", "use_rescore", "oversample_ratio",
-    "rescore_multiplier", "quantization_ratio",
+    "rescore_multiplier", "quantization_ratio", "code_bits", "residual_bits",
 )
 SEARCH_KEYS = (
     "ef", "num_candidates", "ef_search", "efSearch", "nprobe", "search_list_size",
@@ -121,6 +121,12 @@ def quant_summary(cfg):
     # memory_optimized layout is statistical binary quantization.
     if cfg.get("storage_layout") == "memory_optimized":
         q.append("SBQ")
+    # WARM names its compression by bit width: graph codes, then the residual
+    # it reranks with.
+    if cfg.get("code_bits"):
+        q.append(f"{cfg['code_bits']}-bit codes")
+    if cfg.get("residual_bits"):
+        q.append(f"{cfg['residual_bits']}-bit residual")
     if cfg.get("residual_quantization") is True and "residual" not in " ".join(q):
         q.append("residual")
     if cfg.get("refine") and cfg.get("refine_type"):
