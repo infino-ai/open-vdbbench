@@ -1002,7 +1002,25 @@
             "300",
             "500",
             "800"
-          ]
+          ],
+          "args": [
+            "--path",
+            "/mnt/bench/warm",
+            "--m",
+            "16",
+            "--ef-construction",
+            "300",
+            "--code-bits",
+            "4",
+            "--residual-bits",
+            "8",
+            "--build-profile",
+            "max-recall",
+            "--residency",
+            "mapped",
+            "--fit-from-disk"
+          ],
+          "disclosure_note": "At 10M the build was killed at 63.3 GB resident: the client held the 30.7 GB float32 matrix in memory and fit holds a working copy beside it. This leg passes --fit-from-disk, which keeps the matrix in a file the kernel can page. The built index is the same."
         }
       }
     }
