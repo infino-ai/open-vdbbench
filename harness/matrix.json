@@ -264,9 +264,7 @@
         "--m",
         "16",
         "--ef-construction",
-        "300",
-        "--num-partitions",
-        "256"
+        "300"
       ],
       "ef_sweep": [
         "100",
