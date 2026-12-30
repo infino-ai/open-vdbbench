@@ -24,6 +24,8 @@
 #   APT_EXTRA        extra distro packages this client's wheel needs
 #   PIP_PINS         versions this client needs that its extra does not bound
 #   VDB_REPO/VDB_REF the VectorDBBench fork and ref to install
+#   VDB_PYTHON       optional interpreter for the client, e.g. 3.15t; default
+#                    is the system python3
 
 set -euo pipefail
 
@@ -84,19 +86,32 @@ sudo sysctl -w vm.swappiness=1 >/dev/null
 # ------------------------------------------------------- VectorDBBench client
 git clone --depth 1 --branch "$VDB_REF" "https://github.com/${VDB_REPO}.git" "$HOME/vdbbench"
 cd "$HOME/vdbbench"
-python3 -m venv "$HOME/venv"
+# A client that needs a specific interpreter, such as the free-threaded 3.15t
+# build, names it in VDB_PYTHON and uv installs that build. Dependencies with
+# no wheel for it are compiled, and some of those need Rust.
+if [ -n "${VDB_PYTHON:-}" ]; then
+  curl -LsSf https://astral.sh/uv/0.14.0/install.sh | sh >/dev/null
+  if ! command -v cargo >/dev/null; then
+    curl -sSf https://sh.rustup.rs | sh -s -- -y -q --profile minimal >/dev/null
+    # shellcheck disable=SC1091
+    . "$HOME/.cargo/env"
+  fi
+  "$HOME/.local/bin/uv" venv -q --seed --python "$VDB_PYTHON" "$HOME/venv"
+else
+  python3 -m venv "$HOME/venv"
+fi
 # shellcheck disable=SC1091
 source "$HOME/venv/bin/activate"
 pip install -q --upgrade pip
+# An extra with no upper bound can resolve to a release the client predates,
+# so the pins go into the same resolve as the extra: pip never installs, or
+# has to build, a release that a pin then replaces.
+[ -n "$PIP_PINS" ] && echo "--- pinning $PIP_PINS"
+# shellcheck disable=SC2086
 if [ -n "$PIP_EXTRA" ]; then
-  pip install -q -e ".[${PIP_EXTRA}]"
+  pip install -q -e ".[${PIP_EXTRA}]" $PIP_PINS
 else
-  pip install -q -e .
-fi
-# An extra with no upper bound can resolve to a release the client predates.
-if [ -n "$PIP_PINS" ]; then
-  echo "--- pinning $PIP_PINS"
-  pip install -q "$PIP_PINS"
+  pip install -q -e . $PIP_PINS
 fi
 VDB_COMMIT=$(git rev-parse HEAD)
 

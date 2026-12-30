@@ -83,6 +83,32 @@ or configuration change goes into the same monthly run.
 - The sweep changes recall. A sweep that returns the same recall at every value
   never reached the index, and its rows are not ranked.
 
+### LanceDB thread-pool mode
+
+By default the LanceDB client runs one process per client, as every other
+engine does, and each process opens its own copy of the index. The client also
+has an opt-in mode that serves the concurrency ladder from one process: one
+shared connection and table, with every client's search handed to a pool of 32
+threads. The mode needs a free-threaded Python, so the client runs on
+python3.15t. To measure it, give the `lancedb` entry:
+
+```json
+"apt_extra": "libhdf5-dev pkg-config",
+"env": {
+  "PIP_EXTRA_INDEX_URL": "https://pypi.fury.io/lancedb/",
+  "VDB_PYTHON": "3.15t",
+  "PYTHON_GIL": "0",
+  "LANCEDB_THREADED": "1"
+}
+```
+
+`LANCEDB_THREADED_WORKERS` sets the pool size. Some VectorDBBench dependencies
+publish no free-threaded wheels yet, so the leg compiles them on first install,
+which takes about a quarter of an hour; `libhdf5-dev` is for h5py. One of
+them, hdrhistogram's extension, has not declared free-threading support and
+would turn the GIL back on when it loads; `PYTHON_GIL=0` keeps it off. The
+threaded ladder does not use that extension.
+
 ## Run it yourself
 
 Rebuild the board from the committed data:

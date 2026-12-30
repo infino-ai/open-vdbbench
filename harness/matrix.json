@@ -277,7 +277,10 @@
       ],
       "ef_flag": "--ef",
       "pip_extra": "lancedb",
-      "pip_pins": "lancedb==0.42.1",
+      "pip_pins": "lancedb==0.43.0b18",
+      "env": {
+        "PIP_EXTRA_INDEX_URL": "https://pypi.fury.io/lancedb/"
+      },
       "per_case": {
         "Performance768D10M": {
           "args": [
